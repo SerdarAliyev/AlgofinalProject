@@ -244,7 +244,11 @@ img {
     cursor: pointer;
     border-radius: var(--radius-medium);
 }
-
+.sekiller{
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
 .sekil {
     position: relative;
     width: 100%;
@@ -256,7 +260,12 @@ img {
     max-width: 100%;
     object-fit: cover;
 }
-
+.foto2 a img:hover {
+    filter: brightness(2);
+}
+.foto2 a img {
+    transition: 0.3s;
+}
 .melumat {
     position: absolute;
     top: 50%;
@@ -918,6 +927,7 @@ img {
 .foto {
     display: flex;
     min-width: 0;
+    gap: 20px;
 }
 
 .foto2 {

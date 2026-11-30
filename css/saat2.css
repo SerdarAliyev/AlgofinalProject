@@ -363,7 +363,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 30px;
+    gap: 44px;
     margin-top: 80px;
 }
 .yoxladi img{
@@ -843,7 +843,7 @@
     display: flex;
     align-items: center;
     justify-content: flex-start;
-    gap: 30px;
+    gap: 20px;
     margin-top: 70px;
     position: relative;
 }
@@ -1135,7 +1135,7 @@
 }
 
 .news-card img {
-    width: 540px;
+    width: 566px;
     height: 300px;
     object-fit: cover;
 }
@@ -2509,46 +2509,75 @@
         gap: 8px;
     }
 }
+
+/* HONOR X8b - MOBILE HEADER */
 @media screen and (max-width: 600px) {
 
     .header {
-        display: grid;
-        grid-template-columns: auto 1fr auto;
-        grid-template-areas:
-            "menu logo login"
-            "input input input";
-        align-items: center;
-        gap: 15px 5px;
-        width: 100%;
-        height: auto;
-        padding: 15px 0;
+        display: flex !important;
+        flex-wrap: nowrap !important;
+        justify-content: space-between !important;
+        align-items: center !important;
+        gap: 8px !important;
+        width: 100% !important;
+        height: auto !important;
+        min-height: 65px;
+        padding: 10px !important;
     }
 
     .header > .menu {
-        grid-area: menu;
         display: flex !important;
-        margin: 0;
-        padding: 5px;
+        flex-shrink: 0;
+        order: 1;
+        margin: 0 !important;
+        padding: 5px !important;
     }
 
     .header > .logo {
-        grid-area: logo;
-        text-align: center;
-        max-width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex: 1;
+        min-width: 0;
+        order: 2;
     }
 
     .header > .logo img {
-        width: 130px;
+        width: 120px;
+        max-width: 100%;
+        height: auto;
     }
 
     .header > .login {
-        grid-area: login;
+        display: flex !important;
+        align-items: center;
+        justify-content: flex-end;
+        flex-shrink: 0;
+        order: 3;
+        gap: 5px;
         font-size: 12px;
         white-space: nowrap;
     }
 
+    .header > .login i {
+        font-size: 18px;
+    }
+
+    #profilHisse {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+    }
+
+    .profil_icon {
+        width: 32px !important;
+        height: 32px !important;
+    }
+
     .header > .input {
-        grid-area: input;
+        display: flex;
+        flex: 0 0 100%;
+        order: 4;
         width: 100%;
         min-width: 0;
     }
@@ -2557,7 +2586,13 @@
         width: 100%;
         height: 42px;
     }
+
+    .header > .input i {
+        top: 11px;
+        font-size: 18px;
+    }
 }
+
 .header {
     display: flex;
     align-items: center;
@@ -2641,5 +2676,220 @@
     .header > .input input {
         width: 100%;
         height: 42px;
+    }
+}
+/* HEADER RESPONSIVE */
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    width: 100%;
+    height: 100px;
+}
+
+.header .input {
+    flex: 1;
+    max-width: 600px;
+    min-width: 0;
+}
+
+.header .input input {
+    width: 100%;
+}
+
+/* TABLET */
+@media (min-width: 601px) and (max-width: 1024px) {
+    .header {
+        gap: 20px;
+    }
+
+    .header .input {
+        flex: 1;
+    }
+
+    .header .input input {
+        width: 100%;
+    }
+
+    .login {
+        flex-shrink: 0;
+    }
+}
+
+/* TELEFON */
+@media (max-width: 600px) {
+    .header {
+        display: grid;
+        grid-template-columns: 35px minmax(0, 1fr) auto;
+        grid-template-rows: 45px 42px;
+        align-items: center;
+        column-gap: 8px;
+        row-gap: 12px;
+        height: auto;
+        padding: 10px 0;
+    }
+
+    .header > .menu {
+        display: flex !important;
+        grid-column: 1;
+        grid-row: 1;
+        align-items: center;
+        justify-content: center;
+        margin: 0;
+        padding: 0;
+        font-size: 22px;
+    }
+
+    .header > .logo {
+        grid-column: 2;
+        grid-row: 1;
+        display: flex;
+        justify-content: center;
+        min-width: 0;
+    }
+
+    .header > .logo img {
+        width: 120px;
+        max-width: 100%;
+        height: auto;
+    }
+
+    .header > .login {
+        grid-column: 3;
+        grid-row: 1;
+        display: flex !important;
+        align-items: center;
+        justify-content: flex-end;
+        gap: 5px;
+        font-size: 11px;
+        white-space: nowrap;
+    }
+
+    .header > .login i {
+        font-size: 18px;
+    }
+
+    #profilHisse {
+        gap: 5px;
+    }
+
+    #profilHisse .profil_icon,
+    .profil_icon {
+        width: 32px !important;
+        height: 32px !important;
+        flex-shrink: 0;
+    }
+
+    .header > .input {
+        grid-column: 1 / 4;
+        grid-row: 2;
+        width: 100%;
+        max-width: none;
+        min-width: 0;
+    }
+
+    .header > .input input {
+        width: 100%;
+        height: 42px;
+    }
+
+    .header > .input i {
+        top: 11px;
+        font-size: 18px;
+    }
+
+    .secimler {
+        display: none !important;
+    }
+}
+@media (max-width: 600px) {
+    .header {
+        display: grid !important;
+        grid-template-columns: 35px minmax(0, 1fr) auto;
+        grid-template-rows: 45px 42px;
+        align-items: center;
+        column-gap: 8px;
+        row-gap: 12px;
+        width: 100%;
+        height: auto;
+        padding: 10px 0;
+    }
+
+    .header > .menu {
+        display: flex !important;
+        grid-column: 1;
+        grid-row: 1;
+        margin: 0;
+        padding: 0;
+    }
+
+    .header > .logo {
+        grid-column: 2;
+        grid-row: 1;
+        display: flex;
+        justify-content: center;
+        min-width: 0;
+    }
+
+    .header > .logo img {
+        width: 120px;
+        max-width: 100%;
+    }
+
+    .header > .login {
+        grid-column: 3;
+        grid-row: 1;
+        display: flex !important;
+        align-items: center;
+        gap: 5px;
+        white-space: nowrap;
+        font-size: 11px;
+    }
+
+    .header > .input {
+        grid-column: 1 / 4;
+        grid-row: 2;
+        width: 100%;
+        max-width: none;
+        min-width: 0;
+    }
+
+    .header > .input input {
+        width: 100%;
+        height: 42px;
+    }
+
+    .header > .input i {
+        top: 11px;
+    }
+
+    .secimler {
+        display: none !important;
+    }
+}
+@media (max-width: 600px) {
+    .news-card {
+        width: 100% !important;
+        grid-column: 1 / -1;
+        flex: 0 0 100%;
+    }
+
+    .news-card img {
+        width: 100% !important;
+        height: 200px;
+    }
+}
+@media (min-width: 601px) and (max-width: 1024px) {
+    .news-card {
+        width: 100% !important;
+        grid-column: 1 / -1;
+        flex: 0 0 100%;
+    }
+
+    .news-card img {
+        width: 100% !important;
+        height: 300px;
     }
 }

@@ -2832,3 +2832,386 @@
         height: 42px;
     }
 }
+@media (max-width: 600px) {
+    .header {
+        display: grid !important;
+        grid-template-columns: 35px minmax(0, 1fr) auto;
+        grid-template-rows: 45px 42px;
+        align-items: center;
+        column-gap: 8px;
+        row-gap: 12px;
+        width: 100%;
+        height: auto;
+        padding: 10px 0;
+    }
+
+    .header > .menu {
+        display: flex !important;
+        grid-column: 1;
+        grid-row: 1;
+        margin: 0;
+        padding: 0;
+    }
+
+    .header > .logo {
+        grid-column: 2;
+        grid-row: 1;
+        display: flex;
+        justify-content: center;
+        min-width: 0;
+    }
+
+    .header > .logo img {
+        width: 120px;
+        max-width: 100%;
+    }
+
+    .header > .login {
+        grid-column: 3;
+        grid-row: 1;
+        display: flex !important;
+        align-items: center;
+        gap: 5px;
+        white-space: nowrap;
+        font-size: 11px;
+    }
+
+    .header > .input {
+        grid-column: 1 / 4;
+        grid-row: 2;
+        width: 100%;
+        max-width: none;
+        min-width: 0;
+    }
+
+    .header > .input input {
+        width: 100%;
+        height: 42px;
+    }
+
+    .header > .input i {
+        top: 11px;
+    }
+
+    .secimler {
+        display: none !important;
+    }
+}
+@media (max-width: 600px) {
+    .header {
+        display: grid !important;
+        grid-template-columns: 35px minmax(0, 1fr) auto;
+        grid-template-rows: 45px 42px;
+        align-items: center;
+        column-gap: 8px;
+        row-gap: 12px;
+        width: 100%;
+        height: auto;
+        padding: 10px 0;
+    }
+
+    .header > .menu {
+        display: flex !important;
+        grid-column: 1;
+        grid-row: 1;
+        margin: 0;
+        padding: 0;
+    }
+
+    .header > .logo {
+        grid-column: 2;
+        grid-row: 1;
+        display: flex;
+        justify-content: center;
+        min-width: 0;
+    }
+
+    .header > .logo img {
+        width: 120px;
+        max-width: 100%;
+    }
+
+    .header > .login {
+        grid-column: 3;
+        grid-row: 1;
+        display: flex !important;
+        align-items: center;
+        gap: 5px;
+        white-space: nowrap;
+        font-size: 11px;
+    }
+
+    .header > .input {
+        grid-column: 1 / 4;
+        grid-row: 2;
+        width: 100%;
+        max-width: none;
+        min-width: 0;
+    }
+
+    .header > .input input {
+        width: 100%;
+        height: 42px;
+    }
+
+    .header > .input i {
+        top: 11px;
+    }
+
+    .secimler {
+        display: none !important;
+    }
+}
+.recommen {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    width: 100%;
+}
+
+.recommen > * {
+    min-width: 0;
+}
+/* PLANŞET */
+@media (min-width: 601px) and (max-width: 1024px) {
+    .qol_saati {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .recommen {
+        width: 100%;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .recommen > * {
+        width: 100%;
+        min-width: 0;
+    }
+}
+
+/* TELEFON */
+@media (max-width: 600px) {
+    .qol_saati {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .recommen {
+        width: 100%;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .recommen > * {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .recommen img {
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+    }
+}
+/* PLANŞET */
+@media (min-width: 601px) and (max-width: 1024px) {
+
+    .footer {
+        width: 100%;
+        padding: 30px 20px;
+    }
+
+    .footer1 {
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 25px;
+    }
+
+    .secim,
+    .secim2,
+    .secim3 {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .secim button,
+    .secimlerr,
+    .secim3 p {
+        width: 100%;
+    }
+
+    .footer2,
+    .footer3 {
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 25px;
+        margin-top: 40px;
+    }
+
+    .foto {
+        flex-wrap: wrap;
+    }
+
+    .foto1 img {
+        width: 70px;
+        height: 70px;
+    }
+
+    .foto2 img {
+        max-width: 120px;
+    }
+
+    .pay img {
+        max-width: 45px;
+    }
+
+    .bayraqlar {
+        width: 100%;
+        flex-wrap: wrap;
+        gap: 25px;
+    }
+
+    .xet {
+        width: 100%;
+    }
+
+    .secimlerim {
+        width: 100%;
+        justify-content: space-between;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    .liler ul {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+}
+
+/* TELEFON */
+@media (max-width: 600px) {
+
+    .footer {
+        width: 100%;
+        padding: 25px 15px;
+        margin-top: 80px;
+    }
+
+    .footer1,
+    .footer2,
+    .footer3 {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+        margin-top: 30px;
+    }
+
+    .secim,
+    .secim2,
+    .secim3 {
+        width: 100%;
+    }
+
+    .secim button,
+    .secimlerr,
+    .secim3 p {
+        width: 100%;
+    }
+
+    .footer2 > div,
+    .footer3 > div {
+        width: 100%;
+    }
+
+    .foto {
+        align-items: center;
+        gap: 15px;
+    }
+
+    .foto1 img {
+        width: 75px;
+        height: 75px;
+    }
+
+    .foto2 img {
+        width: 130px;
+        max-width: 100%;
+    }
+
+    .pay {
+        display: flex;
+        gap: 15px;
+    }
+
+    .pay img {
+        width: 45px;
+    }
+
+    .bayraqlar {
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        padding-bottom: 35px;
+    }
+
+    .xet {
+        width: 100%;
+        padding-bottom: 20px;
+    }
+
+    .secimlerim {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 25px;
+    }
+
+    .liler ul {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .iconlar {
+        display: flex;
+        gap: 20px;
+    }
+}
+.footer {
+    width: 100%;
+    margin-top: 80px;
+    background-color: #1A253C;
+    color: white;
+    padding: 25px 15px;
+}
+@media (max-width: 600px) {
+    .news-card {
+        width: 100% !important;
+        grid-column: 1 / -1;
+        flex: 0 0 100%;
+    }
+
+    .news-card img {
+        width: 100% !important;
+        height: 200px;
+    }
+}
+@media (min-width: 601px) and (max-width: 1024px) {
+    .news-card {
+        width: 100% !important;
+        grid-column: 1 / -1;
+        flex: 0 0 100%;
+    }
+
+    .news-card img {
+        width: 100% !important;
+        height: 300px;
+    }
+}
