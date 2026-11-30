@@ -1,95 +1,120 @@
-*{
+
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-.container {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    margin: 0 auto;
-   
+body {
+    font-family: Arial, sans-serif;
 }
-.menuu{
-    background-color: #FFFFFF;
+
+.menuu {
     width: 300px;
-    height: 852px;
+    min-height: 100vh;
     padding: 20px;
+    background: #fff;
     display: flex;
     flex-direction: column;
-    gap: 20px;
-}
-.cix{
-    cursor: pointer;
-}
-.row {
-    width: 100%;
-    max-width: 1200px;
-}
-.cixis{
-    display: flex;
-    align-items: center;
-    gap: 120px;
-}
-.categori{
-    display: flex;
     gap: 30px;
+}
+
+/* MENU BAŞLIĞI */
+
+.cixis {
+    display: flex;
     align-items: center;
     justify-content: space-between;
-    cursor: pointer;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #ddd;
 }
-.shop{
+
+.cix {
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.men h4 {
+    font-size: 20px;
+}
+
+/* BÖLMƏLƏR */
+
+.shop,
+.sela,
+.servis,
+.abot {
     display: flex;
     flex-direction: column;
-    gap: 10px;
+    align-items: flex-start;
+    gap: 18px;
+}
+
+.shop > p,
+.sela > p,
+.servis > p,
+.abot > h4 {
+    font-size: 17px;
+    font-weight: bold;
+    margin-bottom: 3px;
+}
+
+.shop h3,
+.sela h3,
+.servis h3 {
+    font-size: 15px;
+    font-weight: 400;
     cursor: pointer;
 }
-.abot1{
+
+/* KATEQORİYALAR */
+
+.categori {
     display: flex;
     align-items: center;
-    gap: 5px;
-}
-.abot{
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-    cursor: pointer;
-    background-color: #F2F2F2;
-    border-radius: 10px;
-    padding: 10px;
-}
-.servis{
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
+    justify-content: space-between;
+    width: 100%;
     cursor: pointer;
 }
-.sela{
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
+
+.categori i {
+    font-size: 13px;
+    color: #555;
+}
+
+.cat {
+    width: 100%;
     cursor: pointer;
 }
-.menuu {
-    background-color: #FFFFFF;
-    width: 300px;
-    height: 100vh;
-    padding: 20px;
 
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-
-    position: fixed;
-    top: 0;
-    left: -300px;
-    z-index: 9999;
-
-    transition: left 0.3s ease;
+.cat h3 {
+    font-size: 15px;
 }
 
-.menuu.active {
-    left: 0;
+/* ABOUT İKONLARI */
+
+.abot1 {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    cursor: pointer;
+}
+
+.abot1 i {
+    width: 20px;
+    font-size: 18px;
+    text-align: center;
+}
+
+.abot1 p {
+    font-size: 15px;
+}
+
+/* HOVER */
+
+.menuu h3:hover,
+.abot1:hover,
+.categori:hover {
+    color: #29ACFF;
 }

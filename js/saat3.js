@@ -613,3 +613,18 @@ send_Data(sozler, sozlerrr)
 send_Data(wotclar, wotlar)
 send_Data(sonsast, son, "sonuncu")
 send_Data(recom, recommen)
+
+
+const menuBtn = document.querySelector(".menu");
+const menuu = document.querySelector(".menuu");
+const cix = document.querySelector(".cix");
+
+menuBtn.addEventListener("click", (e) => {
+    if (e.target.closest(".cix")) return;
+    menuu.classList.add("active");
+});
+
+cix.addEventListener("click", (e) => {
+    e.stopPropagation();
+    menuu.classList.remove("active");
+});

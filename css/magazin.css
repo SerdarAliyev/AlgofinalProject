@@ -421,3 +421,518 @@ body {
     color: #fff;
     line-height: 40px;
 }
+
+
+/* ================================
+   TABLET — 701px - 1024px
+================================ */
+
+@media (min-width: 701px) and (max-width: 1024px) {
+
+    .container {
+        width: 100%;
+        padding: 0 20px;
+    }
+
+    .row {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    /* HEADER */
+
+    .header {
+        width: 100%;
+    }
+
+    .navbar {
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    /* MAIN */
+
+    .main {
+        width: 100%;
+    }
+
+    .main > img {
+        width: 100%;
+        height: 450px;
+        object-fit: cover;
+    }
+
+    .p1 {
+        font-size: 19px;
+    }
+
+    /* LATEST ARTICLES */
+
+    .profiller {
+        width: 100%;
+        gap: 25px;
+    }
+
+    .profil1 {
+        width: calc(50% - 13px);
+    }
+
+    .profil1 > img {
+        width: 100%;
+        height: 230px;
+    }
+
+    .profil1 h3 {
+        width: 100%;
+    }
+
+    .icon {
+        transform: none;
+        margin-left: auto;
+    }
+
+    .hesab1 {
+        align-items: center;
+        flex-wrap: wrap;
+    }
+
+    /* FEATURED */
+
+    .userler {
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+
+    .user1 {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .userler > .user1 > img {
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+    }
+
+    .user1 h3 {
+        width: 100%;
+    }
+
+    /* POPULAR */
+
+    .sekiller {
+        flex-wrap: wrap;
+    }
+
+    .secimlerr {
+        width: calc(33.33% - 10px);
+    }
+
+    .secimlerr img {
+        width: 100%;
+        height: 200px;
+    }
+
+    /* FOOTER */
+
+    .footer {
+        padding: 60px 25px;
+    }
+
+    .system {
+        gap: 30px;
+    }
+
+    .americ,
+    .dark {
+        width: 100%;
+        max-width: 410px;
+    }
+
+    .uleler {
+        justify-content: space-between;
+        gap: 30px;
+    }
+}
+
+
+/* ================================
+   MOBILE — 0px - 700px
+================================ */
+
+@media (max-width: 700px) {
+
+    html,
+    body {
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+    .container {
+        width: 100%;
+        display: block;
+    }
+
+    .row {
+        width: 100%;
+        padding: 0 15px;
+    }
+
+    /* HEADER */
+
+    .header_ {
+        width: 100%;
+    }
+
+    .header {
+        width: 100%;
+        gap: 10px;
+        margin-top: 15px;
+    }
+
+    .logo {
+        gap: 7px;
+    }
+
+    .logo img {
+        width: 125px;
+    }
+
+    .logo h1 {
+        font-size: 20px;
+    }
+
+    .xet {
+        height: 30px;
+    }
+
+    .market {
+        gap: 10px;
+    }
+
+    .market button {
+        width: auto;
+        height: 38px;
+        padding: 8px;
+        font-size: 11px;
+    }
+
+    .market i {
+        font-size: 14px;
+    }
+
+    /* NAVBAR */
+
+    .navbar {
+        width: 100%;
+        gap: 15px;
+        margin-top: 20px;
+        overflow-x: auto;
+        white-space: nowrap;
+        padding-bottom: 10px;
+    }
+
+    .navbar p {
+        font-size: 13px;
+    }
+
+    .navbar i {
+        font-size: 11px;
+    }
+
+    /* MAIN */
+
+    .main {
+        width: 100%;
+        margin-top: 20px;
+        gap: 15px;
+    }
+
+    .main h1 {
+        font-size: 23px;
+    }
+
+    .main > img {
+        width: 100%;
+        height: 250px;
+        object-fit: cover;
+    }
+
+    .sozler {
+        gap: 13px;
+    }
+
+    .sozler h1 {
+        font-size: 21px;
+    }
+
+    .p1 {
+        font-size: 15px;
+        line-height: 1.5;
+    }
+
+    .profil {
+        align-items: center;
+        gap: 10px;
+    }
+
+    .adam {
+        align-items: center;
+    }
+
+    .adam img {
+        width: 35px;
+        height: 35px;
+    }
+
+    .soz h4 {
+        font-size: 12px;
+    }
+
+    .soz p,
+    .soz2 p {
+        font-size: 12px;
+    }
+
+    /* LATEST ARTICLES */
+
+    .profiller {
+        width: 100%;
+        flex-direction: column;
+        gap: 25px;
+        margin-top: 35px;
+    }
+
+    .profiller h1 {
+        font-size: 23px;
+    }
+
+    .profil1 {
+        width: 100%;
+        gap: 12px;
+    }
+
+    .profil1 > img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 2 / 1;
+        object-fit: cover;
+    }
+
+    .profil1 h3 {
+        width: 100%;
+        font-size: 17px;
+    }
+
+    .profil1 > p {
+        font-size: 13px;
+    }
+
+    .hesab1 {
+        width: 100%;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .hesab1 img {
+        width: 35px;
+        height: 35px;
+    }
+
+    .sozz h4 {
+        font-size: 11px;
+    }
+
+    .sozz p {
+        font-size: 11px;
+    }
+
+    .icon {
+        transform: none;
+        margin-left: auto;
+        gap: 5px;
+        white-space: nowrap;
+        font-size: 11px;
+    }
+
+    /* BUTTON */
+
+    .btn {
+        margin-top: 25px;
+    }
+
+    /* FEATURED */
+
+    .fetured {
+        margin-top: 45px;
+    }
+
+    .fetured h1 {
+        font-size: 23px;
+    }
+
+    .userler {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .user1 {
+        width: 100%;
+        gap: 12px;
+    }
+
+    .userler > .user1 > img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 2 / 1;
+        object-fit: cover;
+    }
+
+    .user1 h3 {
+        width: 100%;
+        font-size: 17px;
+    }
+
+    .usr {
+        align-items: center;
+    }
+
+    .usr img {
+        width: 35px;
+        height: 35px;
+    }
+
+    .text h4 {
+        font-size: 12px;
+    }
+
+    .text p {
+        font-size: 11px;
+    }
+
+    /* POPULAR */
+
+    .popular {
+        margin-top: 40px;
+    }
+
+    .popular h1 {
+        font-size: 23px;
+    }
+
+    .sekiller {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .secimlerr {
+        width: 100%;
+        font-size: 14px;
+    }
+
+    .secimlerr img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 1 / 1;
+        object-fit: contain;
+        padding: 20px;
+    }
+
+    /* FOOTER */
+
+    .footer {
+        width: 100%;
+        margin-top: 70px;
+        padding: 40px 20px;
+    }
+
+    .system {
+        flex-direction: column;
+        gap: 35px;
+    }
+
+    .sec1 h2 {
+        width: 100%;
+        font-size: 19px;
+    }
+
+    .social {
+        gap: 18px;
+        font-size: 21px;
+    }
+
+    .system2 h2 {
+        font-size: 19px;
+    }
+
+    .americ,
+    .dark {
+        width: 100%;
+        max-width: 100%;
+        font-size: 13px;
+    }
+
+    .xett {
+        width: 100%;
+        margin: 35px 0 0;
+    }
+
+    .uleler {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+        margin-top: 30px;
+    }
+
+    .uleler h3 {
+        font-size: 15px;
+    }
+
+    .uleler a {
+        font-size: 13px;
+        line-height: 30px;
+    }
+}
+
+
+/* ================================
+   SMALL MOBILE — 0px - 380px
+================================ */
+
+@media (max-width: 380px) {
+
+    .logo img {
+        width: 105px;
+    }
+
+    .logo h1 {
+        font-size: 17px;
+    }
+
+    .market button {
+        font-size: 10px;
+        padding: 6px;
+    }
+
+    .main > img {
+        height: 210px;
+    }
+
+    .profil {
+        flex-wrap: wrap;
+    }
+
+    .icon {
+        font-size: 10px;
+    }
+
+    .uleler {
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+    }
+}

@@ -978,3 +978,655 @@ body {
 #qeydiyyat a:hover {
     color: inherit;
 }
+
+
+/* =====================================
+   TABLET — 601px - 900px
+===================================== */
+
+@media (min-width: 601px) and (max-width: 900px) {
+
+    .container {
+        width: 100%;
+        align-items: stretch;
+    }
+
+    .row {
+        width: 100%;
+        max-width: 100%;
+        padding: 0 20px;
+    }
+
+    /* HEADER */
+
+    .header {
+        height: auto;
+        min-height: 85px;
+        gap: 15px;
+    }
+
+    .logo img {
+        width: 140px;
+    }
+
+    .input {
+        min-width: 0;
+        flex: 1;
+    }
+
+    .login {
+        gap: 8px;
+    }
+
+    .login h4 {
+        font-size: 13px;
+    }
+
+    #profilHisse {
+        gap: 10px;
+    }
+
+    .profil_icon {
+        width: 40px;
+        height: 40px;
+    }
+
+    /* NAVBAR */
+
+    .secimler {
+        flex-wrap: nowrap;
+        justify-content: space-between;
+        gap: 12px;
+    }
+
+    .secimler > div {
+        white-space: nowrap;
+        font-size: 13px;
+        flex-shrink: 1;
+    }
+
+    /* BANNER */
+
+    .banner {
+        width: 100vw;
+        margin-left: calc(50% - 50vw);
+        height: 380px;
+    }
+
+    .sozler {
+        left: 30px;
+        width: 450px;
+        max-width: calc(100% - 60px);
+    }
+
+    .sozler h1 {
+        font-size: 38px;
+    }
+
+    .sozler p {
+        font-size: 17px;
+    }
+
+    /* TEXT */
+
+    .text {
+        margin-top: 45px;
+    }
+
+    /* SAAT ŞƏKİLLƏRİ */
+
+    .saat_sekilleri {
+        margin-top: 65px;
+    }
+
+    .sekiller {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .saat1 {
+        flex: 0 0 calc(50% - 10px);
+        min-width: 0;
+    }
+
+    .saat1 img {
+        width: 100%;
+        height: 320px;
+    }
+
+    /* SAAT KARTLARI */
+
+    .watclar {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 25px;
+    }
+
+    .rolexdi {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .rolexdi .saatsekli {
+        width: 100%;
+    }
+
+    /* DISCOVER */
+
+    .discover {
+        margin-top: 80px;
+    }
+
+    .imgg img {
+        height: 210px;
+    }
+
+    .soz {
+        left: 30px;
+        right: 30px;
+    }
+
+    .soz h1 {
+        width: 100%;
+        max-width: 450px;
+        font-size: 30px;
+    }
+
+    /* FEATURED */
+
+    .userler {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 25px;
+    }
+
+    .user1 {
+        min-width: 0;
+    }
+
+    .user1 > img {
+        width: 100%;
+        height: 240px;
+    }
+
+    .user1 > h3 {
+        font-size: 18px;
+    }
+
+    /* FOOTER */
+
+    .footer {
+        width: 100vw;
+        left: 50%;
+        transform: translateX(-50%);
+        padding: 40px 25px;
+    }
+
+    .footer1,
+    .footer2,
+    .footer3 {
+        width: 100%;
+        gap: 20px;
+    }
+
+    .footer1 {
+        flex-wrap: wrap;
+    }
+
+    .footer1 > div {
+        flex: 1 1 200px;
+        min-width: 0;
+    }
+
+    .footer2 > div,
+    .footer3 > div {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .foto {
+        flex-wrap: wrap;
+    }
+
+    .foto1 img {
+        width: 65px;
+        height: 65px;
+    }
+
+    .foto2 img {
+        max-width: 110px;
+    }
+
+    .pay {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .pay img {
+        width: 35px;
+    }
+
+    .secimlerim {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 25px;
+    }
+}
+
+
+/* =====================================
+   MOBILE — 0px - 600px
+===================================== */
+
+@media (max-width: 600px) {
+
+    html,
+    body {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: hidden;
+    }
+
+    .container {
+        width: 100%;
+        display: block;
+    }
+
+    .row {
+        width: 100%;
+        max-width: 100%;
+        padding: 0 15px;
+        min-width: 0;
+    }
+
+    /* HEADER */
+
+    .header {
+        width: 100%;
+        height: auto;
+        min-height: 70px;
+        flex-wrap: wrap;
+        gap: 15px;
+        padding: 15px 0;
+    }
+
+    .logo {
+        order: 1;
+    }
+
+    .logo img {
+        width: 120px;
+    }
+
+    .input {
+        order: 3;
+        flex: 0 0 100%;
+        max-width: 100%;
+        min-width: 0;
+    }
+
+    .input input {
+        width: 100%;
+        height: 45px;
+    }
+
+    .login {
+        order: 2;
+        margin-left: auto;
+        gap: 7px;
+    }
+
+    .login h4 {
+        font-size: 11px;
+    }
+
+    #profilHisse {
+        gap: 8px;
+    }
+
+    .profil_icon {
+        width: 38px;
+        height: 38px;
+    }
+
+    #profilHisse .user {
+        width: 200px;
+    }
+
+    /* NAVBAR */
+
+    .secimler {
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+        gap: 18px;
+        overflow-x: auto;
+        white-space: nowrap;
+        padding: 12px 0;
+    }
+
+    .secimler > div {
+        flex-shrink: 0;
+        font-size: 13px;
+    }
+
+    /* MENU */
+
+    .menu {
+        margin-top: 15px;
+    }
+
+    /* BANNER */
+
+    .banner {
+        width: 100vw;
+        height: 280px;
+        margin-left: calc(50% - 50vw);
+        margin-top: 10px;
+    }
+
+    .banner img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .banner > .sozler {
+        top: 55%;
+        left: 20px;
+        width: calc(100% - 40px);
+        max-width: none;
+        gap: 12px;
+    }
+
+    .banner > .sozler h1 {
+        font-size: 27px;
+    }
+
+    .banner > .sozler p {
+        font-size: 14px;
+    }
+
+    /* TEXT */
+
+    .text {
+        width: 100%;
+        margin-top: 35px;
+    }
+
+    .text p {
+        font-size: 14px;
+    }
+
+    /* SAAT ŞƏKİLLƏRİ */
+
+    .saat_sekilleri {
+        width: 100%;
+        margin-top: 55px;
+    }
+
+    .saat_sekilleri h1 {
+        font-size: 24px;
+    }
+
+    .sekiller {
+        flex-direction: column;
+        gap: 30px;
+        width: 100%;
+    }
+
+    .saat1 {
+        width: 100%;
+        flex: none;
+        min-width: 0;
+    }
+
+    .saat1 img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 3 / 4;
+    }
+
+    .saat1 h2 {
+        font-size: 19px;
+    }
+
+    .saat1 p {
+        font-size: 14px;
+    }
+
+    /* SAAT KARTLARI */
+
+    .saatlar {
+        width: 100%;
+        margin-top: 65px;
+        gap: 12px;
+    }
+
+    .watclar {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px 12px;
+        width: 100%;
+    }
+
+    .rolexdi {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .rolexdi .saatsekli {
+        width: 100%;
+        aspect-ratio: 1 / 1;
+    }
+
+    .rolexdi .model {
+        font-size: 15px;
+        margin-top: 10px;
+    }
+
+    .rolexdi > p:first-of-type {
+        font-size: 12px;
+    }
+
+    .rolexdi > h4:not(.model) {
+        font-size: 14px;
+        margin-top: 8px;
+    }
+
+    .rolexdi > p:last-of-type {
+        font-size: 11px;
+    }
+
+    .rolexdi .sozler {
+        top: 7px;
+        left: 7px;
+        right: 7px;
+    }
+
+    .rolexdi .sozler h4 {
+        font-size: 10px;
+        padding: 5px 7px;
+    }
+
+    .rolexdi .sozler i {
+        width: 30px;
+        height: 30px;
+        min-width: 30px;
+        font-size: 16px;
+    }
+
+    .rolexdi .sag_sol {
+        display: none;
+    }
+
+    /* DISCOVER */
+
+    .discover {
+        width: 100%;
+        margin-top: 65px;
+    }
+
+    .imgg,
+    .imgg img {
+        width: 100%;
+    }
+
+    .imgg img {
+        height: 200px;
+    }
+
+    .soz {
+        left: 20px;
+        right: 20px;
+        width: auto;
+    }
+
+    .soz h1 {
+        width: 100%;
+        font-size: 23px;
+    }
+
+    .soz button {
+        width: 140px;
+    }
+
+    /* FEATURED */
+
+    .fetured {
+        width: 100%;
+        margin-top: 65px;
+    }
+
+    .userler {
+        display: flex;
+        flex-direction: column;
+        gap: 35px;
+        width: 100%;
+    }
+
+    .user1 {
+        width: 100%;
+        min-width: 0;
+        flex: none;
+    }
+
+    .user1 > img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 16 / 9;
+    }
+
+    .user1 > h3 {
+        font-size: 18px;
+    }
+
+    .usr > img {
+        width: 40px;
+        height: 40px;
+    }
+
+    /* FOOTER */
+
+    .footer {
+        width: 100vw;
+        left: 50%;
+        transform: translateX(-50%);
+        margin-top: 70px;
+        padding: 35px 20px;
+    }
+
+    .footer1,
+    .footer2,
+    .footer3 {
+        width: 100%;
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .footer1 > div,
+    .footer2 > div,
+    .footer3 > div {
+        width: 100%;
+        min-width: 0;
+        flex: none;
+    }
+
+    .footer2,
+    .footer3 {
+        margin-top: 40px;
+    }
+
+    .foto {
+        flex-wrap: wrap;
+    }
+
+    .foto1 img {
+        width: 70px;
+        height: 70px;
+    }
+
+    .foto2 img {
+        max-width: 120px;
+    }
+
+    .pay {
+        flex-wrap: wrap;
+    }
+
+    .secimlerim {
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 25px;
+    }
+
+    .liler ul {
+        flex-direction: column;
+        gap: 13px;
+    }
+}
+
+
+/* =====================================
+   KİÇİK TELEFON — 380px və aşağı
+===================================== */
+
+@media (max-width: 380px) {
+
+    .logo img {
+        width: 105px;
+    }
+
+    .login h4 {
+        font-size: 10px;
+    }
+
+    .banner {
+        height: 260px;
+    }
+
+    .banner > .sozler h1 {
+        font-size: 24px;
+    }
+
+    .saat_sekilleri h1 {
+        font-size: 21px;
+    }
+
+    .rolexdi .model {
+        font-size: 13px;
+    }
+
+    .rolexdi .sozler h4 {
+        font-size: 9px;
+        padding: 4px 5px;
+    }
+
+    .rolexdi .sozler i {
+        width: 26px;
+        height: 26px;
+        min-width: 26px;
+        font-size: 14px;
+    }
+}

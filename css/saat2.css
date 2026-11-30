@@ -144,7 +144,7 @@
     display: flex;
     align-items: center;
     justify-content: center ;
-    gap: 29px;
+    gap: 23px;
     margin-top: 70px;
     text-align: center;
     border-bottom: 1px solid;
@@ -1299,4 +1299,1347 @@
 
 #qeydiyyat a:hover {
     color: inherit;
+}
+
+/* ================================
+   TABLET — 601px - 1024px
+================================ */
+
+@media (min-width: 601px) and (max-width: 1024px) {
+
+    html, body {
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+    .container {
+        width: 100%;
+        padding: 0 20px;
+    }
+
+    .row {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    /* HEADER */
+
+    .header {
+        width: 100%;
+        height: auto;
+        min-height: 85px;
+        justify-content: space-between;
+        gap: 20px;
+    }
+
+    .input {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .input input {
+        width: 100%;
+    }
+
+    .login {
+        flex-shrink: 0;
+    }
+
+    /* NAVIGATION */
+
+    .secimler {
+        width: 100%;
+        gap: 25px;
+        justify-content: flex-start;
+        overflow-x: auto;
+        white-space: nowrap;
+        padding: 15px 0;
+    }
+
+    .secimler::-webkit-scrollbar {
+        display: none;
+    }
+
+    /* WATCH CAROUSEL */
+
+    .saatlar {
+        width: 100%;
+        overflow-x: auto;
+        gap: 15px;
+        padding: 5px;
+    }
+
+    .watchcard {
+        flex: 0 0 250px;
+        padding: 20px;
+    }
+
+    .watchcard img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+    }
+
+    /* FILTERS */
+
+    .secimm {
+        width: 100%;
+        justify-content: flex-start;
+        gap: 12px;
+        overflow-x: auto;
+        padding: 15px 0;
+    }
+
+    .secimm::-webkit-scrollbar {
+        display: none;
+    }
+
+    /* SALES */
+
+    .satis {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    /* PRODUCT SECTIONS */
+
+    .rolexler,
+    .promotedd,
+    .ikinci,
+    .watchh,
+    .satm,
+    .deta,
+    .data,
+    .saathlar,
+    .sozlerrr,
+    .wotlar,
+    .son {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+        width: 100%;
+        margin-top: 35px;
+        align-items: stretch;
+    }
+
+    .rolexdi,
+    .pro,
+    .yoxladi,
+    .wat,
+    .sath,
+    .sathh,
+    .sathhh,
+    .satmm,
+    .sozlerdi,
+    .wot,
+    .sonn {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .rolexdi img,
+    .pro img,
+    .yoxladi img,
+    .wat img,
+    .sath img,
+    .sathh img,
+    .sathhh img,
+    .satmm img,
+    .sozlerdi img,
+    .wot img,
+    .sonn img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 1 / 1;
+        object-fit: cover;
+    }
+
+    /* BUYER CARD */
+
+    .buyer-card {
+        width: 100%;
+        height: 100%;
+        min-height: 300px;
+    }
+
+    .buyer-card img {
+        width: 90px;
+        height: 90px;
+        aspect-ratio: auto;
+        object-fit: contain;
+    }
+
+    /* NEXT CARD */
+
+    .nextcard {
+        position: relative;
+        left: auto;
+        top: auto;
+        width: 100%;
+        height: 100%;
+        min-height: 300px;
+    }
+
+    /* IMAGE ARROWS */
+
+    .sag_sol {
+        top: 50%;
+        transform: translateY(-50%);
+        left: 8px;
+        right: 8px;
+        z-index: 5;
+    }
+
+    .sag_sol i {
+        display: none;
+    }
+
+    .rolexdi:hover .sag_sol i,
+    .pro:hover .sag_sol i,
+    .yoxladi:hover .sag_sol i,
+    .wat:hover .sag_sol i,
+    .sath:hover .sag_sol i,
+    .sathh:hover .sag_sol i,
+    .sathhh:hover .sag_sol i,
+    .satmm:hover .sag_sol i,
+    .sozlerdi:hover .sag_sol i,
+    .wot:hover .sag_sol i,
+    .sonn:hover .sag_sol i {
+        display: block;
+    }
+
+    /* PROMO */
+
+    .yoxladii {
+        width: 100%;
+        top: 0;
+    }
+
+    .yoxladii img {
+        width: 100%;
+        height: 300px;
+        object-fit: cover;
+    }
+
+    .yoxladii button {
+        left: auto;
+        right: 20px;
+    }
+
+    /* NEWS */
+
+    .news-card {
+        width: 100%;
+        padding: 10px;
+        top: 0;
+    }
+
+    .news-card img {
+        width: 100%;
+        height: 280px;
+        object-fit: cover;
+    }
+
+    .news-card h4 {
+        left: 25px;
+        top: 130px;
+    }
+
+    .news-card p {
+        left: 25px;
+        top: 165px;
+    }
+
+    .news-card button {
+        left: auto;
+        right: 20px;
+        top: 220px;
+    }
+
+    /* BUTTONS */
+
+    .btn,
+    .btnlar,
+    .btn2,
+    .buton,
+    .butonn,
+    .butonnn {
+        width: 100%;
+    }
+
+    .btn button,
+    .btnlar button,
+    .btn2 button,
+    .buton button,
+    .butonn button,
+    .butonnn button {
+        position: static;
+        margin-top: 10px;
+    }
+
+    /* PAGINATION */
+
+    .reqemler {
+        width: 100%;
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    /* FOOTER */
+
+    .asagi {
+        width: 100%;
+        margin-left: 0;
+        padding: 30px 20px;
+    }
+
+    .magazinn h1 {
+        position: static;
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .esass {
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .profil,
+    .profil2 {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .profil img,
+    .profil2 img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 2 / 1;
+        object-fit: cover;
+    }
+
+    .profil h3,
+    .profil2 h3 {
+        width: 100%;
+    }
+}
+
+
+/* ================================
+   MOBILE — 600px və aşağı
+================================ */
+
+@media (max-width: 600px) {
+
+    html, body {
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+    .container {
+        width: 100%;
+        padding: 0 12px;
+        overflow: hidden;
+    }
+
+    .row {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+    }
+
+    /* HEADER */
+
+    .header {
+        width: 100%;
+        height: auto;
+        min-height: 75px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 12px;
+        padding: 12px 0;
+    }
+
+    .logo {
+        max-width: 55%;
+    }
+
+    .logo img {
+        max-width: 100%;
+    }
+
+    .input {
+        width: 100%;
+        flex: 0 0 100%;
+        order: 3;
+    }
+
+    .input input {
+        width: 100%;
+        height: 45px;
+    }
+
+    .input i {
+        top: 13px;
+    }
+
+    .login {
+        gap: 5px;
+        font-size: 13px;
+    }
+
+    .login i {
+        font-size: 17px;
+    }
+
+    #profilHisse {
+        gap: 10px;
+    }
+
+    #profilHisse .user {
+        width: 230px;
+    }
+
+    /* NAVIGATION */
+
+    .secimler {
+        width: 100%;
+        justify-content: flex-start;
+        gap: 22px;
+        overflow-x: auto;
+        white-space: nowrap;
+        padding: 15px 0;
+    }
+
+    .secimler::-webkit-scrollbar {
+        display: none;
+    }
+
+    .menu {
+        margin-top: 15px;
+        padding: 5px 0;
+    }
+
+    /* WATCH CAROUSEL */
+
+    .Rolex {
+        width: 100%;
+    }
+
+    .saatlar {
+        width: 100%;
+        overflow-x: auto;
+        gap: 12px;
+        padding: 5px;
+    }
+
+    .saatlar::-webkit-scrollbar {
+        display: none;
+    }
+
+    .watchcard {
+        flex: 0 0 220px;
+        padding: 15px;
+    }
+
+    .watchcard img {
+        width: 100%;
+        height: 160px;
+        object-fit: cover;
+    }
+
+    /* FILTERS */
+
+    .secimm {
+        width: 100%;
+        justify-content: flex-start;
+        gap: 10px;
+        overflow-x: auto;
+        margin-top: 30px;
+        padding: 12px 0;
+    }
+
+    .secimm::-webkit-scrollbar {
+        display: none;
+    }
+
+    .secimlerr,
+    .filter {
+        flex-shrink: 0;
+        white-space: nowrap;
+    }
+
+    .rolexx {
+        margin-top: 20px;
+    }
+
+    /* SALES */
+
+    .satis {
+        width: 100%;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 25px;
+    }
+
+    .satis1 {
+        width: 100%;
+    }
+
+    .satis2,
+    .satis3 {
+        font-size: 13px;
+    }
+
+    .satis3 select {
+        padding: 7px;
+    }
+
+    /* ALL PRODUCT SECTIONS */
+
+    .rolexler,
+    .promotedd,
+    .ikinci,
+    .watchh,
+    .satm,
+    .deta,
+    .data,
+    .saathlar,
+    .sozlerrr,
+    .wotlar,
+    .son {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+        width: 100%;
+        margin-top: 25px;
+        align-items: stretch;
+    }
+
+    .rolexdi,
+    .pro,
+    .yoxladi,
+    .wat,
+    .sath,
+    .sathh,
+    .sathhh,
+    .satmm,
+    .sozlerdi,
+    .wot,
+    .sonn {
+        width: 100%;
+        min-width: 0;
+        gap: 5px;
+    }
+
+    .rolexdi img,
+    .pro img,
+    .yoxladi img,
+    .wat img,
+    .sath img,
+    .sathh img,
+    .sathhh img,
+    .satmm img,
+    .sozlerdi img,
+    .wot img,
+    .sonn img {
+        display: block;
+        width: 100%;
+        height: auto;
+        aspect-ratio: 1 / 1;
+        object-fit: cover;
+        border-radius: 8px;
+    }
+
+    .rolexdi h3,
+    .pro h3,
+    .yoxladi h3,
+    .wat h3,
+    .sath h3,
+    .sathh h3,
+    .sathhh h3,
+    .satmm h3,
+    .sozlerdi h3,
+    .wot h3,
+    .sonn h3 {
+        font-size: 13px;
+        overflow-wrap: anywhere;
+    }
+
+    .rolexdi p,
+    .pro p,
+    .yoxladi p,
+    .wat p,
+    .sath p,
+    .sathh p,
+    .sathhh p,
+    .satmm p,
+    .sozlerdi p,
+    .wot p,
+    .sonn p {
+        font-size: 12px;
+        overflow-wrap: anywhere;
+    }
+
+    /* IMAGE LABELS */
+
+    .sozler {
+        top: 5px;
+        left: 5px;
+        right: 5px;
+        gap: 5px;
+    }
+
+    .sozler h4 {
+        font-size: 10px;
+        padding: 4px;
+    }
+
+    .sozler i {
+        width: 27px;
+        height: 27px;
+        font-size: 12px;
+    }
+
+    /* ARROWS — ONLY ON HOVER */
+
+    .sag_sol {
+        top: 50%;
+        transform: translateY(-50%);
+        left: 5px;
+        right: 5px;
+        gap: 5px;
+        z-index: 5;
+    }
+
+    .sag_sol i {
+        display: none;
+        width: 32px;
+        padding: 7px;
+        font-size: 14px;
+        text-align: center;
+    }
+
+    .rolexdi:hover .sag_sol i,
+    .pro:hover .sag_sol i,
+    .yoxladi:hover .sag_sol i,
+    .wat:hover .sag_sol i,
+    .sath:hover .sag_sol i,
+    .sathh:hover .sag_sol i,
+    .sathhh:hover .sag_sol i,
+    .satmm:hover .sag_sol i,
+    .sozlerdi:hover .sag_sol i,
+    .wot:hover .sag_sol i,
+    .sonn:hover .sag_sol i {
+        display: block;
+    }
+
+    /* BUYER CARD */
+
+    .buyer-card {
+        width: 100%;
+        min-height: 230px;
+        height: 100%;
+        padding: 12px;
+        gap: 10px;
+    }
+
+    .buyer-card img {
+        width: 55px;
+        height: 55px;
+        aspect-ratio: auto;
+        object-fit: contain;
+    }
+
+    .buyer-card h4 {
+        font-size: 15px;
+    }
+
+    .buyer-card p {
+        font-size: 12px;
+        line-height: 1.4;
+    }
+
+    /* NEXT CARD */
+
+    .nextcard {
+        position: relative;
+        left: auto;
+        top: auto;
+        width: 100%;
+        height: 100%;
+        min-height: 230px;
+        padding: 10px;
+        font-size: 13px;
+    }
+
+    /* PROMO */
+
+    .yoxladii {
+        width: 100%;
+        top: 0;
+    }
+
+    .yoxladii img {
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+    }
+
+    .yoxladii p {
+        top: 35px;
+        left: 15px;
+        font-size: 13px;
+    }
+
+    .yoxladii h2 {
+        top: 65px;
+        left: 15px;
+        width: 65%;
+        font-size: 25px;
+    }
+
+    .yoxladii button {
+        top: auto;
+        bottom: 15px;
+        left: auto;
+        right: 15px;
+        width: auto;
+        padding: 10px;
+    }
+
+    /* NEWS CARD */
+
+    .news-card {
+        width: 100%;
+        min-width: 0;
+        padding: 5px;
+        top: 0;
+        gap: 10px;
+    }
+
+    .news-card img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 1 / 1;
+        object-fit: cover;
+    }
+
+    .news-card h4 {
+        left: 12px;
+        top: 45%;
+        font-size: 12px;
+    }
+
+    .news-card p {
+        left: 12px;
+        top: 55%;
+        width: 80%;
+        font-size: 15px;
+    }
+
+    .news-card button {
+        left: auto;
+        right: 10px;
+        top: auto;
+        bottom: 15px;
+        padding: 7px;
+        font-size: 11px;
+    }
+
+    /* BUTTONS */
+
+    .btn,
+    .btnlar,
+    .btn2,
+    .buton,
+    .butonn,
+    .butonnn {
+        width: 100%;
+    }
+
+    .btn button,
+    .btnlar button,
+    .btn2 button,
+    .buton button,
+    .butonn button,
+    .butonnn button {
+        position: static;
+        margin-top: 8px;
+        max-width: 100%;
+    }
+
+    /* PAGINATION */
+
+    .reqemler {
+        width: 100%;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 30px;
+    }
+
+    .reqem1,
+    .reqem2 {
+        gap: 5px;
+        flex-wrap: wrap;
+    }
+
+    .reqemler p,
+    .reqemler i {
+        padding: 6px;
+        font-size: 13px;
+    }
+
+    .savee {
+        max-width: 100%;
+    }
+
+    /* FOOTER */
+
+    .asagi {
+        width: 100%;
+        margin-left: 0;
+        margin-top: 60px;
+        padding: 25px 12px;
+        gap: 20px;
+    }
+
+    .magazinn {
+        width: 100%;
+    }
+
+    .magazinn h1 {
+        position: static;
+        width: 100%;
+        font-size: 22px;
+        margin-bottom: 15px;
+    }
+
+    .esass {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .profil,
+    .profil2 {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .profil img,
+    .profil2 img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 16 / 9;
+        object-fit: cover;
+    }
+
+    .profil h3,
+    .profil2 h3 {
+        width: 100%;
+        font-size: 16px;
+    }
+
+    .hesab img,
+    .hesab2 img {
+        width: 35px;
+        height: 35px;
+    }
+
+    .btnn button {
+        margin-top: 20px;
+    }
+}
+
+/* WIDTH DÜZƏLİŞLƏRİ */
+
+@media (min-width: 601px) and (max-width: 1024px) {
+
+    .container {
+        padding-left: 25px;
+        padding-right: 25px;
+    }
+
+    .rolexler,
+    .promotedd,
+    .ikinci,
+    .watchh,
+    .satm,
+    .deta,
+    .data,
+    .saathlar,
+    .sozlerrr,
+    .wotlar,
+    .son {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        column-gap: 22px;
+        row-gap: 30px;
+    }
+
+    .rolexdi,
+    .pro,
+    .yoxladi,
+    .wat,
+    .sath,
+    .sathh,
+    .sathhh,
+    .satmm,
+    .sozlerdi,
+    .wot,
+    .sonn,
+    .buyer-card,
+    .nextcard,
+    .news-card {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+    }
+
+    .rolexdi img,
+    .pro img,
+    .yoxladi img,
+    .wat img,
+    .sath img,
+    .sathh img,
+    .sathhh img,
+    .satmm img,
+    .sozlerdi img,
+    .wot img,
+    .sonn img {
+        width: 100%;
+        aspect-ratio: 1 / 1;
+        height: auto;
+    }
+
+    .esass {
+        gap: 25px;
+    }
+
+    .profil h3,
+    .profil2 h3 {
+        font-size: 16px;
+        overflow-wrap: break-word;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .container {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    .rolexler,
+    .promotedd,
+    .ikinci,
+    .watchh,
+    .satm,
+    .deta,
+    .data,
+    .saathlar,
+    .sozlerrr,
+    .wotlar,
+    .son {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        column-gap: 10px;
+        row-gap: 25px;
+    }
+
+    .rolexdi,
+    .pro,
+    .yoxladi,
+    .wat,
+    .sath,
+    .sathh,
+    .sathhh,
+    .satmm,
+    .sozlerdi,
+    .wot,
+    .sonn,
+    .buyer-card,
+    .nextcard,
+    .news-card {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+    }
+
+    .rolexdi img,
+    .pro img,
+    .yoxladi img,
+    .wat img,
+    .sath img,
+    .sathh img,
+    .sathhh img,
+    .satmm img,
+    .sozlerdi img,
+    .wot img,
+    .sonn img {
+        width: 100%;
+        aspect-ratio: 1 / 1;
+        height: auto;
+    }
+
+    .rolexdi h3,
+    .pro h3,
+    .yoxladi h3,
+    .wat h3,
+    .sath h3,
+    .sathh h3,
+    .sathhh h3,
+    .satmm h3,
+    .sozlerdi h3,
+    .wot h3,
+    .sonn h3 {
+        font-size: 12px;
+        line-height: 1.4;
+    }
+
+    .rolexdi p,
+    .pro p,
+    .yoxladi p,
+    .wat p,
+    .sath p,
+    .sathh p,
+    .sathhh p,
+    .satmm p,
+    .sozlerdi p,
+    .wot p,
+    .sonn p {
+        font-size: 11px;
+        line-height: 1.4;
+    }
+
+    .esass {
+        width: 100%;
+    }
+
+    .profil h3,
+    .profil2 h3 {
+        width: 100%;
+        font-size: 15px;
+    }
+
+    .satis3 select {
+        max-width: 145px;
+    }
+}
+@media (min-width: 601px) and (max-width: 1024px) {
+
+    .hesab img,
+    .hesab2 img {
+        width: 40px !important;
+        height: 40px !important;
+        min-width: 40px;
+        max-width: 40px;
+        object-fit: cover;
+        flex-shrink: 0;
+    }
+
+}
+@media (min-width: 601px) and (max-width: 1024px) {
+
+    .Rolex {
+        width: 100%;
+        min-width: 0;
+        overflow: hidden;
+    }
+
+    .saatlar {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        overflow-x: auto;
+        overflow-y: hidden;
+        flex-wrap: nowrap;
+    }
+
+    .watchcard {
+        flex: 0 0 250px;
+        max-width: 250px;
+    }
+
+    .secimm {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        overflow-x: auto;
+        overflow-y: hidden;
+        flex-wrap: nowrap;
+    }
+
+}
+@media (max-width: 600px) {
+    .secimler {
+        display: none !important;
+    }
+}
+/* MENU */
+.header > .menu {
+    display: none;
+}
+
+.menuu {
+    background: #fff;
+    width: 300px;
+    max-width: 85%;
+    height: 100vh;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    position: fixed;
+    top: 0;
+    left: -320px;
+    z-index: 999999;
+    overflow-y: auto;
+    transition: left 0.3s ease;
+}
+
+.menuu.active {
+    left: 0;
+}
+
+/* PLANŞET */
+@media (min-width: 601px) and (max-width: 1024px) {
+    .header > .menu {
+        display: none !important;
+    }
+
+    .menuu {
+        display: none !important;
+    }
+
+    .secimler {
+        display: flex !important;
+    }
+}
+
+/* TELEFON */
+@media (max-width: 600px) {
+    .header > .menu {
+        display: flex !important;
+        align-items: center;
+        margin: 0;
+        padding: 10px;
+        font-size: 22px;
+    }
+
+    .secimler {
+        display: none !important;
+    }
+}
+.menuu {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 25px;
+}
+
+.menuu a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+}
+@media (max-width: 600px) {
+
+    .header {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        width: 100%;
+        padding: 10px 0;
+    }
+
+    .logo {
+        max-width: 45%;
+        flex-shrink: 1;
+    }
+
+    .logo img {
+        width: 100%;
+        max-width: 150px;
+        height: auto;
+    }
+
+    .header > .menu {
+        display: flex !important;
+        flex-shrink: 0;
+        margin: 0;
+        padding: 5px;
+        font-size: 22px;
+    }
+
+    .login {
+        flex-shrink: 0;
+        font-size: 12px;
+        gap: 5px;
+    }
+
+    .login i {
+        font-size: 16px;
+    }
+
+    .input {
+        order: 3;
+        flex: 0 0 100%;
+        width: 100%;
+    }
+
+    .input input {
+        width: 100%;
+        height: 42px;
+    }
+
+    .input i {
+        top: 11px;
+    }
+
+    #profilHisse {
+        gap: 8px;
+    }
+}
+@media screen and (max-width: 600px) {
+
+    .header {
+        display: grid;
+        grid-template-columns: auto 1fr auto;
+        grid-template-areas:
+            "menu logo login"
+            "input input input";
+        align-items: center;
+        gap: 15px 5px;
+        width: 100%;
+        height: auto;
+        padding: 15px 0;
+    }
+
+    .header > .menu {
+        grid-area: menu;
+        display: flex !important;
+        margin: 0;
+        padding: 5px;
+    }
+
+    .header > .logo {
+        grid-area: logo;
+        text-align: center;
+        max-width: 100%;
+    }
+
+    .header > .logo img {
+        width: 130px;
+    }
+
+    .header > .login {
+        grid-area: login;
+        font-size: 12px;
+        white-space: nowrap;
+    }
+
+    .header > .input {
+        grid-area: input;
+        width: 100%;
+        min-width: 0;
+    }
+
+    .header > .input input {
+        width: 100%;
+        height: 42px;
+    }
+}
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    height: 100px;
+    width: 100%;
+}
+
+.header > .input {
+    flex: 1;
+    max-width: 600px;
+    min-width: 0;
+}
+
+.header > .input input {
+    width: 100%;
+}
+.secimler {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    width: 100%;
+    flex-wrap: nowrap;
+}
+
+.secimler > div {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+@media (max-width: 600px) {
+
+    .header {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        gap: 15px;
+        width: 100%;
+        height: auto;
+        padding: 15px;
+    }
+
+    .header > .menu {
+        display: flex !important;
+        align-items: center;
+        order: 1;
+    }
+
+    .header > .logo {
+        order: 2;
+        margin: 0;
+    }
+
+    .header > .logo img {
+        width: 120px;
+    }
+
+    .header > .login {
+        order: 3;
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        font-size: 12px;
+        white-space: nowrap;
+    }
+
+    .header > .input {
+        order: 4;
+        width: 100%;
+        flex: 0 0 100%;
+        margin: 0;
+    }
+
+    .header > .input input {
+        width: 100%;
+        height: 42px;
+    }
 }

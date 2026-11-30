@@ -729,3 +729,13 @@
 #qeydiyyat a:hover {
     color: inherit;
 }
+@media (max-width: 480px) {
+    .secimler {
+        display: none;
+    }
+}
+@media (max-width: 768px) {
+    .secimler {
+        display: none;
+    }
+}

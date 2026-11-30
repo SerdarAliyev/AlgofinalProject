@@ -248,3 +248,18 @@ function send_Data(data, send_div, klass = "") {
 
 const params = new URLSearchParams(window.location.search);
 const soz = params.get("search"); 
+
+
+const menuBtn = document.querySelector(".menu");
+const menuu = document.querySelector(".menuu");
+const cix = document.querySelector(".cix");
+
+menuBtn.addEventListener("click", (e) => {
+    if (e.target.closest(".cix")) return;
+    menuu.classList.add("active");
+});
+
+cix.addEventListener("click", (e) => {
+    e.stopPropagation();
+    menuu.classList.remove("active");
+});
