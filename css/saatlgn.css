@@ -302,3 +302,6 @@
     color: red;
     font-size: 13px;
 }
+.or p{
+    white-space: nowrap;
+}

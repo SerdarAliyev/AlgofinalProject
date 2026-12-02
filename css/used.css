@@ -1,0 +1,3008 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+   
+}
+
+.row {
+    width: 100%;
+    max-width: 1200px;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 120px;
+    height: 100px;
+}
+
+.input {
+    position: relative;
+}
+
+.input i {
+    position: absolute;
+    top: 15px;
+    left: 16px;
+    font-size: 20px;
+}
+
+.input input {
+    width: 600px;
+    height: 50px;
+    padding: 10px 10px 10px 50px;
+    border: none;
+    background-color: #F2F2F2;
+    border-radius: 10px;
+}
+
+.login {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.login i {
+    font-size: 20px;
+}
+
+.login:hover {
+    color: #29ACFF;
+}
+
+
+.buy {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.watch {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+}
+
+.securt {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.buy:hover,
+.watch:hover,
+.best:hover,
+.magazin:hover,
+.collec:hover,
+.pulse:hover,
+.faq:hover,
+.securt:hover {
+    color: #29ACFF;
+    cursor: pointer;
+}
+
+
+.saatlar {
+    display: flex;
+    gap: 15px;
+    /* width: 1280px; */
+}
+
+.watchcard {
+
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 30px;
+    border-radius: 10px;
+    background-color: #EFECEA;
+}
+
+.watchcard img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+.watchcard img:hover{
+    transform: scale(1.07);
+}
+.Rolex{
+    display: flex;
+    flex-direction: column;
+}
+.secimm {
+    display: flex;
+    align-items: center;
+    justify-content: center ;
+    gap: 23px;
+    margin-top: 70px;
+    text-align: center;
+    border-bottom: 1px solid;
+    padding-bottom: 20px;
+    border-bottom-color: #c1c1c1;
+}
+
+.secimlerr {
+    border: 1px solid;
+    padding: 10px;
+    flex-shrink: 0;
+    border-radius: 10px;
+    border-color: rgb(168, 168, 169);
+    cursor: pointer;
+    
+}
+.secimlerr:hover{
+    border-color: blue;
+}
+.filter {
+    padding: 10px;
+    background-color: #182a53;
+    color: #fff;
+    border-radius: 10px;
+    text-align: center;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+.filter:hover{
+    background-color: #354876;
+}
+.rolexx{
+    display: flex;
+    align-items: center;
+    border: 2px solid;
+    gap: 20px;
+    padding: 10px;
+    width: 100px;
+    justify-content: space-between;
+    margin-top: 30px;
+    background-color: #dfdfdf;
+    cursor: pointer;
+}
+.rolexx:hover{
+    border-color: blue;
+}
+.satis{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 40px;
+}
+.satis1{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: #4c4c4c;
+}
+.satis2{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.satis3{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.satis3 select{
+    padding: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.satis i:hover{
+    color: #29ACFF;
+    cursor: pointer;
+}
+.rolexler{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 20px;
+}
+.rolexdi img{
+    width: 278px;
+    height: 278px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.rolexdi{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    gap: 5px;
+}
+.sozler{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    justify-content: space-between;
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    right: 10px;
+}
+.sozler h4{
+    padding: 5px;
+    background-color: #fff;
+    cursor: pointer;
+}
+.sozler i{
+    padding: 5px;
+    width: 34px ;
+    height: 34px;
+    border-radius: 50%;
+    background-color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+.sozler i:hover{
+    color: #29ACFF;
+}
+
+.sag_sol{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    justify-content: space-between;
+    position: absolute;
+    top: 140px;
+    left: 10px;
+    right: 10px;
+}
+.rolexdi:hover .sag_sol i {
+    opacity: 1;
+}
+.sag_sol i{
+    font-size: 20px;
+    padding: 10px;
+    width: 50px;
+    background-color: #fff;
+    cursor: pointer;
+    border-radius: 10px;
+    display: none;
+    transition: all 0.2s ease;
+}
+.sag_sol i:hover{
+    color: #29ACFF;
+}
+.rolexdi:hover .sag_sol i{
+    display: block;
+}
+
+.promotedd{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 40px;
+}
+.pro img{
+    width: 278px;
+    height: 278px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.sag_sol{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    justify-content: space-between;
+    position: absolute;
+    top: 140px;
+    left: 10px;
+    right: 10px;
+}
+.sag_sol i{
+    font-size: 20px;
+    padding: 10px;
+    width: 50px;
+    background-color: #fff;
+    cursor: pointer;
+    border-radius: 10px;
+    display: none;
+    transition: all 0.2s ease;
+}
+.sag_sol i:hover{
+    color: #29ACFF;
+}
+.pro:hover .sag_sol i{
+    display: block;
+}
+.pro{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    gap: 5px;
+}
+.btn button {
+    position: absolute;
+    left: 310px;
+    top: 20px;
+    padding: 5px;
+    border: none;
+    background-color: #E6E6E6;
+    cursor: pointer;
+}
+.btn {
+    position: relative;
+}
+.ikinci{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 44px;
+    margin-top: 80px;
+}
+.yoxladi img{
+    width: 278px;
+    height: 278px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.yoxladi{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    gap: 5px;
+}
+
+.sag_sol{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    justify-content: space-between;
+    position: absolute;
+    top: 140px;
+    left: 10px;
+    right: 10px;
+}
+.sag_sol i{
+    font-size: 20px;
+    padding: 10px;
+    width: 50px;
+    background-color: #fff;
+    cursor: pointer;
+    border-radius: 10px;
+    display: none;
+    transition: all 0.2s ease;
+}
+.sag_sol i:hover{
+    color: #29ACFF;
+}
+.yoxladi:hover .sag_sol i{
+    display: block;
+}
+.yoxladii{
+    position: relative;
+    top: -23px;
+}
+.yoxladii img{
+    width: 600px;
+    height: 320px;
+    border-radius: 10px;
+}
+.yoxladii p{
+    position: absolute;
+    top: 70px;
+    left: 30px;
+    right: 10px;
+    color: #fff;
+    font-size: 20px;
+}
+.yoxladii h2{
+    position: absolute;
+    top: 100px;
+    left: 20px;
+    right: 10px;
+    color: #fff;
+    width: 300px;
+    font-size: 45px;
+}
+.yoxladii button{
+    position: absolute;
+    width: 150px;
+    padding: 13px;
+    border: none;
+    background-color: #fff;
+    border-radius: 10px;
+    top: 250px;
+    left: 420px;
+    cursor: pointer;
+}
+.watchh{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 40px;
+}
+.wat img{
+    width: 278px;
+    height: 278px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.sag_sol{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    justify-content: space-between;
+    position: absolute;
+    top: 140px;
+    left: 10px;
+    right: 10px;
+}
+.sag_sol i{
+    font-size: 20px;
+    padding: 10px;
+    width: 50px;
+    background-color: #fff;
+    cursor: pointer;
+    border-radius: 10px;
+    display: none;
+    transition: all 0.2s ease;
+}
+.sag_sol i:hover{
+    color: #29ACFF;
+}
+.wat:hover .sag_sol i{
+    display: block;
+}
+.wat{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    gap: 5px;
+}
+.btnlar button {
+    position: absolute;
+    left: 310px;
+    top: 20px;
+    padding: 5px;
+    border: none;
+    background-color: #E6E6E6;
+    cursor: pointer;
+}
+.btnlar {
+    position: relative;
+}
+.btn2 button {
+    position: absolute;
+    left: 925px;
+    top: 20px;
+    padding: 5px;
+    border: none;
+    background-color: #E6E6E6;
+    cursor: pointer;
+}
+.btn2 {
+    position: relative;
+}
+.satm{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 70px;
+}
+.sath img{
+    width: 278px;
+    height: 278px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.sag_sol{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    justify-content: space-between;
+    position: absolute;
+    top: 140px;
+    left: 10px;
+    right: 10px;
+}
+.sag_sol i{
+    font-size: 20px;
+    padding: 10px;
+    width: 50px;
+    background-color: #fff;
+    cursor: pointer;
+    border-radius: 10px;
+    display: none;
+    transition: all 0.2s ease;
+}
+.sag_sol i:hover{
+    color: #29ACFF;
+}
+.sath:hover .sag_sol i{
+    display: block;
+}
+.sath{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    gap: 5px;
+}
+.buton button {
+    position: absolute;
+    left: 925px;
+    top: 20px;
+    padding: 5px;
+    border: none;
+    background-color: #E6E6E6;
+    cursor: pointer;
+}
+.buton {
+    position: relative;
+}
+.deta{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 70px;
+}
+.sathh img{
+    width: 278px;
+    height: 278px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.sag_sol{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    justify-content: space-between;
+    position: absolute;
+    top: 140px;
+    left: 10px;
+    right: 10px;
+}
+.sag_sol i{
+    font-size: 20px;
+    padding: 10px;
+    width: 50px;
+    background-color: #fff;
+    cursor: pointer;
+    border-radius: 10px;
+    display: none;
+    transition: all 0.2s ease;
+}
+.sag_sol i:hover{
+    color: #29ACFF;
+}
+.sathh:hover .sag_sol i{
+    display: block;
+}
+.sathh{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    gap: 5px;
+}
+
+.data{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 70px;
+}
+.sathhh img{
+    width: 278px;
+    height: 278px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.sag_sol{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    justify-content: space-between;
+    position: absolute;
+    top: 140px;
+    left: 10px;
+    right: 10px;
+}
+.sag_sol i{
+    font-size: 20px;
+    padding: 10px;
+    width: 50px;
+    background-color: #fff;
+    cursor: pointer;
+    border-radius: 10px;
+    display: none;
+    transition: all 0.2s ease;
+}
+.sag_sol i:hover{
+    color: #29ACFF;
+}
+.sathhh:hover .sag_sol i{
+    display: block;
+}
+.sathhh{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    gap: 5px;
+}
+.butonn button {
+    position: absolute;
+    left: 310px;
+    top: 20px;
+    padding: 5px;
+    border: none;
+    background-color: #E6E6E6;
+    cursor: pointer;
+}
+.butonn {
+    position: relative;
+}
+.saathlar{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 70px;
+}
+.satmm img{
+    width: 278px;
+    height: 278px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.sag_sol{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    justify-content: space-between;
+    position: absolute;
+    top: 140px;
+    left: 10px;
+    right: 10px;
+}
+.sag_sol i{
+    font-size: 20px;
+    padding: 10px;
+    width: 50px;
+    background-color: #fff;
+    cursor: pointer;
+    border-radius: 10px;
+    display: none;
+    transition: all 0.2s ease;
+}
+.sag_sol i:hover{
+    color: #29ACFF;
+}
+.satmm:hover .sag_sol i{
+    display: block;
+}
+.satmm{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    gap: 5px;
+}
+.butonnn button {
+    position: absolute;
+    left: 925px;
+    top: 20px;
+    padding: 5px;
+    border: none;
+    background-color: #E6E6E6;
+    cursor: pointer;
+}
+.butonnn {
+    position: relative;
+}
+.sozlerrr{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-top: 60px;
+}
+.sozlerdi img{
+    width: 278px;
+    height: 278px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.sag_sol{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    justify-content: space-between;
+    position: absolute;
+    top: 140px;
+    left: 10px;
+    right: 10px;
+}
+.sag_sol i{
+    font-size: 20px;
+    padding: 10px;
+    width: 50px;
+    background-color: #fff;
+    cursor: pointer;
+    border-radius: 10px;
+    display: none;
+    transition: all 0.2s ease;
+}
+.sag_sol i:hover{
+    color: #29ACFF;
+}
+.sozlerdi:hover .sag_sol i{
+    display: block;
+}
+.sozlerdi{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    gap: 5px;
+}
+.birinci {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    border: 1px solid;
+    position: relative;
+    left: 0;
+    border-radius: 10px;
+    height: 370px;
+    padding: 35px;
+    border-color: #cecece;
+}
+.birinci img{
+    width: 90px;
+}
+.birinci p{
+    text-align: center;
+}
+
+.wotlar{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 70px;
+    position: relative;
+}
+.wot img{
+    width: 278px;
+    height: 278px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.sag_sol{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    justify-content: space-between;
+    position: absolute;
+    top: 140px;
+    left: 10px;
+    right: 10px;
+}
+.sag_sol i{
+    font-size: 20px;
+    padding: 10px;
+    width: 50px;
+    background-color: #fff;
+    cursor: pointer;
+    border-radius: 10px;
+    display: none;
+    transition: all 0.2s ease;
+}
+.sag_sol i:hover{
+    color: #29ACFF;
+}
+.wot:hover .sag_sol i{
+    display: block;
+}
+.wot{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    gap: 5px;
+}
+
+.son {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 20px;
+    margin-top: 70px;
+    position: relative;
+}
+
+.sonn {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    gap: 5px;
+}
+
+.sonn img {
+    width: 278px;
+    height: 278px;
+    border-radius: 10px;
+    cursor: pointer;
+    object-fit: cover;
+}
+.sag_sol{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    justify-content: space-between;
+    position: absolute;
+    top: 140px;
+    left: 10px;
+    right: 10px;
+}
+.sag_sol i{
+    font-size: 20px;
+    padding: 10px;
+    width: 50px;
+    background-color: #fff;
+    cursor: pointer;
+    border-radius: 10px;
+    display: none;
+    transition: all 0.2s ease;
+}
+.sag_sol i:hover{
+    color: #29ACFF;
+}
+.sonn:hover .sag_sol i{
+    display: block;
+}
+.axir {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-size: 22px;
+    border: 1px solid;
+    position: relative;
+    border-radius: 10px;
+    width: 600px;
+    height: 370px;
+    padding: 35px;
+    border-color: #cecece;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+.axir:hover{
+    color: #29ACFF;
+}
+.reqemler{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 60px;
+}
+.reqem1{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.reqem2{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.reqemler p{
+    padding: 7px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border-radius: 5px;
+}
+.reqemler p:hover{
+    background: #E6E6E6;
+}
+.reqemler i{
+    padding: 7px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border-radius: 5px;
+}
+.reqemler i:hover{
+    background: #E6E6E6;
+}
+.savee{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    margin-top: 50px;
+    width: 233px;
+    border: 1px solid;
+    padding: 10px 0px;
+    height: 44px;
+    color: #191919;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin: 50px auto 0;
+}
+.savee:hover{
+    background-color: #E8E8E8;
+}
+.asagi {
+    margin-top: 100px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background-color: #EFECEA;
+    align-items: center;
+    width: 100%;
+    margin-left: calc(50% - 50vw);
+    max-width: none;
+}
+.magazinn{
+    position: relative;
+}
+.magazinn h1{
+    position: absolute;
+    left: -600px;
+    width: 1000px;
+    top: -30px;
+}
+.esass{
+    display: flex;
+    gap: 50px;
+}
+.profil img{
+    width: 578px;
+    height: 289px;
+    border-radius: 10px;
+}
+.profil2 img{
+    width: 578px;
+    height: 289px;
+    border-radius: 10px;
+}
+.hesab img{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+.profil{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    cursor: pointer;
+}
+.profil h3{
+    width: 550px;
+}
+.profil2 h3{
+    width: 570px;
+}
+.hesab2 img{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+.profil2{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    cursor: pointer;
+}
+.hesab{
+    display: flex;
+    gap: 10px;
+}
+.hesab2{
+    display: flex;
+    gap: 10px;
+}
+.btnn button{
+    padding: 10px;
+    width: 200px;
+    background: none;
+    border: 1px solid;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-top: 50px;
+}
+.profil {
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.profil img {
+    transition: transform 0.4s ease;
+    border-radius: 10px;
+}
+
+.profil:hover img {
+    transform: scale(1.05);
+}
+.profil2 {
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.profil2 img {
+    transition: transform 0.4s ease;
+    border-radius: 10px;
+}
+
+.profil2:hover img {
+    transform: scale(1.05);
+}
+.nextcard {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+    cursor: pointer;
+    position: absolute;
+    left: 920px;
+    border: 1px solid;
+    width: 278px;
+    height: 369px;
+    top: 2px;
+    border-radius: 10px;
+    border-color: rgb(189, 189, 189);
+}
+
+.nextcard h4,
+.nextcard p {
+    margin: 0;
+}
+.buyer-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 20px;
+    height: 370px;
+    padding: 25px;
+    border: 1px solid #cecece;
+    border-radius: 10px;
+}
+
+.buyer-card img {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+}
+
+.buyer-card h4 {
+    font-size: 22px;
+}
+
+.buyer-card p {
+    color: #666;
+    line-height: 1.5;
+}
+.buyer-card .sozler,
+.buyer-card .sag_sol {
+    display: none;
+}
+.news-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    padding: 25px;
+    border-radius: 10px;
+    position: relative;
+    top: -35px;
+}
+
+.news-card .sozler,
+.news-card .sag_sol {
+    display: none;
+}
+
+.news-card img {
+    width: 566px;
+    height: 300px;
+    object-fit: cover;
+}
+
+.news-card h4,
+.news-card p {
+    position: absolute;
+    left: 45px;
+    color: white;
+    z-index: 2;
+}
+
+.news-card h4 {
+    top: 150px;
+}
+
+.news-card p {
+    top: 190px;
+    width: 150px;
+    font-size: 25px;
+}
+
+.news-card button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    background-color: #ffffff;
+    color: rgb(0, 0, 0);
+    cursor: pointer;
+    position: absolute;
+    left: 400px;
+    top: 250px;
+    z-index: 2;
+}
+.saatsekli {
+    user-select: none;
+    -webkit-user-drag: none;
+    cursor: pointer;
+}
+.profil_icon{
+    width: 38px;
+    height: 38px;
+}
+.login {
+    display: flex;
+    align-items: center;
+}
+
+#profilHisse {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    position: relative;
+}
+
+#profilHisse .profil_icon {
+    border-radius: 50%;
+    object-fit: cover;
+    cursor: pointer;
+}
+
+#profilHisse > i {
+    font-size: 23px;
+}
+
+#profilHisse .user {
+    display: none !important;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    width: 180px;
+    background: white;
+    border: 1px solid #eee;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+    border-radius: 10px;
+    z-index: 999;
+}
+
+#profilHisse .user.active {
+    display: block !important;
+}
+
+#profilHisse .user1 {
+    display: flex;
+    flex-direction: column;
+    padding: 8px;
+}
+
+#profilHisse .userr {
+    display: flex;
+    align-items: center;
+    padding: 12px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+#profilHisse .userr:hover {
+    background-color: #f2f2f2;
+    border-radius: 7px;
+}
+
+#profilHisse .userr p {
+    margin: 0;
+}
+#profilHisse {
+    position: relative;
+    align-items: center;
+    gap: 20px;
+}
+
+.profil_icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    object-fit: cover;
+    cursor: pointer;
+}
+
+#profilHisse .user {
+    display: none;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    width: 300px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    z-index: 9999;
+}
+
+#profilHisse .user.active {
+    display: block;
+}
+
+#profilHisse .user1 {
+    display: flex;
+    flex-direction: column;
+    padding: 12px;
+}
+
+#profilHisse .userr {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    cursor: pointer;
+}
+
+#profilHisse .userr:hover {
+    background: #f2f2f2;
+    border-radius: 7px;
+}
+.login h4 a{
+    color: black;
+    text-decoration: none;
+}
+#qeydiyyat a {
+    color: inherit;
+    text-decoration: none;
+}
+
+#qeydiyyat a:hover {
+    color: inherit;
+}
+
+/* ================================
+   TABLET — 601px - 1024px
+================================ */
+
+@media (min-width: 601px) and (max-width: 1024px) {
+
+    html, body {
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+    .container {
+        width: 100%;
+        padding: 0 20px;
+    }
+
+    .row {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    /* HEADER */
+
+    .header {
+        width: 100%;
+        height: auto;
+        min-height: 85px;
+        justify-content: space-between;
+        gap: 20px;
+    }
+
+    .input {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .input input {
+        width: 100%;
+    }
+
+    .login {
+        flex-shrink: 0;
+    }
+
+    /* NAVIGATION */
+
+    .secimler {
+        width: 100%;
+        gap: 25px;
+        justify-content: flex-start;
+        overflow-x: auto;
+        white-space: nowrap;
+        padding: 15px 0;
+    }
+
+    .secimler::-webkit-scrollbar {
+        display: none;
+    }
+
+    /* WATCH CAROUSEL */
+
+    .saatlar {
+        width: 100%;
+        overflow-x: auto;
+        gap: 15px;
+        padding: 5px;
+    }
+
+    .watchcard {
+        flex: 0 0 250px;
+        padding: 20px;
+    }
+
+    .watchcard img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+    }
+
+    /* FILTERS */
+
+    .secimm {
+        width: 100%;
+        justify-content: flex-start;
+        gap: 12px;
+        overflow-x: auto;
+        padding: 15px 0;
+    }
+
+    .secimm::-webkit-scrollbar {
+        display: none;
+    }
+
+    /* SALES */
+
+    .satis {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    /* PRODUCT SECTIONS */
+
+    .rolexler,
+    .promotedd,
+    .ikinci,
+    .watchh,
+    .satm,
+    .deta,
+    .data,
+    .saathlar,
+    .sozlerrr,
+    .wotlar,
+    .son {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+        width: 100%;
+        margin-top: 35px;
+        align-items: stretch;
+    }
+
+    .rolexdi,
+    .pro,
+    .yoxladi,
+    .wat,
+    .sath,
+    .sathh,
+    .sathhh,
+    .satmm,
+    .sozlerdi,
+    .wot,
+    .sonn {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .rolexdi img,
+    .pro img,
+    .yoxladi img,
+    .wat img,
+    .sath img,
+    .sathh img,
+    .sathhh img,
+    .satmm img,
+    .sozlerdi img,
+    .wot img,
+    .sonn img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 1 / 1;
+        object-fit: cover;
+    }
+
+    /* BUYER CARD */
+
+    .buyer-card {
+        width: 100%;
+        height: 100%;
+        min-height: 300px;
+    }
+
+    .buyer-card img {
+        width: 90px;
+        height: 90px;
+        aspect-ratio: auto;
+        object-fit: contain;
+    }
+
+    /* NEXT CARD */
+
+    .nextcard {
+        position: relative;
+        left: auto;
+        top: auto;
+        width: 100%;
+        height: 100%;
+        min-height: 300px;
+    }
+
+    /* IMAGE ARROWS */
+
+    .sag_sol {
+        top: 50%;
+        transform: translateY(-50%);
+        left: 8px;
+        right: 8px;
+        z-index: 5;
+    }
+
+    .sag_sol i {
+        display: none;
+    }
+
+    .rolexdi:hover .sag_sol i,
+    .pro:hover .sag_sol i,
+    .yoxladi:hover .sag_sol i,
+    .wat:hover .sag_sol i,
+    .sath:hover .sag_sol i,
+    .sathh:hover .sag_sol i,
+    .sathhh:hover .sag_sol i,
+    .satmm:hover .sag_sol i,
+    .sozlerdi:hover .sag_sol i,
+    .wot:hover .sag_sol i,
+    .sonn:hover .sag_sol i {
+        display: block;
+    }
+
+    /* PROMO */
+
+    .yoxladii {
+        width: 100%;
+        top: 0;
+    }
+
+    .yoxladii img {
+        width: 100%;
+        height: 300px;
+        object-fit: cover;
+    }
+
+    .yoxladii button {
+        left: auto;
+        right: 20px;
+    }
+
+    /* NEWS */
+
+    .news-card {
+        width: 100%;
+        padding: 10px;
+        top: 0;
+    }
+
+    .news-card img {
+        width: 100%;
+        height: 280px;
+        object-fit: cover;
+    }
+
+    .news-card h4 {
+        left: 25px;
+        top: 130px;
+    }
+
+    .news-card p {
+        left: 25px;
+        top: 165px;
+    }
+
+    .news-card button {
+        left: auto;
+        right: 20px;
+        top: 220px;
+    }
+
+    /* BUTTONS */
+
+    .btn,
+    .btnlar,
+    .btn2,
+    .buton,
+    .butonn,
+    .butonnn {
+        width: 100%;
+    }
+
+    .btn button,
+    .btnlar button,
+    .btn2 button,
+    .buton button,
+    .butonn button,
+    .butonnn button {
+        position: static;
+        margin-top: 10px;
+    }
+
+    /* PAGINATION */
+
+    .reqemler {
+        width: 100%;
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    /* FOOTER */
+
+    .asagi {
+        width: 100%;
+        margin-left: 0;
+        padding: 30px 20px;
+    }
+
+    .magazinn h1 {
+        position: static;
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .esass {
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .profil,
+    .profil2 {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .profil img,
+    .profil2 img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 2 / 1;
+        object-fit: cover;
+    }
+
+    .profil h3,
+    .profil2 h3 {
+        width: 100%;
+    }
+}
+
+
+/* ================================
+   MOBILE — 600px və aşağı
+================================ */
+
+@media (max-width: 600px) {
+
+    html, body {
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+    .container {
+        width: 100%;
+        padding: 0 12px;
+        overflow: hidden;
+    }
+
+    .row {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+    }
+
+    /* HEADER */
+
+    .header {
+        width: 100%;
+        height: auto;
+        min-height: 75px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 12px;
+        padding: 12px 0;
+    }
+
+    .logo {
+        max-width: 55%;
+    }
+
+    .logo img {
+        max-width: 100%;
+    }
+
+    .input {
+        width: 100%;
+        flex: 0 0 100%;
+        order: 3;
+    }
+
+    .input input {
+        width: 100%;
+        height: 45px;
+    }
+
+    .input i {
+        top: 13px;
+    }
+
+    .login {
+        gap: 5px;
+        font-size: 13px;
+    }
+
+    .login i {
+        font-size: 17px;
+    }
+
+    #profilHisse {
+        gap: 10px;
+    }
+
+    #profilHisse .user {
+        width: 230px;
+    }
+
+    /* NAVIGATION */
+
+    .secimler {
+        width: 100%;
+        justify-content: flex-start;
+        gap: 22px;
+        overflow-x: auto;
+        white-space: nowrap;
+        padding: 15px 0;
+    }
+
+    .secimler::-webkit-scrollbar {
+        display: none;
+    }
+
+    .menu {
+        margin-top: 15px;
+        padding: 5px 0;
+    }
+
+    /* WATCH CAROUSEL */
+
+    .Rolex {
+        width: 100%;
+    }
+
+    .saatlar {
+        width: 100%;
+        overflow-x: auto;
+        gap: 12px;
+        padding: 5px;
+    }
+
+    .saatlar::-webkit-scrollbar {
+        display: none;
+    }
+
+    .watchcard {
+        flex: 0 0 220px;
+        padding: 15px;
+    }
+
+    .watchcard img {
+        width: 100%;
+        height: 160px;
+        object-fit: cover;
+    }
+
+    /* FILTERS */
+
+    .secimm {
+        width: 100%;
+        justify-content: flex-start;
+        gap: 10px;
+        overflow-x: auto;
+        margin-top: 30px;
+        padding: 12px 0;
+    }
+
+    .secimm::-webkit-scrollbar {
+        display: none;
+    }
+
+    .secimlerr,
+    .filter {
+        flex-shrink: 0;
+        white-space: nowrap;
+    }
+
+    .rolexx {
+        margin-top: 20px;
+    }
+
+    /* SALES */
+
+    .satis {
+        width: 100%;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 25px;
+    }
+
+    .satis1 {
+        width: 100%;
+    }
+
+    .satis2,
+    .satis3 {
+        font-size: 13px;
+    }
+
+    .satis3 select {
+        padding: 7px;
+    }
+
+    /* ALL PRODUCT SECTIONS */
+
+    .rolexler,
+    .promotedd,
+    .ikinci,
+    .watchh,
+    .satm,
+    .deta,
+    .data,
+    .saathlar,
+    .sozlerrr,
+    .wotlar,
+    .son {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+        width: 100%;
+        margin-top: 25px;
+        align-items: stretch;
+    }
+
+    .rolexdi,
+    .pro,
+    .yoxladi,
+    .wat,
+    .sath,
+    .sathh,
+    .sathhh,
+    .satmm,
+    .sozlerdi,
+    .wot,
+    .sonn {
+        width: 100%;
+        min-width: 0;
+        gap: 5px;
+    }
+
+    .rolexdi img,
+    .pro img,
+    .yoxladi img,
+    .wat img,
+    .sath img,
+    .sathh img,
+    .sathhh img,
+    .satmm img,
+    .sozlerdi img,
+    .wot img,
+    .sonn img {
+        display: block;
+        width: 100%;
+        height: auto;
+        aspect-ratio: 1 / 1;
+        object-fit: cover;
+        border-radius: 8px;
+    }
+
+    .rolexdi h3,
+    .pro h3,
+    .yoxladi h3,
+    .wat h3,
+    .sath h3,
+    .sathh h3,
+    .sathhh h3,
+    .satmm h3,
+    .sozlerdi h3,
+    .wot h3,
+    .sonn h3 {
+        font-size: 13px;
+        overflow-wrap: anywhere;
+    }
+
+    .rolexdi p,
+    .pro p,
+    .yoxladi p,
+    .wat p,
+    .sath p,
+    .sathh p,
+    .sathhh p,
+    .satmm p,
+    .sozlerdi p,
+    .wot p,
+    .sonn p {
+        font-size: 12px;
+        overflow-wrap: anywhere;
+    }
+
+    /* IMAGE LABELS */
+
+    .sozler {
+        top: 5px;
+        left: 5px;
+        right: 5px;
+        gap: 5px;
+    }
+
+    .sozler h4 {
+        font-size: 10px;
+        padding: 4px;
+    }
+
+    .sozler i {
+        width: 27px;
+        height: 27px;
+        font-size: 12px;
+    }
+
+    /* ARROWS — ONLY ON HOVER */
+
+    .sag_sol {
+        top: 50%;
+        transform: translateY(-50%);
+        left: 5px;
+        right: 5px;
+        gap: 5px;
+        z-index: 5;
+    }
+
+    .sag_sol i {
+        display: none;
+        width: 32px;
+        padding: 7px;
+        font-size: 14px;
+        text-align: center;
+    }
+
+    .rolexdi:hover .sag_sol i,
+    .pro:hover .sag_sol i,
+    .yoxladi:hover .sag_sol i,
+    .wat:hover .sag_sol i,
+    .sath:hover .sag_sol i,
+    .sathh:hover .sag_sol i,
+    .sathhh:hover .sag_sol i,
+    .satmm:hover .sag_sol i,
+    .sozlerdi:hover .sag_sol i,
+    .wot:hover .sag_sol i,
+    .sonn:hover .sag_sol i {
+        display: block;
+    }
+
+    /* BUYER CARD */
+
+    .buyer-card {
+        width: 100%;
+        min-height: 230px;
+        height: 100%;
+        padding: 12px;
+        gap: 10px;
+    }
+
+    .buyer-card img {
+        width: 55px;
+        height: 55px;
+        aspect-ratio: auto;
+        object-fit: contain;
+    }
+
+    .buyer-card h4 {
+        font-size: 15px;
+    }
+
+    .buyer-card p {
+        font-size: 12px;
+        line-height: 1.4;
+    }
+
+    /* NEXT CARD */
+
+    .nextcard {
+        position: relative;
+        left: auto;
+        top: auto;
+        width: 100%;
+        height: 100%;
+        min-height: 230px;
+        padding: 10px;
+        font-size: 13px;
+    }
+
+    /* PROMO */
+
+    .yoxladii {
+        width: 100%;
+        top: 0;
+    }
+
+    .yoxladii img {
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+    }
+
+    .yoxladii p {
+        top: 35px;
+        left: 15px;
+        font-size: 13px;
+    }
+
+    .yoxladii h2 {
+        top: 65px;
+        left: 15px;
+        width: 65%;
+        font-size: 25px;
+    }
+
+    .yoxladii button {
+        top: auto;
+        bottom: 15px;
+        left: auto;
+        right: 15px;
+        width: auto;
+        padding: 10px;
+    }
+
+    /* NEWS CARD */
+
+    .news-card {
+        width: 100%;
+        min-width: 0;
+        padding: 5px;
+        top: 0;
+        gap: 10px;
+    }
+
+    .news-card img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 1 / 1;
+        object-fit: cover;
+    }
+
+    .news-card h4 {
+        left: 12px;
+        top: 45%;
+        font-size: 12px;
+    }
+
+    .news-card p {
+        left: 12px;
+        top: 55%;
+        width: 80%;
+        font-size: 15px;
+    }
+
+    .news-card button {
+        left: auto;
+        right: 10px;
+        top: auto;
+        bottom: 15px;
+        padding: 7px;
+        font-size: 11px;
+    }
+
+    /* BUTTONS */
+
+    .btn,
+    .btnlar,
+    .btn2,
+    .buton,
+    .butonn,
+    .butonnn {
+        width: 100%;
+    }
+
+    .btn button,
+    .btnlar button,
+    .btn2 button,
+    .buton button,
+    .butonn button,
+    .butonnn button {
+        position: static;
+        margin-top: 8px;
+        max-width: 100%;
+    }
+
+    /* PAGINATION */
+
+    .reqemler {
+        width: 100%;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 30px;
+    }
+
+    .reqem1,
+    .reqem2 {
+        gap: 5px;
+        flex-wrap: wrap;
+    }
+
+    .reqemler p,
+    .reqemler i {
+        padding: 6px;
+        font-size: 13px;
+    }
+
+    .savee {
+        max-width: 100%;
+    }
+
+    /* FOOTER */
+
+    .asagi {
+        width: 100%;
+        margin-left: 0;
+        margin-top: 60px;
+        padding: 25px 12px;
+        gap: 20px;
+    }
+
+    .magazinn {
+        width: 100%;
+    }
+
+    .magazinn h1 {
+        position: static;
+        width: 100%;
+        font-size: 22px;
+        margin-bottom: 15px;
+    }
+
+    .esass {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .profil,
+    .profil2 {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .profil img,
+    .profil2 img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 16 / 9;
+        object-fit: cover;
+    }
+
+    .profil h3,
+    .profil2 h3 {
+        width: 100%;
+        font-size: 16px;
+    }
+
+    .hesab img,
+    .hesab2 img {
+        width: 35px;
+        height: 35px;
+    }
+
+    .btnn button {
+        margin-top: 20px;
+    }
+}
+
+/* WIDTH DÜZƏLİŞLƏRİ */
+
+@media (min-width: 601px) and (max-width: 1024px) {
+
+    .container {
+        padding-left: 25px;
+        padding-right: 25px;
+    }
+
+    .rolexler,
+    .promotedd,
+    .ikinci,
+    .watchh,
+    .satm,
+    .deta,
+    .data,
+    .saathlar,
+    .sozlerrr,
+    .wotlar,
+    .son {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        column-gap: 22px;
+        row-gap: 30px;
+    }
+
+    .rolexdi,
+    .pro,
+    .yoxladi,
+    .wat,
+    .sath,
+    .sathh,
+    .sathhh,
+    .satmm,
+    .sozlerdi,
+    .wot,
+    .sonn,
+    .buyer-card,
+    .nextcard,
+    .news-card {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+    }
+
+    .rolexdi img,
+    .pro img,
+    .yoxladi img,
+    .wat img,
+    .sath img,
+    .sathh img,
+    .sathhh img,
+    .satmm img,
+    .sozlerdi img,
+    .wot img,
+    .sonn img {
+        width: 100%;
+        aspect-ratio: 1 / 1;
+        height: auto;
+    }
+
+    .esass {
+        gap: 25px;
+    }
+
+    .profil h3,
+    .profil2 h3 {
+        font-size: 16px;
+        overflow-wrap: break-word;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .container {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    .rolexler,
+    .promotedd,
+    .ikinci,
+    .watchh,
+    .satm,
+    .deta,
+    .data,
+    .saathlar,
+    .sozlerrr,
+    .wotlar,
+    .son {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        column-gap: 10px;
+        row-gap: 25px;
+    }
+
+    .rolexdi,
+    .pro,
+    .yoxladi,
+    .wat,
+    .sath,
+    .sathh,
+    .sathhh,
+    .satmm,
+    .sozlerdi,
+    .wot,
+    .sonn,
+    .buyer-card,
+    .nextcard,
+    .news-card {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+    }
+
+    .rolexdi img,
+    .pro img,
+    .yoxladi img,
+    .wat img,
+    .sath img,
+    .sathh img,
+    .sathhh img,
+    .satmm img,
+    .sozlerdi img,
+    .wot img,
+    .sonn img {
+        width: 100%;
+        aspect-ratio: 1 / 1;
+        height: auto;
+    }
+
+    .rolexdi h3,
+    .pro h3,
+    .yoxladi h3,
+    .wat h3,
+    .sath h3,
+    .sathh h3,
+    .sathhh h3,
+    .satmm h3,
+    .sozlerdi h3,
+    .wot h3,
+    .sonn h3 {
+        font-size: 12px;
+        line-height: 1.4;
+    }
+
+    .rolexdi p,
+    .pro p,
+    .yoxladi p,
+    .wat p,
+    .sath p,
+    .sathh p,
+    .sathhh p,
+    .satmm p,
+    .sozlerdi p,
+    .wot p,
+    .sonn p {
+        font-size: 11px;
+        line-height: 1.4;
+    }
+
+    .esass {
+        width: 100%;
+    }
+
+    .profil h3,
+    .profil2 h3 {
+        width: 100%;
+        font-size: 15px;
+    }
+
+    .satis3 select {
+        max-width: 145px;
+    }
+}
+@media (min-width: 601px) and (max-width: 1024px) {
+
+    .hesab img,
+    .hesab2 img {
+        width: 40px !important;
+        height: 40px !important;
+        min-width: 40px;
+        max-width: 40px;
+        object-fit: cover;
+        flex-shrink: 0;
+    }
+
+}
+@media (min-width: 601px) and (max-width: 1024px) {
+
+    .Rolex {
+        width: 100%;
+        min-width: 0;
+        overflow: hidden;
+    }
+
+    .saatlar {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        overflow-x: auto;
+        overflow-y: hidden;
+        flex-wrap: nowrap;
+    }
+
+    .watchcard {
+        flex: 0 0 250px;
+        max-width: 250px;
+    }
+
+    .secimm {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        overflow-x: auto;
+        overflow-y: hidden;
+        flex-wrap: nowrap;
+    }
+
+}
+@media (max-width: 600px) {
+    .secimler {
+        display: none !important;
+    }
+}
+/* MENU */
+.header > .menu {
+    display: none;
+}
+
+.menuu {
+    background: #fff;
+    width: 300px;
+    max-width: 85%;
+    height: 100vh;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    position: fixed;
+    top: 0;
+    left: -320px;
+    z-index: 999999;
+    overflow-y: auto;
+    transition: left 0.3s ease;
+}
+
+.menuu.active {
+    left: 0;
+}
+
+/* PLANŞET */
+@media (min-width: 601px) and (max-width: 1024px) {
+    .header > .menu {
+        display: none !important;
+    }
+
+    .menuu {
+        display: none !important;
+    }
+
+    .secimler {
+        display: flex !important;
+    }
+}
+
+/* TELEFON */
+@media (max-width: 600px) {
+    .header > .menu {
+        display: flex !important;
+        align-items: center;
+        margin: 0;
+        padding: 10px;
+        font-size: 22px;
+    }
+
+    .secimler {
+        display: none !important;
+    }
+}
+.menuu {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 25px;
+}
+
+.menuu a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+}
+@media (max-width: 600px) {
+
+    .header {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        width: 100%;
+        padding: 10px 0;
+    }
+
+    .logo {
+        max-width: 45%;
+        flex-shrink: 1;
+    }
+
+    .logo img {
+        width: 100%;
+        max-width: 150px;
+        height: auto;
+    }
+
+    .header > .menu {
+        display: flex !important;
+        flex-shrink: 0;
+        margin: 0;
+        padding: 5px;
+        font-size: 22px;
+    }
+
+    .login {
+        flex-shrink: 0;
+        font-size: 12px;
+        gap: 5px;
+    }
+
+    .login i {
+        font-size: 16px;
+    }
+
+    .input {
+        order: 3;
+        flex: 0 0 100%;
+        width: 100%;
+    }
+
+    .input input {
+        width: 100%;
+        height: 42px;
+    }
+
+    .input i {
+        top: 11px;
+    }
+
+    #profilHisse {
+        gap: 8px;
+    }
+}
+
+/* HONOR X8b - MOBILE HEADER */
+@media screen and (max-width: 600px) {
+
+    .header {
+        display: flex !important;
+        flex-wrap: nowrap !important;
+        justify-content: space-between !important;
+        align-items: center !important;
+        gap: 8px !important;
+        width: 100% !important;
+        height: auto !important;
+        min-height: 65px;
+        padding: 10px !important;
+    }
+
+    .header > .menu {
+        display: flex !important;
+        flex-shrink: 0;
+        order: 1;
+        margin: 0 !important;
+        padding: 5px !important;
+    }
+
+    .header > .logo {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex: 1;
+        min-width: 0;
+        order: 2;
+    }
+
+    .header > .logo img {
+        width: 120px;
+        max-width: 100%;
+        height: auto;
+    }
+
+    .header > .login {
+        display: flex !important;
+        align-items: center;
+        justify-content: flex-end;
+        flex-shrink: 0;
+        order: 3;
+        gap: 5px;
+        font-size: 12px;
+        white-space: nowrap;
+    }
+
+    .header > .login i {
+        font-size: 18px;
+    }
+
+    #profilHisse {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+    }
+
+    .profil_icon {
+        width: 32px !important;
+        height: 32px !important;
+    }
+
+    .header > .input {
+        display: flex;
+        flex: 0 0 100%;
+        order: 4;
+        width: 100%;
+        min-width: 0;
+    }
+
+    .header > .input input {
+        width: 100%;
+        height: 42px;
+    }
+
+    .header > .input i {
+        top: 11px;
+        font-size: 18px;
+    }
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    height: 100px;
+    width: 100%;
+}
+
+.header > .input {
+    flex: 1;
+    max-width: 600px;
+    min-width: 0;
+}
+
+.header > .input input {
+    width: 100%;
+}
+.secimler {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    width: 100%;
+    flex-wrap: nowrap;
+}
+
+.secimler > div {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+@media (max-width: 600px) {
+
+    .header {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        gap: 15px;
+        width: 100%;
+        height: auto;
+        padding: 15px;
+    }
+
+    .header > .menu {
+        display: flex !important;
+        align-items: center;
+        order: 1;
+    }
+
+    .header > .logo {
+        order: 2;
+        margin: 0;
+    }
+
+    .header > .logo img {
+        width: 120px;
+    }
+
+    .header > .login {
+        order: 3;
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        font-size: 12px;
+        white-space: nowrap;
+    }
+
+    .header > .input {
+        order: 4;
+        width: 100%;
+        flex: 0 0 100%;
+        margin: 0;
+    }
+
+    .header > .input input {
+        width: 100%;
+        height: 42px;
+    }
+}
+/* HEADER RESPONSIVE */
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    width: 100%;
+    height: 100px;
+}
+
+.header .input {
+    flex: 1;
+    max-width: 600px;
+    min-width: 0;
+}
+
+.header .input input {
+    width: 100%;
+}
+
+/* TABLET */
+@media (min-width: 601px) and (max-width: 1024px) {
+    .header {
+        gap: 20px;
+    }
+
+    .header .input {
+        flex: 1;
+    }
+
+    .header .input input {
+        width: 100%;
+    }
+
+    .login {
+        flex-shrink: 0;
+    }
+}
+
+/* TELEFON */
+@media (max-width: 600px) {
+    .header {
+        display: grid;
+        grid-template-columns: 35px minmax(0, 1fr) auto;
+        grid-template-rows: 45px 42px;
+        align-items: center;
+        column-gap: 8px;
+        row-gap: 12px;
+        height: auto;
+        padding: 10px 0;
+    }
+
+    .header > .menu {
+        display: flex !important;
+        grid-column: 1;
+        grid-row: 1;
+        align-items: center;
+        justify-content: center;
+        margin: 0;
+        padding: 0;
+        font-size: 22px;
+    }
+
+    .header > .logo {
+        grid-column: 2;
+        grid-row: 1;
+        display: flex;
+        justify-content: center;
+        min-width: 0;
+    }
+
+    .header > .logo img {
+        width: 120px;
+        max-width: 100%;
+        height: auto;
+    }
+
+    .header > .login {
+        grid-column: 3;
+        grid-row: 1;
+        display: flex !important;
+        align-items: center;
+        justify-content: flex-end;
+        gap: 5px;
+        font-size: 11px;
+        white-space: nowrap;
+    }
+
+    .header > .login i {
+        font-size: 18px;
+    }
+
+    #profilHisse {
+        gap: 5px;
+    }
+
+    #profilHisse .profil_icon,
+    .profil_icon {
+        width: 32px !important;
+        height: 32px !important;
+        flex-shrink: 0;
+    }
+
+    .header > .input {
+        grid-column: 1 / 4;
+        grid-row: 2;
+        width: 100%;
+        max-width: none;
+        min-width: 0;
+    }
+
+    .header > .input input {
+        width: 100%;
+        height: 42px;
+    }
+
+    .header > .input i {
+        top: 11px;
+        font-size: 18px;
+    }
+
+    .secimler {
+        display: none !important;
+    }
+}
+@media (max-width: 600px) {
+    .header {
+        display: grid !important;
+        grid-template-columns: 35px minmax(0, 1fr) auto;
+        grid-template-rows: 45px 42px;
+        align-items: center;
+        column-gap: 8px;
+        row-gap: 12px;
+        width: 100%;
+        height: auto;
+        padding: 10px 0;
+    }
+
+    .header > .menu {
+        display: flex !important;
+        grid-column: 1;
+        grid-row: 1;
+        margin: 0;
+        padding: 0;
+    }
+
+    .header > .logo {
+        grid-column: 2;
+        grid-row: 1;
+        display: flex;
+        justify-content: center;
+        min-width: 0;
+    }
+
+    .header > .logo img {
+        width: 120px;
+        max-width: 100%;
+    }
+
+    .header > .login {
+        grid-column: 3;
+        grid-row: 1;
+        display: flex !important;
+        align-items: center;
+        gap: 5px;
+        white-space: nowrap;
+        font-size: 11px;
+    }
+
+    .header > .input {
+        grid-column: 1 / 4;
+        grid-row: 2;
+        width: 100%;
+        max-width: none;
+        min-width: 0;
+    }
+
+    .header > .input input {
+        width: 100%;
+        height: 42px;
+    }
+
+    .header > .input i {
+        top: 11px;
+    }
+
+    .secimler {
+        display: none !important;
+    }
+}
+@media (max-width: 600px) {
+    .news-card {
+        width: 100% !important;
+        grid-column: 1 / -1;
+        flex: 0 0 100%;
+    }
+
+    .news-card img {
+        width: 100% !important;
+        height: 200px;
+    }
+}
+@media (min-width: 601px) and (max-width: 1024px) {
+    .news-card {
+        width: 100% !important;
+        grid-column: 1 / -1;
+        flex: 0 0 100%;
+    }
+
+    .news-card img {
+        width: 100% !important;
+        height: 300px;
+    }
+}
+.secimler {
+    display: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    height: 0 !important;
+}
+
+@media (min-width: 601px) {
+    .Rolex {
+        margin-top: 0 !important;
+    }
+
+    .menu {
+        margin-top: 0 !important;
+    }
+}
+.menu{
+    display: flex;
+    align-items: center;
+    padding: 5px;
+    cursor: pointer;
+    margin-top: 50px;
+    position: relative;
+    left: -5px;
+    top: -10px;
+}
+@media (max-width: 600px) {
+    .header {
+        display: grid !important;
+        grid-template-columns: 35px minmax(0, 1fr) auto;
+        grid-template-rows: 45px 42px;
+        align-items: center !important;
+        column-gap: 8px;
+        row-gap: 12px;
+        padding: 10px 0 !important;
+    }
+
+    .header > .menu {
+        grid-column: 1;
+        grid-row: 1;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center;
+        position: static !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        top: auto !important;
+        left: auto !important;
+        height: 45px;
+    }
+
+    .header > .logo {
+        grid-column: 2;
+        grid-row: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .header > .login {
+        grid-column: 3;
+        grid-row: 1;
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        height: 45px;
+    }
+
+    .header > .input {
+        grid-column: 1 / 4;
+        grid-row: 2;
+    }
+}
+#profilHisse {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+#profilHisse .user {
+    display: none;
+    position: absolute;
+    top: 55px;
+    right: 0;
+    width: 230px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+    z-index: 99999;
+    overflow: hidden;
+}
+
+#profilHisse .user.active {
+    display: block;
+}
+
+#profilHisse .user1 {
+    display: flex;
+    flex-direction: column;
+    padding: 8px 0;
+}
+
+#profilHisse .user1 a,
+#profilHisse .user1 .userr {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 48px;
+    padding: 0 20px;
+    text-decoration: none;
+    color: #000;
+    cursor: pointer;
+}
+
+#profilHisse .user1 p {
+    margin: 0;
+    padding: 0;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+#profilHisse .user1 a:hover,
+#profilHisse .user1 .userr:hover {
+    background: #f2f2f2;
+}

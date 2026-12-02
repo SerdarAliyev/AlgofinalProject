@@ -54,6 +54,6 @@ btn.addEventListener("click", (e) => {
         localStorage.removeItem("redirectAfterLogin");
         window.location.href = yonlendir;
     } else {
-        window.location.href = "profil.html";
+        window.location.href = "index.html";
     }
 });

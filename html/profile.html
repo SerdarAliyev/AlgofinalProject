@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="az">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profilim - Chrono24</title>
+    <link rel="stylesheet" href="../css/profile.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container">
+            <div class="row header-row">
+
+                <div class="logo">
+                    <a href="index.html"><img src="https://s.c24.media/images/default/logos/chrono24-logo.svg"
+                            alt="Chrono24 loqosu"></a>
+                </div>
+
+                <div class="search">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="Search through 708,848 watches worldwide">
+                </div>
+
+                <div class="header-right">
+                    <i class="far fa-bell"></i>
+                    <div id="profilHisse" style="display: none;">
+
+                        <img class="profil_icon"
+                            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCCxb5AeUN89cT4_xC1EmoIkGtT9d-2MxydNUaLRvv77ErFVTtMS3BQP4&s"
+                            alt="Profil şəkli">
+
+                        <div class="user">
+                            <div class="user1">
+                                <a href="profile.html">
+                                    <p>Profil</p>
+                                </a>
+                                <div class="userr">
+                                    <p>İstək siyahısı</p>
+                                </div>
+
+                                <div class="userr" id="logout">
+                                    <p>Hesabdan çıx</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    <nav class="navbar">
+        <div class="container">
+            <div class="row nav-row">
+                <a href="#">Buy a watch <i class="fas fa-chevron-down"></i></a>
+                <a href="#">Sell a watch <i class="fas fa-chevron-down"></i></a>
+                <a href="#">Best Deals</a>
+                <a href="#">Magazine</a>
+                <a href="#">Services <i class="fas fa-chevron-down"></i></a>
+                <a href="#">FAQ</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <div class="row main-row">
+
+            <aside class="sidebar">
+
+                <div class="menu-links">
+                    <a href="#"><i class="fas fa-border-all"></i> Overview</a>
+                    <a href="#"><i class="far fa-envelope"></i> Messages</a>
+                    <a href="#"><i class="fas fa-shopping-bag"></i> Buy</a>
+                    <a href="#"><i class="fas fa-tag"></i> Sell</a>
+                    <a href="#"><i class="far fa-heart"></i> Wishlist</a>
+                    <a href="#"><i class="far fa-bookmark"></i> Saved searches</a>
+                    <a href="#"><i class="far fa-clock"></i> Watch Collection</a>
+                    <a href="#"><i class="fas fa-history"></i> Chronography</a>
+                </div>
+
+                <div class="menu-bottom">
+                    <a href="#" class="active"><i class="far fa-user"></i> Profile</a>
+                    <a href="#"><i class="far fa-bell"></i> Notifications</a>
+                    <a href="#"><i class="fas fa-power-off"></i> Log out</a>
+                </div>
+
+                <div class="help">
+                    <h4>Help us improve Chrono24 for everyone!</h4>
+                    <p>Participate in compensated research and test new, unpublished features.</p>
+                    <a href="#">Register now</a>
+                </div>
+
+            </aside>
+
+            <section class="profile-content">
+
+                <div class="profile-user">
+
+                    <div class="avatar">
+                        <img id="profileImage" src="../images/user.png" alt="Profil şəkli">
+
+                        <input type="file" id="imageInput" accept="image/*" hidden>
+
+                        <button type="button" id="editImage">
+                            <i class="fas fa-camera"></i> Edit
+                        </button>
+                    </div>
+
+                    <div class="user-info">
+                        <h1 id="profileName">İstifadəçi</h1>
+                        <p>Customer ID: 011 990 175</p>
+                        <a href="#">View PIN <i class="fas fa-info-circle"></i></a>
+                    </div>
+
+                </div>
+
+                <div class="cards">
+
+                    <div class="profile-card">
+
+                        <div class="card-title">
+                            <h3>Login Information</h3>
+                            <button><i class="fas fa-pen"></i></button>
+                        </div>
+
+                        <div class="card-row">
+                            <span>Email address</span>
+                            <strong id="profileEmail">-</strong>
+                        </div>
+
+                        <div class="card-row">
+                            <span>Password</span>
+                            <strong>****************</strong>
+                        </div>
+
+                        <div class="google-login">
+                            <div>
+                                <i class="fab fa-google"></i>
+                                <span>Google</span>
+                            </div>
+                            <strong id="profileEmail">-</strong>
+                        </div>
+
+                    </div>
+
+                    <div class="profile-card">
+
+                        <div class="card-title">
+                            <h3>Billing Address</h3>
+                            <button><i class="fas fa-pen"></i></button>
+                        </div>
+
+                        <div class="card-row">
+                            <span>First name</span>
+                            <strong>-</strong>
+                        </div>
+
+                        <div class="card-row">
+                            <span>Last name</span>
+                            <strong>-</strong>
+                        </div>
+
+                        <div class="card-row">
+                            <span>Street</span>
+                            <strong>-</strong>
+                        </div>
+
+                        <div class="card-row">
+                            <span>ZIP code</span>
+                            <strong>-</strong>
+                        </div>
+
+                        <div class="card-row">
+                            <span>City</span>
+                            <strong>-</strong>
+                        </div>
+
+                        <div class="card-row">
+                            <span>Country</span>
+                            <strong>-</strong>
+                        </div>
+
+                    </div>
+
+                    <div class="profile-card">
+
+                        <div class="card-title">
+                            <h3>Personal information</h3>
+                            <button><i class="fas fa-pen"></i></button>
+                        </div>
+
+                        <div class="card-row">
+                            <span>Gender</span>
+                            <strong>-</strong>
+                        </div>
+
+                        <div class="card-row">
+                            <span>Date of birth</span>
+                            <strong>-</strong>
+                        </div>
+
+                        <div class="card-row">
+                            <span>Phone number</span>
+                            <strong>-</strong>
+                        </div>
+
+                        <div class="card-row">
+                            <span>Occupation</span>
+                            <strong>-</strong>
+                        </div>
+
+                        <div class="card-row">
+                            <span>Languages</span>
+                            <strong>-</strong>
+                        </div>
+
+                        <div class="card-row">
+                            <span>About me</span>
+                            <strong>-</strong>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="delete-account">
+                    <i class="far fa-trash-alt"></i>
+                    <a href="#">Delete account</a>
+                </div>
+
+            </section>
+
+        </div>
+    </main>
+    <script src="../js/profill.js"></script>
+</body>
+
+</html>

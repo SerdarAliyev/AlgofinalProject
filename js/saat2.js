@@ -11,6 +11,11 @@ const data = document.querySelector(".data")
 const sozlerrr = document.querySelector(".sozlerrr")
 const wotlar = document.querySelector(".wotlar")
 const son = document.querySelector(".son")
+const sortSelect = document.querySelector(".sortSelect");
+
+
+let promMelumatlari = [];
+let saatMelumatlari = [];
 
 fetch("../data/foto.json")
     .then(res => res.json())
@@ -32,35 +37,39 @@ fetch("../data/foto.json")
 fetch("../data/secim.json")
     .then(res => res.json())
     .then(data => {
-        data.forEach((item) => {
+        secimm.innerHTML = `
+    <div class="filter">
+        <p>Filter(1)</p>
+    </div>
+`;
+
+        data.forEach(item => {
             secimm.innerHTML += `
-                <div class="secimlerr">
-                <option>${item.soz}</option>
+                <div class="secimlerr" 
+                     onclick="${item.link ? `window.location.href='${item.link}'` : ''}">
+                    ${item.soz}
                 </div>
             `;
         });
     })
     .catch(error => console.log("Seçim xətası:", error));
 
-secimm.innerHTML = `
-    <div class="filter">
-        <p>Filter(1)</p>
-    </div>
-`;
-
 
 
 fetch("../data/rolexx.json")
     .then(res => res.json())
     .then(data => {
+        saatMelumatlari = data;
         send_Data(data, rolexler);
     })
     .catch(error => console.log("Rolex xətası:", error));
 
 
+
 fetch("../data/prom.json")
     .then(res => res.json())
     .then(data => {
+           promMelumatlari = data;
         send_Data(data, promotedd);
     })
     .catch(error => console.log("Prom xətası:", error));
@@ -140,17 +149,39 @@ fetch("../data/sonsast.json")
 
 
 
+sortSelect.addEventListener("change", () => {
+
+    let secilmis = [...promMelumatlari];
+    let rolexSecilmis = [...saatMelumatlari];
+
+    if (sortSelect.value === "2") {
+        secilmis.sort((a, b) => qiymet(a.product_key) - qiymet(b.product_key));
+        rolexSecilmis.sort((a, b) => qiymet(a.product_key) - qiymet(b.product_key));
+    }
+
+    if (sortSelect.value === "3") {
+        secilmis.sort((a, b) => qiymet(b.product_key) - qiymet(a.product_key));
+        rolexSecilmis.sort((a, b) => qiymet(b.product_key) - qiymet(a.product_key));
+    }
+
+    promotedd.innerHTML = "";
+    rolexler.innerHTML = "";
+
+    send_Data(secilmis, promotedd);
+    send_Data(rolexSecilmis, rolexler);
+});
+function qiymet(metin) {
+    return Number(String(metin || "").replace(/[^\d]/g, ""));
+}
+
 function send_Data(data, send_div, klass = "") {
     data.forEach((card) => {
 
         let rolex = document.createElement("div");
 
-        rolex.className = `rolexdi ${klass || ""} ${
-
-            card.product_key === "Next" ? "nextcard" : ""
-        } ${
-            card.model === "Worry-Free Watch Purchases" ? "buyer-card" : ""
-        } ${card.sozd ? "news-card" : ""}`;
+        rolex.className = `rolexdi ${klass || ""} ${card.product_key === "Next" ? "nextcard" : ""
+            } ${card.model === "Worry-Free Watch Purchases" ? "buyer-card" : ""
+            } ${card.sozd ? "news-card" : ""}`;
 
         let sekiller = [
             card.product_img,

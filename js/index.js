@@ -34,7 +34,6 @@ try {
                     ${mark.map((item) => `
                         <a href="${item.link}">${item.name}</a>
                     `).join("")}
-                    <button>Display all</button>
                 </div>
             `;
         });

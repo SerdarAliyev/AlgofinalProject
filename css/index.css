@@ -223,7 +223,13 @@ img {
     font-size: 20px;
     margin-bottom: 20px;
 }
-
+.faq a{
+    text-decoration: none;
+    color: #000000;
+}
+.faq a:hover{
+    color: #29ACFF;
+}
 .banner_info {
     width: 100%;
 }
@@ -2907,6 +2913,9 @@ img {
 #profilHisse > i {
     font-size: 23px;
 }
+#profilHisse > i:hover {
+    color: #000000 !important;
+}
 
 #profilHisse .user {
     display: none !important;
@@ -2928,7 +2937,7 @@ img {
 #profilHisse .user1 {
     display: flex;
     flex-direction: column;
-    padding: 8px;
+    padding: 80px;
 }
 
 #profilHisse .userr {
@@ -3225,4 +3234,126 @@ img {
 .menuu a{
     text-decoration: none;
     color: black;
+}
+.navbar {
+    display: flex;
+    justify-content: flex-start;
+    gap: 67px;
+    width: 100%;
+    padding-left: 0;
+}
+#profilHisse .userr {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    width: 100%;
+    padding: 13px 15px;
+    box-sizing: border-box;
+}
+
+#profilHisse .userr a {
+    display: block;
+    width: 100%;
+    text-align: left;
+}
+
+#profilHisse .userr p {
+    margin: 0;
+    text-align: left;
+}
+#profilHisse .user1 {
+    padding: 12px !important;
+}
+
+#profilHisse .userr {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    width: 100%;
+    padding: 12px !important;
+    box-sizing: border-box;
+}
+
+#profilHisse .userr a,
+#profilHisse .userr p {
+    margin: 0;
+    padding: 0;
+    text-align: left;
+}
+#profilHisse .user1 {
+    display: flex;
+    flex-direction: column;
+    padding: 12px;
+    gap: 0;
+}
+
+#profilHisse .user1 > a,
+#profilHisse .user1 > .userr {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    width: 100%;
+    padding: 12px !important;
+    margin: 0;
+    box-sizing: border-box;
+    text-align: left;
+}
+
+#profilHisse .user1 p {
+    margin: 0;
+    padding: 0;
+    text-align: left;
+}
+
+#profilHisse .user1 > a {
+    text-decoration: none;
+    color: black;
+}
+#profilHisse .user1 > a:hover {
+    color: black !important;
+    background-color: transparent !important;
+}
+
+#profilHisse .user1 > a:hover p {
+    color: black !important;
+}
+#profilHisse .user1 > a:hover,
+#profilHisse .user1 > a:hover p,
+#profilHisse .user1 .userr:hover,
+#profilHisse .user1 .userr:hover p {
+    color: black !important;
+    background: transparent !important;
+    text-decoration: none !important;
+}
+#profilHisse:hover .user1 a,
+#profilHisse:hover .user1 p,
+#profilHisse:hover .userr p {
+    color: black !important;
+}
+
+#profilHisse .user1 a:hover,
+#profilHisse .userr:hover {
+    color: black !important;
+}
+#profilHisse .user,
+#profilHisse .user:hover,
+#profilHisse .user * ,
+#profilHisse .user *:hover {
+    color: black !important;
+}
+#profilHisse .user1 > a:hover,
+#profilHisse .user1 .userr:hover {
+    background-color: black !important;
+    color: white !important;
+    border-radius: 7px;
+}
+
+#profilHisse .user1 > a:hover p,
+#profilHisse .user1 .userr:hover p {
+    color: white !important;
+}
+.watchlar{
+    display: flex;
+    flex-direction: column;
+    gap: 20px
 }

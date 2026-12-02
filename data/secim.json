@@ -1,6 +1,7 @@
 [
     {
-        "soz": "Used"
+        "soz": "Used",
+        "link":"used.html"
     },
     {
         "soz": "New/Unworn"
