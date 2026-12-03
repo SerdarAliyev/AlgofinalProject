@@ -65,16 +65,42 @@ yaddaSaxla.addEventListener("click", function () {
 window.addEventListener("pageshow", function () {
     girisiYoxla();
 });
+
+
+
 const tesdiqBtn = document.querySelector(".sumbitt button");
 
-tesdiqBtn.addEventListener("click", function () {
+tesdiqBtn.addEventListener("click", function (e) {
+    e.preventDefault();
+
+    const inputlar = document.querySelectorAll(".melumatlar input");
+    const checkbox = document.querySelector(".sec input");
+
+    let xeta = false;
+
+    inputlar.forEach(input => {
+        if (input.value.trim() === "") {
+            input.style.border = "1px solid red";
+            xeta = true;
+        }
+    });
+
+    if (xeta) {
+        alert("Bütün vacib məlumatları doldurun!");
+        return;
+    }
+
+    if (!checkbox.checked) {
+        alert("Şərtləri qəbul edin!");
+        return;
+    }
+
     const sifaris = localStorage.getItem("sifarisMelumatlari");
 
     if (!sifaris) {
-        alert("Əvvəlcə ünvan məlumatlarını yadda saxlayın!");
+        alert("Əvvəlcə Yadda saxla düyməsinə basın!");
         return;
     }
 
     window.location.href = "odenis.html";
-    localStorage.removeItem("odenisStatus");
 });

@@ -53,11 +53,13 @@ if (window.location.pathname.includes("profile.html")) {
             document.querySelector("#profileEmail").textContent = user.email || "-";
 
             const googleEmail = document.querySelector("#googleEmail");
+
             if (googleEmail) {
                 googleEmail.textContent = user.email || "-";
             }
 
             const profileName = document.querySelector("#profileName");
+
             if (profileName) {
                 profileName.textContent = user.ad
                     ? `${user.ad} ${user.soyad || ""}`.trim()
@@ -71,30 +73,32 @@ if (window.location.pathname.includes("profile.html")) {
     }
 }
 
-
+// PROFİL ŞƏKLİ
 
 const profileImage = document.querySelector("#profileImage");
 const imageInput = document.querySelector("#imageInput");
 const editImage = document.querySelector("#editImage");
 
-// Əvvəlki şəkli yaddaşdan götür
 const activeUser = JSON.parse(localStorage.getItem("activeUser"));
-const imageKey = activeUser ? `profileImage_${activeUser.email}` : null;
 
-const savedImage = imageKey ? localStorage.getItem(imageKey) : null;
+const imageKey = activeUser
+    ? `profileImage_${activeUser.email}`
+    : null;
+
+const savedImage = imageKey
+    ? localStorage.getItem(imageKey)
+    : null;
 
 if (savedImage && profileImage) {
     profileImage.src = savedImage;
 }
 
-// Edit düyməsinə basanda
 if (editImage && imageInput) {
     editImage.addEventListener("click", () => {
         imageInput.click();
     });
 }
 
-// Yeni şəkil seçiləndə
 if (imageInput) {
     imageInput.addEventListener("change", () => {
         const file = imageInput.files[0];
@@ -149,6 +153,9 @@ if (imageInput) {
         reader.readAsDataURL(file);
     });
 }
+
+// PROFİL ŞƏKLİNİ BÖYÜTMƏK
+
 if (profileImage) {
     profileImage.style.cursor = "pointer";
 
@@ -169,6 +176,8 @@ if (profileImage) {
     });
 }
 
+// HESABI SİLMƏK
+
 const deleteAccount = document.querySelector("#deleteAccount");
 
 if (deleteAccount) {
@@ -188,21 +197,33 @@ if (deleteAccount) {
 
             localStorage.removeItem("activeUser");
             localStorage.removeItem(`profileImage_${activeUser.email}`);
+            localStorage.removeItem(`wishlist_${activeUser.email}`);
 
             window.location.href = "index.html";
         }
     });
 }
 
+// WISHLIST - HƏR İSTİFADƏÇİYƏ AYRI
+
+function wishlistKey() {
+    const user = JSON.parse(localStorage.getItem("activeUser"));
+
+    return user ? `wishlist_${user.email}` : null;
+}
+
+// WISHLIST GÖSTƏRMƏK
 
 const wishlistList = document.querySelector("#wishlistList");
-
-
 
 function wishlistGoster() {
     if (!wishlistList) return;
 
-    const wishlist = JSON.parse(localStorage.getItem("wishlist")) || [];
+    const key = wishlistKey();
+
+    const wishlist = key
+        ? JSON.parse(localStorage.getItem(key)) || []
+        : [];
 
     wishlistList.innerHTML = "";
 
@@ -213,6 +234,7 @@ function wishlistGoster() {
 
     wishlist.forEach((saat, index) => {
         const kart = document.createElement("div");
+
         kart.className = "wishlist-item";
 
         const sekiller = [
@@ -227,13 +249,14 @@ function wishlistGoster() {
 
         kart.innerHTML = `
             <div class="wishlist-image">
-                <img class="wishlist-photo" src="${saat.product_img}">
+                <img class="wishlist-photo" src="${sekiller[0] || ""}">
 
                 <div class="wishlist-top">
                     <h4>Popular</h4>
+
                     <span class="wishlist-remove">
-    <i class="far fa-heart"></i>
-</span>
+                        <i class="far fa-heart"></i>
+                    </span>
                 </div>
 
                 <div class="wishlist-arrows">
@@ -255,37 +278,48 @@ function wishlistGoster() {
             <button class="wishlist-delete">Siyahıdan sil</button>
         `;
 
-        // Detal səhifəsinə keçid
+        // DETAL SƏHİFƏSİNƏ KEÇİD
+
         kart.addEventListener("click", () => {
             localStorage.setItem("card", JSON.stringify(saat));
             window.location.href = "detal.html";
         });
 
-        // Şəkilləri dəyişmək
+        // ŞƏKİLLƏRİ DƏYİŞMƏK
+
         const sekil = kart.querySelector(".wishlist-photo");
         let imageIndex = 0;
 
-        kart.querySelector(".wishlist-next").addEventListener("click", (e) => {
+        const next = kart.querySelector(".wishlist-next");
+        const prev = kart.querySelector(".wishlist-prev");
+
+        next.addEventListener("click", (e) => {
             e.stopPropagation();
+
+            if (sekiller.length === 0) return;
 
             imageIndex = (imageIndex + 1) % sekiller.length;
             sekil.src = sekiller[imageIndex];
         });
 
-        kart.querySelector(".wishlist-prev").addEventListener("click", (e) => {
+        prev.addEventListener("click", (e) => {
             e.stopPropagation();
+
+            if (sekiller.length === 0) return;
 
             imageIndex = (imageIndex - 1 + sekiller.length) % sekiller.length;
             sekil.src = sekiller[imageIndex];
         });
 
-        // Ürək ikonuna basanda sil
+        // ÜRƏK İKONU İLƏ SİLMƏK
+
         kart.querySelector(".wishlist-remove").addEventListener("click", (e) => {
             e.stopPropagation();
             wishlistSil(index);
         });
 
-        // Sil düyməsi
+        // SİL DÜYMƏSİ
+
         kart.querySelector(".wishlist-delete").addEventListener("click", (e) => {
             e.stopPropagation();
             wishlistSil(index);
@@ -295,20 +329,25 @@ function wishlistGoster() {
     });
 }
 
+// WISHLIST-DƏN SİLMƏK
+
 function wishlistSil(index) {
-    const wishlist = JSON.parse(localStorage.getItem("wishlist")) || [];
+    const key = wishlistKey();
+
+    if (!key) return;
+
+    const wishlist = JSON.parse(localStorage.getItem(key)) || [];
 
     wishlist.splice(index, 1);
 
-    localStorage.setItem("wishlist", JSON.stringify(wishlist));
+    localStorage.setItem(key, JSON.stringify(wishlist));
 
     wishlistGoster();
 }
 
-
+// WISHLIST VƏ PROFİL KEÇİDLƏRİ
 
 const wishlistLink = document.querySelector("#wishlistLink");
-wishlistGoster();
 const profileLink = document.querySelector("#profileLink");
 
 const wishlistSection = document.querySelector("#wishlist");
@@ -316,15 +355,17 @@ const profileUser = document.querySelector(".profile-user");
 const cards = document.querySelector(".cards");
 const deleteAccountSection = document.querySelector(".delete-account");
 
+wishlistGoster();
+
 if (wishlistLink) {
     wishlistLink.addEventListener("click", function (e) {
         e.preventDefault();
 
-        profileUser.style.display = "none";
-        cards.style.display = "none";
-        deleteAccountSection.style.display = "none";
+        if (profileUser) profileUser.style.display = "none";
+        if (cards) cards.style.display = "none";
+        if (deleteAccountSection) deleteAccountSection.style.display = "none";
 
-        wishlistSection.style.display = "block";
+        if (wishlistSection) wishlistSection.style.display = "block";
 
         wishlistGoster();
     });
@@ -334,10 +375,10 @@ if (profileLink) {
     profileLink.addEventListener("click", function (e) {
         e.preventDefault();
 
-        profileUser.style.display = "";
-        cards.style.display = "";
-        deleteAccountSection.style.display = "";
+        if (profileUser) profileUser.style.display = "";
+        if (cards) cards.style.display = "";
+        if (deleteAccountSection) deleteAccountSection.style.display = "";
 
-        wishlistSection.style.display = "none";
+        if (wishlistSection) wishlistSection.style.display = "none";
     });
 }

@@ -3357,3 +3357,47 @@ img {
     flex-direction: column;
     gap: 20px
 }
+.adamcard {
+    position: relative;
+    overflow: hidden;
+}
+
+.adamcard img {
+    width: 100%;
+    display: block;
+    transition: 0.3s;
+}
+
+.adamcard::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+    opacity: 0;
+    transition: 0.3s;
+}
+
+.adamcard .hovertext {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+    text-align: center;
+    font-size: 14px;
+    color: white;
+    opacity: 0;
+    transition: 0.3s;
+    z-index: 2;
+}
+
+.adamcard:hover::after,
+.adamcard:hover .hovertext {
+    opacity: 1;
+}
+.adamcard .hovertext {
+    background: transparent !important;
+    padding: 0;
+    border: none;
+    box-shadow: none;
+}

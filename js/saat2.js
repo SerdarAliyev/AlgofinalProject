@@ -262,34 +262,65 @@ function send_Data(data, send_div, klass = "") {
                 sekil.src = sekiller[index];
             });
         }
-        
+
+
         const urek = rolex.querySelector(".wishlist-heart");
 
-if (urek) {
-    urek.addEventListener("click", function (e) {
-        e.preventDefault();
-        e.stopPropagation();
+        if (urek) {
 
-        let wishlist = JSON.parse(localStorage.getItem("wishlist")) || [];
+            const activeUser = JSON.parse(localStorage.getItem("activeUser"));
 
-        const varmi = wishlist.some(item =>
-            item.model === card.model &&
-            item.product_key === card.product_key
-        );
+            if (!activeUser) {
+                urek.style.color = "";
+            } else {
+                const key = `wishlist_${activeUser.email}`;
 
-        if (!varmi) {
-            wishlist.push(card);
+                let wishlist = JSON.parse(localStorage.getItem(key)) || [];
 
-            localStorage.setItem("wishlist", JSON.stringify(wishlist));
+                const varmi = wishlist.some(item =>
+                    item.model === card.model &&
+                    item.product_key === card.product_key
+                );
+
+                if (varmi) {
+                    urek.style.color = "red";
+                }
+
+                urek.addEventListener("click", function (e) {
+                    e.preventDefault();
+                    e.stopPropagation();
+
+                    const user = JSON.parse(localStorage.getItem("activeUser"));
+
+                    if (!user) {
+                        alert("Saatı bəyənmək üçün əvvəlcə hesaba daxil olun!");
+                        return;
+                    }
+
+                    const wishlistKey = `wishlist_${user.email}`;
+
+                    let wishlist = JSON.parse(localStorage.getItem(wishlistKey)) || [];
+
+                    const index = wishlist.findIndex(item =>
+                        item.model === card.model &&
+                        item.product_key === card.product_key
+                    );
+
+                    if (index === -1) {
+                        wishlist.push(card);
+                        urek.style.color = "red";
+                    } else {
+                        wishlist.splice(index, 1);
+                        urek.style.color = "";
+                    }
+
+                    localStorage.setItem(wishlistKey, JSON.stringify(wishlist));
+
+                    console.log("İstifadəçinin wishlist-i:", wishlist);
+                });
+            }
         }
 
-        console.log("Yadda saxlanılan saatlar:", 
-            JSON.parse(localStorage.getItem("wishlist"))
-        );
-
-        urek.style.color = "red";
-    });
-}
 
         rolex.addEventListener("click", () => {
 
