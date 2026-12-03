@@ -69,7 +69,7 @@ fetch("../data/rolexx.json")
 fetch("../data/prom.json")
     .then(res => res.json())
     .then(data => {
-           promMelumatlari = data;
+        promMelumatlari = data;
         send_Data(data, promotedd);
     })
     .catch(error => console.log("Prom xətası:", error));
@@ -214,7 +214,7 @@ function send_Data(data, send_div, klass = "") {
                 ${card.model !== "Worry-Free Watch Purchases" ? `
                     <div class="sozler">
                         <h4>Popular</h4>
-                        <i class="far fa-heart"></i>
+                        <i class="far fa-heart wishlist-heart"></i>
                     </div>
 
                     <div class="sag_sol">
@@ -262,6 +262,34 @@ function send_Data(data, send_div, klass = "") {
                 sekil.src = sekiller[index];
             });
         }
+        
+        const urek = rolex.querySelector(".wishlist-heart");
+
+if (urek) {
+    urek.addEventListener("click", function (e) {
+        e.preventDefault();
+        e.stopPropagation();
+
+        let wishlist = JSON.parse(localStorage.getItem("wishlist")) || [];
+
+        const varmi = wishlist.some(item =>
+            item.model === card.model &&
+            item.product_key === card.product_key
+        );
+
+        if (!varmi) {
+            wishlist.push(card);
+
+            localStorage.setItem("wishlist", JSON.stringify(wishlist));
+        }
+
+        console.log("Yadda saxlanılan saatlar:", 
+            JSON.parse(localStorage.getItem("wishlist"))
+        );
+
+        urek.style.color = "red";
+    });
+}
 
         rolex.addEventListener("click", () => {
 
@@ -294,3 +322,4 @@ cix.addEventListener("click", (e) => {
     e.stopPropagation();
     menuu.classList.remove("active");
 });
+

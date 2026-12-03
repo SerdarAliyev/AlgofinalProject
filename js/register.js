@@ -1,8 +1,11 @@
-const email = document.querySelector(".input input");
+const ad = document.querySelector("#ad");
+const soyad = document.querySelector("#soyad");
+const email = document.querySelector(".input input[type='email']");
 const parol = document.querySelector(".parol");
 const btn = document.querySelector(".btnn button");
 const xeta = document.querySelector(".parol-xeta");
-
+ad.value = "";
+soyad.value = "";
 email.value = "";
 parol.value = "";
 
@@ -15,12 +18,14 @@ btn.addEventListener("click", (e) => {
 
     e.preventDefault();
 
+    let adValue = ad.value.trim();
+    let soyadValue = soyad.value.trim();
     let emailValue = email.value.trim();
     let parolValue = parol.value;
 
     xeta.textContent = "";
 
-    if (!emailValue || !parolValue || !email.checkValidity()) {
+    if (!adValue || !soyadValue || !emailValue || !parolValue || !email.checkValidity()) {
         return;
     }
 
@@ -39,6 +44,8 @@ btn.addEventListener("click", (e) => {
     }
 
     let user = {
+        ad: adValue,
+        soyad: soyadValue,
         email: emailValue,
         parol: parolValue
     };

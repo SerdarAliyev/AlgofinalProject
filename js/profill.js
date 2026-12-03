@@ -136,7 +136,7 @@ if (imageInput) {
                 const imageData = canvas.toDataURL("image/jpeg", 0.8);
 
                 try {
-                   localStorage.setItem(imageKey, imageData);
+                    localStorage.setItem(imageKey, imageData);
                     profileImage.src = imageData;
                 } catch (error) {
                     alert("Şəkil yadda saxlanılmadı. Başqa şəkil yoxla.");
@@ -166,5 +166,178 @@ if (profileImage) {
         sekilPencere.addEventListener("click", () => {
             sekilPencere.remove();
         });
+    });
+}
+
+const deleteAccount = document.querySelector("#deleteAccount");
+
+if (deleteAccount) {
+    deleteAccount.addEventListener("click", function (e) {
+        e.preventDefault();
+
+        const tesdiq = confirm("Hesabınızı silmək istədiyinizə əminsiniz?");
+
+        if (tesdiq) {
+            const activeUser = JSON.parse(localStorage.getItem("activeUser"));
+
+            let users = JSON.parse(localStorage.getItem("users")) || [];
+
+            users = users.filter(user => user.email !== activeUser.email);
+
+            localStorage.setItem("users", JSON.stringify(users));
+
+            localStorage.removeItem("activeUser");
+            localStorage.removeItem(`profileImage_${activeUser.email}`);
+
+            window.location.href = "index.html";
+        }
+    });
+}
+
+
+const wishlistList = document.querySelector("#wishlistList");
+
+
+
+function wishlistGoster() {
+    if (!wishlistList) return;
+
+    const wishlist = JSON.parse(localStorage.getItem("wishlist")) || [];
+
+    wishlistList.innerHTML = "";
+
+    if (wishlist.length === 0) {
+        wishlistList.textContent = "İstək siyahınız hələ boşdur.";
+        return;
+    }
+
+    wishlist.forEach((saat, index) => {
+        const kart = document.createElement("div");
+        kart.className = "wishlist-item";
+
+        const sekiller = [
+            saat.product_img,
+            saat.product_img1,
+            saat.product_img2,
+            saat.product_img3,
+            saat.product_img4,
+            saat.product_img5,
+            saat.product_img6
+        ].filter(Boolean);
+
+        kart.innerHTML = `
+            <div class="wishlist-image">
+                <img class="wishlist-photo" src="${saat.product_img}">
+
+                <div class="wishlist-top">
+                    <h4>Popular</h4>
+                    <span class="wishlist-remove">
+    <i class="far fa-heart"></i>
+</span>
+                </div>
+
+                <div class="wishlist-arrows">
+                    <button class="wishlist-prev">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+
+                    <button class="wishlist-next">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+
+            <h3>${saat.model || ""}</h3>
+            <p>${saat.seria || ""}</p>
+            <h3>${saat.product_key || ""}</h3>
+            <p>${saat.product_key_2 || ""}</p>
+
+            <button class="wishlist-delete">Siyahıdan sil</button>
+        `;
+
+        // Detal səhifəsinə keçid
+        kart.addEventListener("click", () => {
+            localStorage.setItem("card", JSON.stringify(saat));
+            window.location.href = "detal.html";
+        });
+
+        // Şəkilləri dəyişmək
+        const sekil = kart.querySelector(".wishlist-photo");
+        let imageIndex = 0;
+
+        kart.querySelector(".wishlist-next").addEventListener("click", (e) => {
+            e.stopPropagation();
+
+            imageIndex = (imageIndex + 1) % sekiller.length;
+            sekil.src = sekiller[imageIndex];
+        });
+
+        kart.querySelector(".wishlist-prev").addEventListener("click", (e) => {
+            e.stopPropagation();
+
+            imageIndex = (imageIndex - 1 + sekiller.length) % sekiller.length;
+            sekil.src = sekiller[imageIndex];
+        });
+
+        // Ürək ikonuna basanda sil
+        kart.querySelector(".wishlist-remove").addEventListener("click", (e) => {
+            e.stopPropagation();
+            wishlistSil(index);
+        });
+
+        // Sil düyməsi
+        kart.querySelector(".wishlist-delete").addEventListener("click", (e) => {
+            e.stopPropagation();
+            wishlistSil(index);
+        });
+
+        wishlistList.appendChild(kart);
+    });
+}
+
+function wishlistSil(index) {
+    const wishlist = JSON.parse(localStorage.getItem("wishlist")) || [];
+
+    wishlist.splice(index, 1);
+
+    localStorage.setItem("wishlist", JSON.stringify(wishlist));
+
+    wishlistGoster();
+}
+
+
+
+const wishlistLink = document.querySelector("#wishlistLink");
+wishlistGoster();
+const profileLink = document.querySelector("#profileLink");
+
+const wishlistSection = document.querySelector("#wishlist");
+const profileUser = document.querySelector(".profile-user");
+const cards = document.querySelector(".cards");
+const deleteAccountSection = document.querySelector(".delete-account");
+
+if (wishlistLink) {
+    wishlistLink.addEventListener("click", function (e) {
+        e.preventDefault();
+
+        profileUser.style.display = "none";
+        cards.style.display = "none";
+        deleteAccountSection.style.display = "none";
+
+        wishlistSection.style.display = "block";
+
+        wishlistGoster();
+    });
+}
+
+if (profileLink) {
+    profileLink.addEventListener("click", function (e) {
+        e.preventDefault();
+
+        profileUser.style.display = "";
+        cards.style.display = "";
+        deleteAccountSection.style.display = "";
+
+        wishlistSection.style.display = "none";
     });
 }

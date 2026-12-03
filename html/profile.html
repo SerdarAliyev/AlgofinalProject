@@ -77,14 +77,18 @@
                     <a href="#"><i class="far fa-envelope"></i> Messages</a>
                     <a href="#"><i class="fas fa-shopping-bag"></i> Buy</a>
                     <a href="#"><i class="fas fa-tag"></i> Sell</a>
-                    <a href="#"><i class="far fa-heart"></i> Wishlist</a>
+                    <a href="#" id="wishlistLink">
+                        <i class="far fa-heart"></i> Wishlist
+                    </a>
                     <a href="#"><i class="far fa-bookmark"></i> Saved searches</a>
                     <a href="#"><i class="far fa-clock"></i> Watch Collection</a>
                     <a href="#"><i class="fas fa-history"></i> Chronography</a>
                 </div>
 
                 <div class="menu-bottom">
-                    <a href="#" class="active"><i class="far fa-user"></i> Profile</a>
+                    <a href="#" class="active" id="profileLink">
+                        <i class="far fa-user"></i> Profile
+                    </a>
                     <a href="#"><i class="far fa-bell"></i> Notifications</a>
                     <a href="#"><i class="fas fa-power-off"></i> Log out</a>
                 </div>
@@ -100,7 +104,6 @@
             <section class="profile-content">
 
                 <div class="profile-user">
-
                     <div class="avatar">
                         <img id="profileImage" src="../images/user.png" alt="Profil şəkli">
 
@@ -118,7 +121,13 @@
                     </div>
 
                 </div>
+                <div class="profile-card" id="wishlist" style="display: none;">
+                    <div class="card-title">
+                        <h3>Wishlist – İstək siyahısı</h3>
+                    </div>
 
+                    <div id="wishlistList"></div>
+                </div>
                 <div class="cards">
 
                     <div class="profile-card">
@@ -230,7 +239,7 @@
 
                 <div class="delete-account">
                     <i class="far fa-trash-alt"></i>
-                    <a href="#">Delete account</a>
+                    <a href="#" id="deleteAccount">Delete account</a>
                 </div>
 
             </section>

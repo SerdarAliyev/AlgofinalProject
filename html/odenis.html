@@ -1,0 +1,219 @@
+
+<!DOCTYPE html>
+<html lang="az">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ödəniş</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f5f6f8;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .odenis {
+            background: white;
+            width: 100%;
+            max-width: 480px;
+            padding: 35px;
+            border-radius: 12px;
+            box-shadow: 0 3px 20px #ddd;
+        }
+
+        .odenis h1 {
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        .aciqlama {
+            text-align: center;
+            color: #777;
+            margin-bottom: 25px;
+        }
+
+        .qiymet {
+            background: #f5f6f8;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .qiymet h2 {
+            color: #1A253C;
+            margin-top: 10px;
+        }
+
+        .kart {
+            background: linear-gradient(135deg, #1A253C, #344e72);
+            color: white;
+            padding: 22px;
+            border-radius: 12px;
+            margin-bottom: 25px;
+        }
+
+        .kart h3 {
+            margin-bottom: 30px;
+        }
+
+        .kart_nomre {
+            font-size: 19px;
+            letter-spacing: 3px;
+            margin-bottom: 25px;
+        }
+
+        .kart_alt {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .inputlar {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .inputlar h4 {
+            margin-bottom: 8px;
+            font-size: 14px;
+        }
+
+        .inputlar input {
+            width: 100%;
+            height: 45px;
+            padding: 0 12px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            outline: none;
+        }
+
+        .inputlar input:focus {
+            border-color: #29ACFF;
+        }
+
+        .iki_input {
+            display: flex;
+            gap: 15px;
+        }
+
+        .iki_input div {
+            width: 50%;
+        }
+
+        button {
+            width: 100%;
+            padding: 15px;
+            border: none;
+            background: #29ACFF;
+            color: white;
+            font-size: 16px;
+            border-radius: 6px;
+            cursor: pointer;
+            margin-top: 25px;
+        }
+
+        button:disabled {
+            opacity: .6;
+            cursor: not-allowed;
+        }
+
+        #loading {
+            display: none;
+            text-align: center;
+            color: #29ACFF;
+            margin-top: 20px;
+        }
+
+        .xeta {
+            color: red;
+            font-size: 13px;
+            margin-top: 12px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="odenis">
+
+        <h1>Ödəniş</h1>
+
+        <p class="aciqlama">
+            Sifarişinizi tamamlamaq üçün ödəniş edin.
+        </p>
+
+        <div class="qiymet">
+            <p>Ümumi məbləğ</p>
+            <h2>$4,799.00</h2>
+        </div>
+
+        <div class="kart">
+            <h3>DEMO CARD</h3>
+
+            <div class="kart_nomre">
+                •••• •••• •••• ••••
+            </div>
+
+            <div class="kart_alt">
+                <span>KART SAHİBİ</span>
+                <span>MM/YY</span>
+            </div>
+        </div>
+
+        <div class="inputlar">
+
+            <div>
+                <h4>Kart sahibinin adı</h4>
+                <input type="text" id="kartAd" placeholder="SERDAR ALIYEV">
+            </div>
+
+            <div>
+                <h4>Kart nömrəsi</h4>
+                <input type="text" id="kartNomre"
+                    placeholder="1234 5678 9012 3456"
+                    maxlength="19">
+            </div>
+
+            <div class="iki_input">
+
+                <div>
+                    <h4>Bitmə tarixi</h4>
+                    <input type="text" id="tarix" placeholder="MM/YY" maxlength="5">
+                </div>
+
+                <div>
+                    <h4>CVV</h4>
+                    <input type="text" id="cvv" placeholder="000"
+                        maxlength="3">
+                </div>
+
+            </div>
+
+        </div>
+
+        <button id="odenisBtn">Ödəniş et</button>
+
+        <p id="loading"></p>
+
+        <p class="xeta" id="xeta"></p>
+
+    </div>
+
+    <script src="../js/odenis.js"></script>
+
+</body>
+</html>
