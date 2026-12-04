@@ -850,7 +850,7 @@
     display: flex;
     align-items: center;
     justify-content: flex-start;
-    gap: 30px;
+    gap: 16px;
     margin-top: 70px;
     position: relative;
 }
@@ -2863,4 +2863,35 @@
 #profilHisse .user1 a:hover,
 #profilHisse .user1 .userr:hover {
     background: #f2f2f2;
+}
+/* YALNIZ DESKTOP */
+@media (min-width: 1025px) {
+    .rolexler,
+    .promotedd,
+    .ikinci,
+    .watchh,
+    .satm,
+    .deta,
+    .data,
+    .saathlar,
+    .sozlerrr,
+    .wotlar,
+    .son {
+        align-items: start !important;
+    }
+
+    .rolexler > *,
+    .promotedd > *,
+    .ikinci > *,
+    .watchh > *,
+    .satm > *,
+    .deta > *,
+    .data > *,
+    .saathlar > *,
+    .sozlerrr > *,
+    .wotlar > *,
+    .son > * {
+        align-self: start !important;
+        margin-top: 0 !important;
+    }
 }
