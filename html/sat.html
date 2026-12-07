@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="az">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saatını sat - Chrono24</title>
+    <link rel="stylesheet" href="../css/sat.css">
+</head>
+
+<body>
+
+    <div class="sat-container">
+
+        <h1>Saatını sat</h1>
+        <p>Saatını satışa yerləşdirmək üçün məlumatları doldur.</p>
+
+        <form id="satForm">
+
+            <h2>Saat haqqında məlumat</h2>
+
+            <label>Marka</label>
+            <input type="text" id="marka" placeholder="Məsələn: Rolex" required>
+
+            <label>Model</label>
+            <input type="text" id="model" placeholder="Rolex Oysterdate Precision" required>
+
+            <label>Komplektasiya</label>
+            <select id="komplektasiya" required>
+                <option value="">Seç</option>
+                <option>Is watch only</option>
+                <option>Box</option>
+                <option>Box and papers</option>
+                <option>Papers only</option>
+            </select>
+
+            <label>Saatın vəziyyəti</label>
+            <select id="veziyyet" required>
+                <option value="">Seç</option>
+                <option>Yeni</option>
+                <option>Çox yaxşı</option>
+                <option>Yaxşı</option>
+                <option>İşlənmiş</option>
+            </select>
+
+            <h2>Qiymət və çatdırılma</h2>
+
+            <label>Satış qiyməti (AZN)</label>
+            <input type="number" id="qiymet" placeholder="Qiyməti daxil et" min="1" required>
+
+            <label>Çatdırılma qiyməti (AZN)</label>
+            <input type="number" id="catdirilma" placeholder="Çatdırılma qiyməti" min="0" required>
+
+            <h2>Şəkillər</h2>
+
+            <label>Saatın şəkillərini əlavə et (maksimum 6)</label>
+            <input type="file" id="sekiller" accept="image/*" multiple required>
+
+            <div class="sekil-preview" id="sekilPreview">
+                <img id="esasSekil" src="" alt="Saat şəkli">
+                <div class="balaca-sekiller" id="balacaSekiller"></div>
+            </div>
+
+            <h2>Açıqlama</h2>
+
+            <textarea id="aciqlama" placeholder="Saat haqqında məlumat yaz..." required></textarea>
+
+            <button type="submit">Satışa yerləşdir</button>
+
+        </form>
+
+    </div>
+
+    <script src="../js/sat.js"></script>
+
+</body>
+</html>

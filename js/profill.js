@@ -382,3 +382,43 @@ if (profileLink) {
         if (wishlistSection) wishlistSection.style.display = "none";
     });
 }
+
+// PROFİL MƏLUMATLARINI SƏHİFƏ AÇILANDA GÖSTƏR
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const user = JSON.parse(localStorage.getItem("activeUser"));
+
+    if (!user) return;
+
+    const profilSahələri = {
+        "Ad": "ad",
+        "Soyad": "soyad",
+        "Küçə": "kuce",
+        "Poçt indeksi": "indeks",
+        "Şəhər": "seher",
+        "Ölkə": "olke",
+        "Cins": "cins",
+        "Doğum tarixi": "dogum",
+        "Telefon nömrəsi": "nomre",
+        "Peşə": "pese",
+        "Dillər": "diller",
+        "Haqqımda": "haqqimda"
+    };
+
+    document.querySelectorAll(".card-row").forEach(row => {
+
+        const label = row.querySelector("span")?.textContent.trim();
+        const key = profilSahələri[label];
+
+        if (!key) return;
+
+        const strong = row.querySelector("strong");
+
+        if (strong) {
+            strong.textContent = user[key] || "-";
+        }
+
+    });
+
+});

@@ -1,0 +1,2445 @@
+
+/* =========================
+   RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.row {
+    width: 100%;
+    max-width: 1200px;
+    min-width: 0;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    width: 100%;
+    height: 100px;
+}
+
+.header > .input {
+    position: relative;
+    flex: 1;
+    max-width: 600px;
+    min-width: 0;
+}
+
+.input i {
+    position: absolute;
+    top: 15px;
+    left: 16px;
+    font-size: 20px;
+}
+
+.input input {
+    width: 100%;
+    height: 50px;
+    padding: 10px 10px 10px 50px;
+    border: none;
+    background-color: #F2F2F2;
+    border-radius: 10px;
+    outline: none;
+}
+
+.logo img {
+    max-width: 100%;
+    height: auto;
+}
+
+.login {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    flex-shrink: 0;
+}
+
+.login i {
+    font-size: 20px;
+}
+
+.login:hover {
+    color: #29ACFF;
+}
+
+.login h4 a {
+    color: black;
+    text-decoration: none;
+}
+
+#qeydiyyat a {
+    color: inherit;
+    text-decoration: none;
+}
+
+#qeydiyyat a:hover {
+    color: inherit;
+}
+
+.buy,
+.watch,
+.securt {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.buy:hover,
+.watch:hover,
+.best:hover,
+.magazin:hover,
+.collec:hover,
+.pulse:hover,
+.faq:hover,
+.securt:hover {
+    color: #29ACFF;
+    cursor: pointer;
+}
+
+/* =========================
+   NAVIGATION
+========================= */
+
+.secimler {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    width: 100%;
+    flex-wrap: nowrap;
+}
+
+.secimler > div {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+/* MENU */
+
+.header > .menu {
+    display: none;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    padding: 5px;
+    cursor: pointer;
+}
+
+.menuu {
+    background: #fff;
+    width: 300px;
+    max-width: 85%;
+    height: 100vh;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 25px;
+    position: fixed;
+    top: 0;
+    left: -320px;
+    z-index: 999999;
+    overflow-y: auto;
+    transition: left 0.3s ease;
+}
+
+.menuu.active {
+    left: 0;
+}
+
+.menuu a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+}
+
+/* =========================
+   WATCH CAROUSEL
+========================= */
+
+.Rolex {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.saatlar {
+    display: flex;
+    gap: 15px;
+}
+
+.watchcard {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 30px;
+    border-radius: 10px;
+    background-color: #EFECEA;
+}
+
+.watchcard img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.watchcard img:hover {
+    transform: scale(1.07);
+}
+
+/* =========================
+   FILTERS
+========================= */
+
+.secimm {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 23px;
+    margin-top: 70px;
+    text-align: center;
+    border-bottom: 1px solid #c1c1c1;
+    padding-bottom: 20px;
+}
+
+.secimlerr {
+    border: 1px solid rgb(168, 168, 169);
+    padding: 10px;
+    flex-shrink: 0;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.secimlerr:hover {
+    border-color: blue;
+}
+
+.filter {
+    padding: 10px;
+    background-color: #182a53;
+    color: #fff;
+    border-radius: 10px;
+    text-align: center;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.filter:hover {
+    background-color: #354876;
+}
+
+.rolexx {
+    display: flex;
+    align-items: center;
+    border: 2px solid;
+    gap: 20px;
+    padding: 10px;
+    width: 100px;
+    justify-content: space-between;
+    margin-top: 30px;
+    background-color: #dfdfdf;
+    cursor: pointer;
+}
+
+.rolexx:hover {
+    border-color: blue;
+}
+
+/* =========================
+   SALES SORT
+========================= */
+
+.satis {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 40px;
+}
+
+.satis1,
+.satis2,
+.satis3 {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.satis1 {
+    color: #4c4c4c;
+}
+
+.satis3 select {
+    padding: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.satis i:hover {
+    color: #29ACFF;
+    cursor: pointer;
+}
+
+/* =========================
+   PRODUCT SECTIONS
+========================= */
+
+.rolexler,
+.promotedd,
+.ikinci,
+.watchh,
+.satm,
+.deta,
+.data,
+.saathlar,
+.sozlerrr,
+.wotlar,
+.son {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.rolexdi,
+.pro,
+.yoxladi,
+.wat,
+.sath,
+.sathh,
+.sathhh,
+.satmm,
+.sozlerdi,
+.wot,
+.sonn {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    gap: 5px;
+    min-width: 0;
+}
+
+.rolexdi img,
+.pro img,
+.yoxladi img,
+.wat img,
+.sath img,
+.sathh img,
+.sathhh img,
+.satmm img,
+.sozlerdi img,
+.wot img,
+.sonn img {
+    width: 278px;
+    height: 278px;
+    border-radius: 10px;
+    cursor: pointer;
+    object-fit: cover;
+}
+
+/* =========================
+   PRODUCT LABELS
+========================= */
+
+.sozler {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    justify-content: space-between;
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    right: 10px;
+}
+
+.sozler h4 {
+    padding: 5px;
+    background-color: #fff;
+    cursor: pointer;
+}
+
+.sozler i {
+    padding: 5px;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background-color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.sozler i:hover {
+    color: #29ACFF;
+}
+
+/* =========================
+   IMAGE ARROWS
+========================= */
+
+.sag_sol {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    justify-content: space-between;
+    position: absolute;
+    top: 140px;
+    left: 10px;
+    right: 10px;
+}
+
+.sag_sol i {
+    font-size: 20px;
+    padding: 10px;
+    width: 50px;
+    background-color: #fff;
+    cursor: pointer;
+    border-radius: 10px;
+    display: none;
+    transition: all 0.2s ease;
+}
+
+.sag_sol i:hover {
+    color: #29ACFF;
+}
+
+.rolexdi:hover .sag_sol i,
+.pro:hover .sag_sol i,
+.yoxladi:hover .sag_sol i,
+.wat:hover .sag_sol i,
+.sath:hover .sag_sol i,
+.sathh:hover .sag_sol i,
+.sathhh:hover .sag_sol i,
+.satmm:hover .sag_sol i,
+.sozlerdi:hover .sag_sol i,
+.wot:hover .sag_sol i,
+.sonn:hover .sag_sol i {
+    display: block;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.btn,
+.btnlar,
+.btn2,
+.buton,
+.butonn,
+.butonnn {
+    position: relative;
+}
+
+.btn button,
+.btnlar button,
+.btn2 button,
+.buton button,
+.butonn button,
+.butonnn button {
+    position: absolute;
+    left: 310px;
+    top: 20px;
+    padding: 5px;
+    border: none;
+    background-color: #E6E6E6;
+    cursor: pointer;
+}
+
+.btn2 button,
+.buton button,
+.butonnn button {
+    left: 925px;
+}
+
+/* =========================
+   PROMO BANNER
+========================= */
+
+.yoxladii {
+    position: relative;
+    top: -23px;
+}
+
+.yoxladii img {
+    width: 600px;
+    height: 320px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.yoxladii p {
+    position: absolute;
+    top: 70px;
+    left: 30px;
+    right: 10px;
+    color: #fff;
+    font-size: 20px;
+}
+
+.yoxladii h2 {
+    position: absolute;
+    top: 100px;
+    left: 20px;
+    right: 10px;
+    color: #fff;
+    width: 300px;
+    font-size: 45px;
+}
+
+.yoxladii button {
+    position: absolute;
+    width: 150px;
+    padding: 13px;
+    border: none;
+    background-color: #fff;
+    border-radius: 10px;
+    top: 250px;
+    left: 420px;
+    cursor: pointer;
+}
+
+/* =========================
+   BUYER CARD
+========================= */
+
+.birinci {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    border: 1px solid #cecece;
+    position: relative;
+    border-radius: 10px;
+    height: 370px;
+    padding: 35px;
+}
+
+.birinci img {
+    width: 90px;
+}
+
+.birinci p {
+    text-align: center;
+}
+
+.buyer-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 20px;
+    height: 370px;
+    padding: 25px;
+    border: 1px solid #cecece;
+    border-radius: 10px;
+}
+
+.buyer-card img {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+}
+
+.buyer-card h4 {
+    font-size: 22px;
+}
+
+.buyer-card p {
+    color: #666;
+    line-height: 1.5;
+}
+
+.buyer-card .sozler,
+.buyer-card .sag_sol {
+    display: none;
+}
+
+/* =========================
+   NEXT CARD
+========================= */
+
+.nextcard {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+    cursor: pointer;
+    position: absolute;
+    left: 920px;
+    border: 1px solid rgb(189, 189, 189);
+    width: 278px;
+    height: 369px;
+    top: 2px;
+    border-radius: 10px;
+}
+
+.nextcard h4,
+.nextcard p {
+    margin: 0;
+}
+
+/* =========================
+   NEWS CARD
+========================= */
+
+.news-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    padding: 25px;
+    border-radius: 10px;
+    position: relative;
+    top: -35px;
+}
+
+.news-card .sozler,
+.news-card .sag_sol {
+    display: none;
+}
+
+.news-card img {
+    width: 566px;
+    height: 300px;
+    object-fit: cover;
+}
+
+.news-card h4,
+.news-card p {
+    position: absolute;
+    left: 45px;
+    color: white;
+    z-index: 2;
+}
+
+.news-card h4 {
+    top: 150px;
+}
+
+.news-card p {
+    top: 190px;
+    width: 150px;
+    font-size: 25px;
+}
+
+.news-card button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    background-color: #fff;
+    color: #000;
+    cursor: pointer;
+    position: absolute;
+    left: 400px;
+    top: 250px;
+    z-index: 2;
+}
+
+/* =========================
+   PAGINATION
+========================= */
+
+.reqemler {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 60px;
+}
+
+.reqem1,
+.reqem2 {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.reqemler p,
+.reqemler i {
+    padding: 7px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border-radius: 5px;
+}
+
+.reqemler p:hover,
+.reqemler i:hover {
+    background: #E6E6E6;
+}
+
+.savee {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    margin: 50px auto 0;
+    width: 233px;
+    border: 1px solid;
+    padding: 10px 0;
+    height: 44px;
+    color: #191919;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.savee:hover {
+    background-color: #E8E8E8;
+}
+
+/* =========================
+   FOOTER / MAGAZINE
+========================= */
+
+.asagi {
+    margin-top: 100px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background-color: #EFECEA;
+    align-items: center;
+    width: 100%;
+    margin-left: calc(50% - 50vw);
+    max-width: none;
+}
+
+.magazinn {
+    position: relative;
+}
+
+.magazinn h1 {
+    position: absolute;
+    left: -600px;
+    width: 1000px;
+    top: -30px;
+}
+
+.esass {
+    display: flex;
+    gap: 50px;
+}
+
+.profil,
+.profil2 {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    cursor: pointer;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.profil img,
+.profil2 img {
+    width: 578px;
+    height: 289px;
+    border-radius: 10px;
+    transition: transform 0.4s ease;
+}
+
+.profil:hover img,
+.profil2:hover img {
+    transform: scale(1.05);
+}
+
+.profil h3 {
+    width: 550px;
+}
+
+.profil2 h3 {
+    width: 570px;
+}
+
+.hesab,
+.hesab2 {
+    display: flex;
+    gap: 10px;
+}
+
+.hesab img,
+.hesab2 img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+.btnn button {
+    padding: 10px;
+    width: 200px;
+    background: none;
+    border: 1px solid;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-top: 50px;
+}
+
+/* =========================
+   PROFILE DROPDOWN
+========================= */
+
+.profil_icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    object-fit: cover;
+    cursor: pointer;
+}
+
+#profilHisse {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+#profilHisse .profil_icon {
+    border-radius: 50%;
+    object-fit: cover;
+    cursor: pointer;
+}
+
+#profilHisse > i {
+    font-size: 23px;
+}
+
+#profilHisse .user {
+    display: none !important;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    width: 230px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+    z-index: 99999;
+    overflow: hidden;
+}
+
+#profilHisse .user.active {
+    display: block !important;
+}
+
+#profilHisse .user1 {
+    display: flex;
+    flex-direction: column;
+    padding: 8px 0;
+}
+
+#profilHisse .user1 a,
+#profilHisse .user1 .userr {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 48px;
+    padding: 0 20px;
+    text-decoration: none;
+    color: #000;
+    cursor: pointer;
+}
+
+#profilHisse .user1 p {
+    margin: 0;
+    padding: 0;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+#profilHisse .user1 a:hover,
+#profilHisse .user1 .userr:hover {
+    background: #f2f2f2;
+}
+
+/* =========================
+   WATCH SELL CARDS
+========================= */
+
+.satilan-kart {
+    width: 100%;
+    min-width: 0;
+    position: relative;
+    padding: 0;
+    margin: 0;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    background: transparent;
+    color: #111;
+}
+
+.satilan-sekil {
+    width: 278px;
+    height: 278px;
+    aspect-ratio: 1 / 1;
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.satilan-sekil img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.sekil-yoxdur {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f2f2f2;
+    color: #777;
+}
+
+.satilan-sekil .popular {
+    position: absolute;
+    top: 15px;
+    left: 12px;
+    background: white;
+    padding: 7px 10px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.satilan-sekil {
+    position: relative;
+    width: 278px;
+    height: 278px;
+    overflow: hidden;
+}
+
+.satilan-sekil .urek-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    left: auto;
+    width: 38px;
+    height: 38px;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    border-radius: 50%;
+    background: white;
+    z-index: 10;
+}
+
+.satilan-sekil .urek-btn i {
+    position: static;
+    width: auto;
+    height: auto;
+    padding: 0;
+    margin: 0;
+    background: transparent;
+    font-size: 19px;
+}
+
+.satilan-kart h3 {
+    font-size: 19px;
+    margin: 8px 0 5px;
+}
+
+.satilan-kart h4 {
+    font-size: 18px;
+    margin: 5px 0;
+}
+
+.satilan-kart p {
+    font-size: 18px;
+    margin: 5px 0;
+    color: #555;
+}
+
+.satilan-melumat span {
+    display: inline-block;
+    margin-top: 10px;
+    background: #eee;
+    padding: 6px 10px;
+    font-size: 12px;
+}
+
+/* =========================
+   TABLET: 601px - 1024px
+========================= */
+
+@media (min-width: 601px) and (max-width: 1024px) {
+
+    .container {
+        padding: 0 25px;
+    }
+
+    .row {
+        max-width: 100%;
+    }
+
+    .header {
+        gap: 20px;
+        min-height: 85px;
+        height: auto;
+    }
+
+    .header > .input {
+        flex: 1;
+    }
+
+    .login {
+        flex-shrink: 0;
+    }
+
+    .header > .menu {
+        display: none !important;
+    }
+
+    .menuu {
+        display: none !important;
+    }
+
+    .secimler {
+        display: flex !important;
+        justify-content: flex-start;
+        gap: 25px;
+        overflow-x: auto;
+        white-space: nowrap;
+        padding: 15px 0;
+    }
+
+    .secimler::-webkit-scrollbar,
+    .secimm::-webkit-scrollbar,
+    .saatlar::-webkit-scrollbar {
+        display: none;
+    }
+
+    .saatlar {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: auto;
+        overflow-y: hidden;
+        flex-wrap: nowrap;
+        gap: 15px;
+        padding: 5px;
+    }
+
+    .watchcard {
+        flex: 0 0 250px;
+        max-width: 250px;
+        padding: 20px;
+    }
+
+    .watchcard img {
+        height: 180px;
+    }
+
+    .secimm {
+        width: 100%;
+        justify-content: flex-start;
+        gap: 12px;
+        overflow-x: auto;
+        overflow-y: hidden;
+        flex-wrap: nowrap;
+        padding: 15px 0;
+    }
+
+    .satis {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .rolexler,
+    .promotedd,
+    .ikinci,
+    .watchh,
+    .satm,
+    .deta,
+    .data,
+    .saathlar,
+    .sozlerrr,
+    .wotlar,
+    .son {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 20px;
+        width: 100%;
+        margin-top: 35px;
+        align-items: stretch;
+    }
+
+    .rolexdi,
+    .pro,
+    .yoxladi,
+    .wat,
+    .sath,
+    .sathh,
+    .sathhh,
+    .satmm,
+    .sozlerdi,
+    .wot,
+    .sonn,
+    .buyer-card,
+    .nextcard,
+    .news-card,
+    .satilan-kart {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+    }
+
+    .rolexdi img,
+    .pro img,
+    .yoxladi img,
+    .wat img,
+    .sath img,
+    .sathh img,
+    .sathhh img,
+    .satmm img,
+    .sozlerdi img,
+    .wot img,
+    .sonn img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 1 / 1;
+        object-fit: cover;
+    }
+
+    .satilan-sekil {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 1 / 1;
+    }
+
+    .buyer-card {
+        min-height: 300px;
+        height: 100%;
+    }
+
+    .buyer-card img {
+        width: 90px;
+        height: 90px;
+    }
+
+    .nextcard {
+        position: relative;
+        left: auto;
+        top: auto;
+        height: 100%;
+        min-height: 300px;
+    }
+
+    .sag_sol {
+        top: 50%;
+        transform: translateY(-50%);
+        left: 8px;
+        right: 8px;
+        z-index: 5;
+    }
+
+    .yoxladii {
+        width: 100%;
+        top: 0;
+    }
+
+    .yoxladii img {
+        width: 100%;
+        height: 300px;
+        object-fit: cover;
+    }
+
+    .yoxladii button {
+        left: auto;
+        right: 20px;
+    }
+
+    .news-card {
+        grid-column: 1 / -1;
+        top: 0;
+        padding: 10px;
+    }
+
+    .news-card img {
+        width: 100%;
+        height: 300px;
+    }
+
+    .news-card h4 {
+        left: 25px;
+        top: 130px;
+    }
+
+    .news-card p {
+        left: 25px;
+        top: 165px;
+    }
+
+    .news-card button {
+        left: auto;
+        right: 20px;
+        top: 220px;
+    }
+
+    .btn,
+    .btnlar,
+    .btn2,
+    .buton,
+    .butonn,
+    .butonnn {
+        width: 100%;
+    }
+
+    .btn button,
+    .btnlar button,
+    .btn2 button,
+    .buton button,
+    .butonn button,
+    .butonnn button {
+        position: static;
+        margin-top: 10px;
+    }
+
+    .reqemler {
+        width: 100%;
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .asagi {
+        width: 100%;
+        margin-left: 0;
+        padding: 30px 20px;
+    }
+
+    .magazinn h1 {
+        position: static;
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .esass {
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 25px;
+    }
+
+    .profil,
+    .profil2 {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .profil img,
+    .profil2 img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 2 / 1;
+        object-fit: cover;
+    }
+
+    .profil h3,
+    .profil2 h3 {
+        width: 100%;
+        font-size: 16px;
+        overflow-wrap: break-word;
+    }
+
+    .hesab img,
+    .hesab2 img {
+        width: 40px;
+        height: 40px;
+        min-width: 40px;
+        max-width: 40px;
+        object-fit: cover;
+        flex-shrink: 0;
+    }
+}
+
+/* =========================
+   MOBILE: 600px və aşağı
+========================= */
+
+@media (max-width: 600px) {
+
+    .container {
+        width: 100%;
+        padding: 0 10px;
+    }
+
+    .row {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+    }
+
+    /* HEADER */
+
+    .header {
+        display: grid !important;
+        grid-template-columns: 35px minmax(0, 1fr) auto;
+        grid-template-rows: 45px 42px;
+        align-items: center;
+        column-gap: 8px;
+        row-gap: 12px;
+        width: 100%;
+        height: auto;
+        padding: 10px 0;
+    }
+
+    .header > .menu {
+        display: flex !important;
+        grid-column: 1;
+        grid-row: 1;
+        align-items: center;
+        justify-content: center;
+        position: static;
+        margin: 0;
+        padding: 0;
+        font-size: 22px;
+    }
+
+    .header > .logo {
+        grid-column: 2;
+        grid-row: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-width: 0;
+    }
+
+    .header > .logo img {
+        width: 120px;
+        max-width: 100%;
+        height: auto;
+    }
+
+    .header > .login {
+        grid-column: 3;
+        grid-row: 1;
+        display: flex !important;
+        align-items: center;
+        justify-content: flex-end;
+        gap: 5px;
+        font-size: 11px;
+        white-space: nowrap;
+    }
+
+    .header > .login i {
+        font-size: 18px;
+    }
+
+    #profilHisse {
+        gap: 6px;
+    }
+
+    #profilHisse .user {
+        width: 230px;
+    }
+
+    .profil_icon,
+    #profilHisse .profil_icon {
+        width: 32px;
+        height: 32px;
+        flex-shrink: 0;
+    }
+
+    .header > .input {
+        grid-column: 1 / 4;
+        grid-row: 2;
+        display: flex;
+        width: 100%;
+        max-width: none;
+        min-width: 0;
+    }
+
+    .header > .input input {
+        width: 100%;
+        height: 42px;
+    }
+
+    .header > .input i {
+        top: 11px;
+        font-size: 18px;
+    }
+
+    .secimler {
+        display: none !important;
+    }
+
+    .menuu {
+        display: flex;
+    }
+
+    /* WATCH CAROUSEL */
+
+    .Rolex {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .saatlar {
+        width: 100%;
+        overflow-x: auto;
+        overflow-y: hidden;
+        gap: 12px;
+        padding: 5px;
+    }
+
+    .saatlar::-webkit-scrollbar {
+        display: none;
+    }
+
+    .watchcard {
+        flex: 0 0 220px;
+        padding: 15px;
+    }
+
+    .watchcard img {
+        height: 160px;
+    }
+
+    /* FILTERS */
+
+    .secimm {
+        width: 100%;
+        justify-content: flex-start;
+        gap: 10px;
+        overflow-x: auto;
+        margin-top: 30px;
+        padding: 12px 0;
+    }
+
+    .secimm::-webkit-scrollbar {
+        display: none;
+    }
+
+    .secimlerr,
+    .filter {
+        flex-shrink: 0;
+        white-space: nowrap;
+    }
+
+    .rolexx {
+        margin-top: 20px;
+    }
+
+    /* SALES */
+
+    .satis {
+        width: 100%;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 25px;
+    }
+
+    .satis1 {
+        width: 100%;
+    }
+
+    .satis2,
+    .satis3 {
+        font-size: 13px;
+    }
+
+    .satis3 select {
+        padding: 7px;
+        max-width: 145px;
+    }
+
+    /* PRODUCT GRID */
+
+    .rolexler,
+    .promotedd,
+    .ikinci,
+    .watchh,
+    .satm,
+    .deta,
+    .data,
+    .saathlar,
+    .sozlerrr,
+    .wotlar,
+    .son {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        column-gap: 10px;
+        row-gap: 25px;
+        width: 100%;
+        margin-top: 25px;
+        align-items: stretch;
+    }
+
+    .rolexdi,
+    .pro,
+    .yoxladi,
+    .wat,
+    .sath,
+    .sathh,
+    .sathhh,
+    .satmm,
+    .sozlerdi,
+    .wot,
+    .sonn,
+    .satilan-kart {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        gap: 5px;
+    }
+
+    .rolexdi img,
+    .pro img,
+    .yoxladi img,
+    .wat img,
+    .sath img,
+    .sathh img,
+    .sathhh img,
+    .satmm img,
+    .sozlerdi img,
+    .wot img,
+    .sonn img {
+        display: block;
+        width: 100%;
+        height: auto;
+        aspect-ratio: 1 / 1;
+        object-fit: cover;
+        border-radius: 8px;
+    }
+
+    .satilan-sekil {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 1 / 1;
+    }
+
+    .satilan-sekil img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .rolexdi h3,
+    .pro h3,
+    .yoxladi h3,
+    .wat h3,
+    .sath h3,
+    .sathh h3,
+    .sathhh h3,
+    .satmm h3,
+    .sozlerdi h3,
+    .wot h3,
+    .sonn h3 {
+        font-size: 12px;
+        line-height: 1.4;
+        overflow-wrap: anywhere;
+    }
+
+    .rolexdi p,
+    .pro p,
+    .yoxladi p,
+    .wat p,
+    .sath p,
+    .sathh p,
+    .sathhh p,
+    .satmm p,
+    .sozlerdi p,
+    .wot p,
+    .sonn p {
+        font-size: 11px;
+        line-height: 1.4;
+        overflow-wrap: anywhere;
+    }
+
+    /* IMAGE LABELS */
+
+    .sozler {
+        top: 5px;
+        left: 5px;
+        right: 5px;
+        gap: 5px;
+    }
+
+    .sozler h4 {
+        font-size: 10px;
+        padding: 4px;
+    }
+
+    .sozler i {
+        width: 27px;
+        height: 27px;
+        font-size: 12px;
+    }
+
+    /* IMAGE ARROWS */
+
+    .sag_sol {
+        top: 50%;
+        transform: translateY(-50%);
+        left: 5px;
+        right: 5px;
+        gap: 5px;
+        z-index: 5;
+    }
+
+    .sag_sol i {
+        display: none;
+        width: 32px;
+        padding: 7px;
+        font-size: 14px;
+        text-align: center;
+    }
+
+    /* BUYER CARD */
+
+    .buyer-card {
+        width: 100%;
+        min-height: 230px;
+        height: 100%;
+        padding: 12px;
+        gap: 10px;
+    }
+
+    .buyer-card img {
+        width: 55px;
+        height: 55px;
+    }
+
+    .buyer-card h4 {
+        font-size: 15px;
+    }
+
+    .buyer-card p {
+        font-size: 12px;
+        line-height: 1.4;
+    }
+
+    /* NEXT CARD */
+
+    .nextcard {
+        position: relative;
+        left: auto;
+        top: auto;
+        width: 100%;
+        height: 100%;
+        min-height: 230px;
+        padding: 10px;
+        font-size: 13px;
+    }
+
+    /* PROMO */
+
+    .yoxladii {
+        width: 100%;
+        top: 0;
+    }
+
+    .yoxladii img {
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+    }
+
+    .yoxladii p {
+        top: 35px;
+        left: 15px;
+        font-size: 13px;
+    }
+
+    .yoxladii h2 {
+        top: 65px;
+        left: 15px;
+        width: 65%;
+        font-size: 25px;
+    }
+
+    .yoxladii button {
+        top: auto;
+        bottom: 15px;
+        left: auto;
+        right: 15px;
+        width: auto;
+        padding: 10px;
+    }
+
+    /* NEWS */
+
+    .news-card {
+        width: 100%;
+        min-width: 0;
+        grid-column: 1 / -1;
+        padding: 5px;
+        top: 0;
+        gap: 10px;
+    }
+
+    .news-card img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+    }
+
+    .news-card h4 {
+        left: 12px;
+        top: 45%;
+        font-size: 12px;
+    }
+
+    .news-card p {
+        left: 12px;
+        top: 55%;
+        width: 80%;
+        font-size: 15px;
+    }
+
+    .news-card button {
+        left: auto;
+        right: 10px;
+        top: auto;
+        bottom: 15px;
+        padding: 7px;
+        font-size: 11px;
+    }
+
+    /* BUTTONS */
+
+    .btn,
+    .btnlar,
+    .btn2,
+    .buton,
+    .butonn,
+    .butonnn {
+        width: 100%;
+    }
+
+    .btn button,
+    .btnlar button,
+    .btn2 button,
+    .buton button,
+    .butonn button,
+    .butonnn button {
+        position: static;
+        margin-top: 8px;
+        max-width: 100%;
+    }
+
+    /* PAGINATION */
+
+    .reqemler {
+        width: 100%;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 30px;
+    }
+
+    .reqem1,
+    .reqem2 {
+        gap: 5px;
+        flex-wrap: wrap;
+    }
+
+    .reqemler p,
+    .reqemler i {
+        padding: 6px;
+        font-size: 13px;
+    }
+
+    .savee {
+        max-width: 100%;
+    }
+
+    /* FOOTER */
+
+    .asagi {
+        width: 100%;
+        margin-left: 0;
+        margin-top: 60px;
+        padding: 25px 12px;
+        gap: 20px;
+    }
+
+    .magazinn {
+        width: 100%;
+    }
+
+    .magazinn h1 {
+        position: static;
+        width: 100%;
+        font-size: 22px;
+        margin-bottom: 15px;
+    }
+
+    .esass {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .profil,
+    .profil2 {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .profil img,
+    .profil2 img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 16 / 9;
+        object-fit: cover;
+    }
+
+    .profil h3,
+    .profil2 h3 {
+        width: 100%;
+        font-size: 15px;
+    }
+
+    .hesab img,
+    .hesab2 img {
+        width: 35px;
+        height: 35px;
+    }
+
+    .btnn button {
+        margin-top: 20px;
+    }
+}
+/* JURNAL BÖLMƏSİ */
+.asagi {
+    width: 100vw;
+    margin-left: calc(50% - 50vw);
+    background: #f2efed;
+    padding: 25px 0 15px;
+    box-sizing: border-box;
+}
+
+.magazinn {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto 12px;
+}
+
+.magazinn h1 {
+    font-size: 26px;
+    margin: 0;
+}
+
+.esass {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    gap: 40px;
+}
+
+.profil,
+.profil2 {
+    flex: 1;
+    min-width: 0;
+}
+
+.profil > img,
+.profil2 > img {
+    width: 100%;
+    height: 235px;
+    object-fit: cover;
+    border-radius: 8px;
+    display: block;
+}
+
+.profil h3,
+.profil2 h3 {
+    margin: 15px 0;
+}
+
+.hesab,
+.hesab2 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.hesab img,
+.hesab2 img {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.btnn {
+    max-width: 1200px;
+    margin: 55px auto 0;
+    display: flex;
+    justify-content: center;
+}
+
+.btnn button {
+    width: 165px;
+    height: 32px;
+    cursor: pointer;
+}
+
+/* TABLET */
+@media (max-width: 768px) {
+    .esass {
+        gap: 15px;
+        padding: 0 15px;
+    }
+
+    .magazinn {
+        padding: 0 15px;
+    }
+
+    .magazinn h1 {
+        font-size: 21px;
+    }
+}
+
+/* TELEFON */
+@media (max-width: 550px) {
+    .esass {
+        flex-direction: column;
+    }
+
+    .profil > img,
+    .profil2 > img {
+        height: auto;
+        aspect-ratio: 2 / 1;
+    }
+}
+.rolexler {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start !important;
+    align-items: flex-start;
+    gap: 24px 37px;
+}
+
+.satilan-kart {
+    width: 348px;
+    flex: 0 0 348px;
+    margin: 0 !important;
+}
+
+.satilan-kart {
+    width: 278px;
+    flex: 0 0 278px;
+    margin: 0 !important;
+}
+
+.satilan-sekil {
+    width: 278px;
+    height: 278px;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.satilan-sekil img {
+    width: 278px;
+    height: 278px;
+    object-fit: cover;
+    display: block;
+}
+.rolexler {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 30px 28px;
+}
+
+.satilan-kart {
+    width: 278px;
+    flex: 0 0 278px;
+    margin: 0;
+}
+
+.satilan-sekil {
+    width: 278px;
+    height: 278px;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.satilan-sekil img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.satilan-sekil {
+    width: 278px;
+    height: 278px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.satilan-sekil .elan-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.urek-btn {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    width: 42px;
+    height: 42px;
+    border: none;
+    border-radius: 50%;
+    background: white;
+    cursor: pointer;
+    font-size: 22px;
+}
+
+.urek-btn.aktiv {
+    color: red;
+}
+
+.sekil-sol,
+.sekil-sag {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 36px;
+    height: 36px;
+    border: none;
+    border-radius: 50%;
+    background: white;
+    cursor: pointer;
+    opacity: 0;
+    transition: 0.3s;
+}
+
+.sekil-sol {
+    left: 10px;
+}
+
+.sekil-sag {
+    right: 10px;
+}
+
+.satilan-sekil:hover .sekil-sol,
+.satilan-sekil:hover .sekil-sag {
+    opacity: 1;
+}
+
+.popular {
+    position: absolute;
+    top: 12px;
+    left: 10px;
+    background: white;
+    padding: 6px 10px;
+    font-weight: bold;
+}
+.satilan-sekil {
+    position: relative;
+    width: 278px;
+    height: 278px;
+    overflow: hidden;
+}
+
+.urek-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    width: 38px;
+    height: 38px;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    border: none;
+    border-radius: 50%;
+    background: white;
+    z-index: 5;
+}
+
+.urek-btn i {
+    font-size: 19px;
+    line-height: 1;
+}
+
+/* =================================
+   SATILAN SAATLAR - RESPONSIVE
+================================= */
+
+.rolexler {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 30px 20px;
+    justify-content: start;
+    align-items: start;
+    margin-top: 30px;
+}
+
+.satilan-kart {
+    width: 100%;
+    min-width: 0;
+    max-width: 278px;
+    flex: none;
+    margin: 0 !important;
+}
+
+.satilan-sekil {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    height: auto;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.satilan-sekil .elan-img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.satilan-sekil .popular {
+    position: absolute;
+    top: 12px;
+    left: 10px;
+    z-index: 4;
+    background: white;
+    padding: 6px 10px;
+    border-radius: 4px;
+}
+
+.satilan-sekil .urek-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    left: auto;
+    width: 38px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    margin: 0;
+    border: none;
+    border-radius: 50%;
+    background: white;
+    cursor: pointer;
+    z-index: 10;
+}
+
+.satilan-sekil .urek-btn i {
+    position: static;
+    width: auto;
+    height: auto;
+    padding: 0;
+    margin: 0;
+    background: transparent;
+    font-size: 19px;
+}
+
+.urek-btn.aktiv {
+    color: red;
+}
+
+.satilan-sekil .sekil-sol,
+.satilan-sekil .sekil-sag {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 36px;
+    height: 36px;
+    border: none;
+    border-radius: 50%;
+    background: white;
+    cursor: pointer;
+    opacity: 0;
+    z-index: 5;
+    transition: 0.3s;
+}
+
+.satilan-sekil .sekil-sol {
+    left: 10px;
+}
+
+.satilan-sekil .sekil-sag {
+    right: 10px;
+}
+
+.satilan-sekil:hover .sekil-sol,
+.satilan-sekil:hover .sekil-sag {
+    opacity: 1;
+}
+
+/* =================================
+   TABLET - 601px - 1024px
+================================= */
+
+@media (min-width: 601px) and (max-width: 1024px) {
+
+    .rolexler {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 25px 18px;
+    }
+
+    .satilan-kart {
+        max-width: 100%;
+    }
+
+    .satilan-sekil {
+        width: 100%;
+        aspect-ratio: 1 / 1;
+    }
+
+    .satilan-sekil .sekil-sol,
+    .satilan-sekil .sekil-sag {
+        opacity: 1;
+    }
+}
+
+/* =================================
+   TELEFON - 600px və aşağı
+================================= */
+
+@media (max-width: 600px) {
+
+    .rolexler {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 22px 10px;
+        margin-top: 20px;
+    }
+
+    .satilan-kart {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+    }
+
+    .satilan-sekil {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 1 / 1;
+        border-radius: 8px;
+    }
+
+    .satilan-sekil .elan-img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .satilan-kart h3 {
+        font-size: 13px;
+        line-height: 1.4;
+        overflow-wrap: anywhere;
+    }
+
+    .satilan-kart h4 {
+        font-size: 13px;
+    }
+
+    .satilan-kart p {
+        font-size: 12px;
+        line-height: 1.4;
+    }
+
+    .satilan-sekil .popular {
+        top: 6px;
+        left: 6px;
+        padding: 4px 6px;
+        font-size: 10px;
+    }
+
+    .satilan-sekil .urek-btn {
+        width: 32px;
+        height: 32px;
+        top: 6px;
+        right: 6px;
+    }
+
+    .satilan-sekil .urek-btn i {
+        font-size: 16px;
+    }
+
+    .satilan-sekil .sekil-sol,
+    .satilan-sekil .sekil-sag {
+        opacity: 1;
+        width: 28px;
+        height: 28px;
+    }
+
+    .satilan-sekil .sekil-sol {
+        left: 5px;
+    }
+
+    .satilan-sekil .sekil-sag {
+        right: 5px;
+    }
+}
+
+/* =================================
+   ÇOX KİÇİK TELEFON - 360px
+================================= */
+
+@media (max-width: 380px) {
+
+    .rolexler {
+        gap: 18px 8px;
+    }
+
+    .satilan-kart h3 {
+        font-size: 12px;
+    }
+
+    .satilan-kart h4 {
+        font-size: 12px;
+    }
+}
+
+/* TELEFONDA ELAN ŞƏKİLLƏRİNDƏ OXLARI GİZLƏT */
+@media (max-width: 600px) {
+    .satilan-sekil .sekil-sol,
+    .satilan-sekil .sekil-sag {
+        display: none !important;
+        opacity: 0 !important;
+        visibility: hidden !important;
+        pointer-events: none !important;
+    }
+}
+.elan-sil {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+
+    width: 100%;
+    padding: 11px 15px;
+    margin-top: 10px;
+
+    background: #fff0f0;
+    color: #e53935;
+    border: 1px solid #ffcaca;
+    border-radius: 8px;
+
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+.elan-sil:hover {
+    background: #e53935;
+    color: white;
+    border-color: #e53935;
+}
+
+.elan-sil i {
+    font-size: 15px;
+}
+.ikinci-el-basliq {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.ikinci-el-basliq > div {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.ikinci-el-basliq h1,
+.ikinci-el-basliq p {
+    margin: 0;
+}
+
+.ikinci-el-basliq .saat-sat-btn {
+    margin-top: 5px;
+}
+.ikinci-el-basliq > div {
+    display: flex;
+    flex-direction: column;
+    gap: 15px !important;
+}
+
+.ikinci-el-basliq h1,
+.ikinci-el-basliq p {
+    margin: 0 !important;
+}
+.saat-sat-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    padding: 13px 25px;
+    background: #29ACFF;
+    color: white;
+
+    border: none;
+    border-radius: 8px;
+    text-decoration: none;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    transition: 0.3s ease;
+}
+
+.saat-sat-btn:hover {
+    background: #168bd6;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(41, 172, 255, 0.25);
+}
+
+.saat-sat-btn i {
+    font-size: 16px;
+}

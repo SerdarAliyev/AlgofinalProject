@@ -1,0 +1,202 @@
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const rolexler = document.querySelector(".rolexler");
+
+    if (!rolexler) return;
+
+    function bazaniAc() {
+        return new Promise((resolve, reject) => {
+            const request = indexedDB.open("ChronoSaatlar", 1);
+
+            request.onsuccess = () => resolve(request.result);
+            request.onerror = () => reject(request.error);
+        });
+    }
+
+    async function saatlariGoster() {
+        try {
+            const db = await bazaniAc();
+
+            const transaction = db.transaction("saatlar", "readonly");
+            const store = transaction.objectStore("saatlar");
+            const request = store.getAll();
+
+            request.onsuccess = function () {
+
+                const saatlar = request.result;
+
+                rolexler.innerHTML = "";
+
+                saatlar.forEach(saat => {
+
+                    const kart = document.createElement("div");
+
+                    kart.className = "satilan-kart";
+                    kart.dataset.id = saat.id;
+                    kart.dataset.index = "0";
+                    kart._sekiller = saat.sekiller || [];
+
+                    kart.innerHTML = `
+                        <div class="satilan-sekil">
+
+                            <img class="elan-img"
+                                src="${saat.sekiller?.[0] || ""}"
+                                alt="Saat">
+
+                            <span class="popular">Popular</span>
+
+                            <button class="urek-btn" type="button">
+                                <i class="fa-regular fa-heart"></i>
+                            </button>
+
+                            <button class="sekil-sol" type="button">
+                                <i class="fa-solid fa-chevron-left"></i>
+                            </button>
+
+                            <button class="sekil-sag" type="button">
+                                <i class="fa-solid fa-chevron-right"></i>
+                            </button>
+
+                        </div>
+
+                        <h3>${saat.marka || ""} ${saat.model || ""}</h3>
+                        <p>${saat.komplektasiya || ""}</p>
+                        <h4>${saat.qiymet || 0} AZN</h4>
+                        <p>+ ${saat.catdirilma || 0} AZN çatdırılma</p>
+
+                        <button class="elan-sil" type="button">
+                            Elanı sil
+                        </button>
+                    `;
+
+                    // Kartı səhifəyə əlavə edirik
+                    rolexler.appendChild(kart);
+
+                });
+
+                db.close();
+            };
+
+        } catch (error) {
+            console.error("Saatları yükləmək mümkün olmadı:", error);
+        }
+    }
+
+    saatlariGoster();
+
+
+    rolexler.addEventListener("click", async function (e) {
+
+        const kart = e.target.closest(".satilan-kart");
+
+        if (!kart) return;
+
+        const id = Number(kart.dataset.id);
+
+        // ELANI SİL
+        if (e.target.closest(".elan-sil")) {
+
+            const db = await bazaniAc();
+
+            const transaction = db.transaction("saatlar", "readwrite");
+
+            transaction.objectStore("saatlar").delete(id);
+
+            transaction.oncomplete = function () {
+                kart.remove();
+                db.close();
+            };
+
+            return;
+        }
+
+
+        // ÜRƏK İKONU
+        if (e.target.closest(".urek-btn")) {
+
+            const btn = e.target.closest(".urek-btn");
+            const icon = btn.querySelector("i");
+
+            icon.classList.toggle("fa-regular");
+            icon.classList.toggle("fa-solid");
+
+            btn.classList.toggle("aktiv");
+
+            return;
+        }
+
+
+        // SAĞ VƏ SOL ŞƏKİL İKONLARI
+        if (
+            e.target.closest(".sekil-sol") ||
+            e.target.closest(".sekil-sag")
+        ) {
+
+            const sekiller = kart._sekiller;
+
+            if (sekiller.length <= 1) return;
+
+            let index = Number(kart.dataset.index);
+
+            if (e.target.closest(".sekil-sag")) {
+                index = (index + 1) % sekiller.length;
+            } else {
+                index = (index - 1 + sekiller.length) % sekiller.length;
+            }
+
+            kart.dataset.index = index;
+
+            kart.querySelector(".elan-img").src = sekiller[index];
+
+            return;
+        }
+
+
+        // SAATIN DETAL SƏHİFƏSİ
+        const db = await bazaniAc();
+
+        const transaction = db.transaction("saatlar", "readonly");
+        const store = transaction.objectStore("saatlar");
+        const request = store.get(id);
+
+        request.onsuccess = function () {
+
+            const saat = request.result;
+
+            if (!saat) {
+                db.close();
+                return;
+            }
+
+            const detalData = {
+                model: `${saat.marka} ${saat.model}`,
+                seria: saat.komplektasiya || "",
+                product_key: `${saat.qiymet} AZN`,
+                product_key_2: `+ ${saat.catdirilma} AZN çatdırılma`,
+                melumat: saat.aciqlama || "",
+
+                product_img: saat.sekiller?.[0] || "",
+                product_img2: saat.sekiller?.[1] || "",
+                product_img3: saat.sekiller?.[2] || "",
+                product_img4: saat.sekiller?.[3] || "",
+                product_img5: saat.sekiller?.[4] || "",
+                product_img6: saat.sekiller?.[5] || ""
+            };
+
+            try {
+                localStorage.setItem("card", JSON.stringify(detalData));
+
+                db.close();
+
+                window.location.href = "detal.html";
+
+            } catch (error) {
+                db.close();
+                console.error(error);
+                alert("Saat məlumatı yaddaşa yerləşmədi!");
+            }
+        };
+    });
+
+});

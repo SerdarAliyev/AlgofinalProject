@@ -104,3 +104,45 @@ tesdiqBtn.addEventListener("click", function (e) {
 
     window.location.href = "odenis.html";
 });
+// PROFİL MƏLUMATLARINI SİFARİŞ FORMASINA DOLDUR
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const user = JSON.parse(localStorage.getItem("activeUser"));
+
+    if (!user) return;
+
+    const inputlar = {
+        ".ad input": user.ad,
+        ".soyad input": user.soyad,
+        ".nomre input": user.nomre,
+        ".stret input": user.kuce,
+        ".input1 input": user.indeks,
+        ".input2 input": user.seher
+    };
+
+    Object.entries(inputlar).forEach(([selector, value]) => {
+
+        const input = document.querySelector(selector);
+
+        if (input && value) {
+            input.value = value;
+        }
+    });
+
+    const olkeSelect = document.querySelector(".contry select");
+
+    if (olkeSelect && user.olke) {
+
+        let option = [...olkeSelect.options].find(
+            item => item.textContent.trim() === user.olke
+        );
+
+        if (!option) {
+            option = new Option(user.olke, user.olke);
+            olkeSelect.add(option);
+        }
+
+        olkeSelect.value = option.value;
+    }
+});

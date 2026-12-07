@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="az">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Chrono24</title>
+    <link rel="stylesheet" href="../css/contact.css">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="contact-container">
+
+        <div class="contact-header">
+            <h1>Bizimlə əlaqə saxlayın</h1>
+            <p>Hər hansı sualınız və ya probleminiz var? Sizə kömək etməyə hazırıq.</p>
+        </div>
+
+        <div class="contact-content">
+
+            <div class="contact-info">
+
+                <h2>Necə kömək edə bilərik?</h2>
+                <p>
+                    Mesajınızı bizə göndərin. Komandamız müraciətinizi
+                    nəzərdən keçirəcək.
+                </p>
+
+                <div class="info-item">
+                    <i class="fa-regular fa-envelope"></i>
+                    <div>
+                        <h3>Email</h3>
+                        <p>support@chrono24.az</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <i class="fa-solid fa-clock"></i>
+                    <div>
+                        <h3>İş saatları</h3>
+                        <p>Bazar ertəsi – Cümə</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <div>
+                        <h3>Təhlükəsiz əlaqə</h3>
+                        <p>Məlumatlarınızın məxfiliyinə önəm veririk.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <form class="contact-form" id="contactForm">
+
+                <h2>Mesaj göndərin</h2>
+
+                <div class="form-group">
+                    <label>Email ünvanınız *</label>
+                    <input type="email" id="email" placeholder="example@gmail.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Sifariş ID-si</label>
+                    <input type="text" id="orderId" placeholder="Sifariş nömrəsi (istəyə bağlı)">
+                </div>
+
+                <div class="form-group">
+                    <label>Mövzu *</label>
+                    <select id="subject" required>
+                        <option value="">Mövzu seçin</option>
+                        <option>Alış haqqında</option>
+                        <option>Satış haqqında</option>
+                        <option>Ödəniş problemi</option>
+                        <option>Hesab problemi</option>
+                        <option>Çatdırılma</option>
+                        <option>Digər</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Mesajınız *</label>
+                    <textarea id="message" rows="6"
+                        placeholder="Probleminizi ətraflı izah edin..." required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label>Fayl əlavə et</label>
+                    <input type="file" id="attachment">
+                </div>
+
+                <button type="submit">
+                    Mesajı göndər
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+                <p id="successMessage"></p>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <script src="../js/contact.js"></script>
+
+</body>
+</html>

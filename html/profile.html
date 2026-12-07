@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="az">
 
@@ -16,17 +17,20 @@
             <div class="row header-row">
 
                 <div class="logo">
-                    <a href="index.html"><img src="https://s.c24.media/images/default/logos/chrono24-logo.svg"
-                            alt="Chrono24 loqosu"></a>
+                    <a href="index.html">
+                        <img src="https://s.c24.media/images/default/logos/chrono24-logo.svg"
+                            alt="Chrono24 loqosu">
+                    </a>
                 </div>
 
                 <div class="search">
                     <i class="fas fa-search"></i>
-                    <input type="text" placeholder="Search through 708,848 watches worldwide">
+                    <input type="text" placeholder="Dünyada 708 848 saat arasında axtarış edin">
                 </div>
 
                 <div class="header-right">
                     <i class="far fa-bell"></i>
+
                     <div id="profilHisse" style="display: none;">
 
                         <img class="profil_icon"
@@ -36,14 +40,15 @@
                         <div class="user">
                             <div class="user1">
                                 <a href="profile.html">
-                                    <p>Profil</p>
+                                    <p>Profilim</p>
                                 </a>
+
                                 <div class="userr">
                                     <p>İstək siyahısı</p>
                                 </div>
 
                                 <div class="userr" id="logout">
-                                    <p>Hesabdan çıx</p>
+                                    <p>Hesabdan çıxış</p>
                                 </div>
                             </div>
                         </div>
@@ -57,12 +62,12 @@
     <nav class="navbar">
         <div class="container">
             <div class="row nav-row">
-                <a href="#">Buy a watch <i class="fas fa-chevron-down"></i></a>
-                <a href="#">Sell a watch <i class="fas fa-chevron-down"></i></a>
-                <a href="#">Best Deals</a>
-                <a href="#">Magazine</a>
-                <a href="#">Services <i class="fas fa-chevron-down"></i></a>
-                <a href="#">FAQ</a>
+                <a href="#">Saat al <i class="fas fa-chevron-down"></i></a>
+                <a href="#">Saat sat <i class="fas fa-chevron-down"></i></a>
+                <a href="#">Ən yaxşı təkliflər</a>
+                <a href="#">Jurnal</a>
+                <a href="#">Xidmətlər <i class="fas fa-chevron-down"></i></a>
+                <a href="#">Tez-tez verilən suallar</a>
             </div>
         </div>
     </nav>
@@ -73,30 +78,33 @@
             <aside class="sidebar">
 
                 <div class="menu-links">
-                    <a href="#"><i class="fas fa-border-all"></i> Overview</a>
-                    <a href="#"><i class="far fa-envelope"></i> Messages</a>
-                    <a href="#"><i class="fas fa-shopping-bag"></i> Buy</a>
-                    <a href="#"><i class="fas fa-tag"></i> Sell</a>
+                    <a href="#"><i class="fas fa-border-all"></i> Ümumi baxış</a>
+                    <a href="#"><i class="far fa-envelope"></i> Mesajlar</a>
+                    <a href="#"><i class="fas fa-shopping-bag"></i>Sifarişlərim</a>
+                    <a href="#"><i class="fas fa-tag"></i> Satışlar</a>
+
                     <a href="#" id="wishlistLink">
-                        <i class="far fa-heart"></i> Wishlist
+                        <i class="far fa-heart"></i> İstək siyahısı
                     </a>
-                    <a href="#"><i class="far fa-bookmark"></i> Saved searches</a>
-                    <a href="#"><i class="far fa-clock"></i> Watch Collection</a>
-                    <a href="#"><i class="fas fa-history"></i> Chronography</a>
+
+                    <a href="#"><i class="far fa-bookmark"></i> Yadda saxlanılan axtarışlar</a>
+                    <a href="#"><i class="far fa-clock"></i> Saat kolleksiyası</a>
+                    <a href="#"><i class="fas fa-history"></i> Baxış tarixçəsi</a>
                 </div>
 
                 <div class="menu-bottom">
                     <a href="#" class="active" id="profileLink">
-                        <i class="far fa-user"></i> Profile
+                        <i class="far fa-user"></i> Profilim
                     </a>
-                    <a href="#"><i class="far fa-bell"></i> Notifications</a>
-                    <a href="#"><i class="fas fa-power-off"></i> Log out</a>
+
+                    <a href="#"><i class="far fa-bell"></i> Bildirişlər</a>
+                    <a href="#"><i class="fas fa-power-off"></i> Hesabdan çıxış</a>
                 </div>
 
                 <div class="help">
-                    <h4>Help us improve Chrono24 for everyone!</h4>
-                    <p>Participate in compensated research and test new, unpublished features.</p>
-                    <a href="#">Register now</a>
+                    <h4>Chrono24 platformasını birlikdə daha da yaxşılaşdıraq!</h4>
+                    <p>Ödənişli araşdırmalarda iştirak edin və yeni funksiyaları sınaqdan keçirin.</p>
+                    <a href="#">İndi qeydiyyatdan keç</a>
                 </div>
 
             </aside>
@@ -104,46 +112,51 @@
             <section class="profile-content">
 
                 <div class="profile-user">
+
                     <div class="avatar">
                         <img id="profileImage" src="../images/user.png" alt="Profil şəkli">
 
                         <input type="file" id="imageInput" accept="image/*" hidden>
 
                         <button type="button" id="editImage">
-                            <i class="fas fa-camera"></i> Edit
+                            <i class="fas fa-camera"></i> Dəyişdir
                         </button>
                     </div>
 
                     <div class="user-info">
                         <h1 id="profileName">İstifadəçi</h1>
-                        <p>Customer ID: 011 990 175</p>
-                        <a href="#">View PIN <i class="fas fa-info-circle"></i></a>
+                        <p>Müştəri ID-si: 011 990 175</p>
+                        <a href="#">PIN koduna bax <i class="fas fa-info-circle"></i></a>
                     </div>
 
                 </div>
+
                 <div class="profile-card" id="wishlist" style="display: none;">
+
                     <div class="card-title">
-                        <h3>Wishlist – İstək siyahısı</h3>
+                        <h3>İstək siyahısı</h3>
                     </div>
 
                     <div id="wishlistList"></div>
+
                 </div>
+
                 <div class="cards">
 
                     <div class="profile-card">
 
                         <div class="card-title">
-                            <h3>Login Information</h3>
+                            <h3>Giriş məlumatları</h3>
                             <button><i class="fas fa-pen"></i></button>
                         </div>
 
                         <div class="card-row">
-                            <span>Email address</span>
+                            <span>E-poçt ünvanı</span>
                             <strong id="profileEmail">-</strong>
                         </div>
 
                         <div class="card-row">
-                            <span>Password</span>
+                            <span>Şifrə</span>
                             <strong>****************</strong>
                         </div>
 
@@ -160,37 +173,37 @@
                     <div class="profile-card">
 
                         <div class="card-title">
-                            <h3>Billing Address</h3>
+                            <h3>Ödəniş ünvanı</h3>
                             <button><i class="fas fa-pen"></i></button>
                         </div>
 
                         <div class="card-row">
-                            <span>First name</span>
+                            <span>Ad</span>
                             <strong>-</strong>
                         </div>
 
                         <div class="card-row">
-                            <span>Last name</span>
+                            <span>Soyad</span>
                             <strong>-</strong>
                         </div>
 
                         <div class="card-row">
-                            <span>Street</span>
+                            <span>Küçə</span>
                             <strong>-</strong>
                         </div>
 
                         <div class="card-row">
-                            <span>ZIP code</span>
+                            <span>Poçt indeksi</span>
                             <strong>-</strong>
                         </div>
 
                         <div class="card-row">
-                            <span>City</span>
+                            <span>Şəhər</span>
                             <strong>-</strong>
                         </div>
 
                         <div class="card-row">
-                            <span>Country</span>
+                            <span>Ölkə</span>
                             <strong>-</strong>
                         </div>
 
@@ -199,37 +212,37 @@
                     <div class="profile-card">
 
                         <div class="card-title">
-                            <h3>Personal information</h3>
+                            <h3>Şəxsi məlumatlar</h3>
                             <button><i class="fas fa-pen"></i></button>
                         </div>
 
                         <div class="card-row">
-                            <span>Gender</span>
+                            <span>Cins</span>
                             <strong>-</strong>
                         </div>
 
                         <div class="card-row">
-                            <span>Date of birth</span>
+                            <span>Doğum tarixi</span>
                             <strong>-</strong>
                         </div>
 
                         <div class="card-row">
-                            <span>Phone number</span>
+                            <span>Telefon nömrəsi</span>
                             <strong>-</strong>
                         </div>
 
                         <div class="card-row">
-                            <span>Occupation</span>
+                            <span>Peşə</span>
                             <strong>-</strong>
                         </div>
 
                         <div class="card-row">
-                            <span>Languages</span>
+                            <span>Dillər</span>
                             <strong>-</strong>
                         </div>
 
                         <div class="card-row">
-                            <span>About me</span>
+                            <span>Haqqımda</span>
                             <strong>-</strong>
                         </div>
 
@@ -239,14 +252,16 @@
 
                 <div class="delete-account">
                     <i class="far fa-trash-alt"></i>
-                    <a href="#" id="deleteAccount">Delete account</a>
+                    <a href="#" id="deleteAccount">Hesabı sil</a>
                 </div>
 
             </section>
 
         </div>
     </main>
-    <script src="../js/profill.js"></script>
-</body>
 
+    <script src="../js/profill.js"></script>
+
+</body>
 </html>
+```

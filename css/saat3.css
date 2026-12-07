@@ -3350,19 +3350,3 @@
 #profilHisse .user1 .userr:hover {
     background: #f2f2f2;
 }
-.rolexler,
-.promotedd,
-.watchh,
-.satm,
-.deta,
-.data,
-.saathlar,
-.sozlerrr,
-.wotlar,
-.son {
-    display: grid;
-    grid-template-columns: repeat(4, 278px);
-    gap: 30px;
-    justify-content: start;
-    align-items: start;
-}
