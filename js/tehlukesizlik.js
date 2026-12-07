@@ -1,3 +1,4 @@
+
 function videoAc() {
     document.querySelector(".video").classList.add("playing");
 
@@ -5,9 +6,11 @@ function videoAc() {
         "https://www.youtube.com/embed/pTpfZxo0XU4?autoplay=1&controls=0&rel=0";
 }
 
+
+// COUNTER
 const counters = document.querySelectorAll(".counter");
 
-const observer = new IntersectionObserver((entries) => {
+const counterObserver = new IntersectionObserver((entries) => {
     entries.forEach(entry => {
         if (entry.isIntersecting) {
             const counter = entry.target;
@@ -28,13 +31,15 @@ const observer = new IntersectionObserver((entries) => {
             }
 
             requestAnimationFrame(animate);
-            observer.unobserve(counter);
+            counterObserver.unobserve(counter);
         }
     });
 });
 
-counters.forEach(counter => observer.observe(counter));
+counters.forEach(counter => counterObserver.observe(counter));
 
+
+// ACCORDION
 const accordionItems = document.querySelectorAll(".accordion-item");
 
 accordionItems.forEach(item => {
@@ -47,3 +52,39 @@ accordionItems.forEach(item => {
     });
 });
 
+
+// SCROLL ANIMASIYALARI
+document.addEventListener("DOMContentLoaded", function () {
+
+    document.body.classList.add("animasiya-hazir");
+
+    const elementler = document.querySelectorAll(`
+        .banner img,
+        .banner .sozler,
+        .fotom .sekil,
+        .fotom .sozlerrr,
+        .buyingg .textler,
+        .buyingg .imgg,
+        .cardlar .card1,
+        .sekill > img,
+        .sekill .sozlerr,
+        .contact .sozlerr,
+        .contact .imgg
+    `);
+
+    const scrollObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add("gorunur");
+                scrollObserver.unobserve(entry.target);
+            }
+        });
+    }, {
+        threshold: 0.15
+    });
+
+    elementler.forEach(element => {
+        scrollObserver.observe(element);
+    });
+
+});
