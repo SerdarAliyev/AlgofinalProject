@@ -3350,3 +3350,33 @@
 #profilHisse .user1 .userr:hover {
     background: #f2f2f2;
 }
+@media (min-width: 1025px) {
+    .rolexler,
+    .promotedd,
+    .ikinci,
+    .watchh,
+    .satm,
+    .deta,
+    .data,
+    .saathlar,
+    .sozlerrr,
+    .wotlar,
+    .son {
+        align-items: start !important;
+    }
+
+    .rolexler > *,
+    .promotedd > *,
+    .ikinci > *,
+    .watchh > *,
+    .satm > *,
+    .deta > *,
+    .data > *,
+    .saathlar > *,
+    .sozlerrr > *,
+    .wotlar > *,
+    .son > * {
+        align-self: start !important;
+        margin-top: 0 !important;
+    }
+}

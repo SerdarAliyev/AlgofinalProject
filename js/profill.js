@@ -422,3 +422,277 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 
 });
+
+/* =====================================
+   PROFİL MƏLUMATLARINI REDAKTƏ ETMƏK
+===================================== */
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    let user = JSON.parse(localStorage.getItem("activeUser"));
+
+    if (!user) return;
+
+    const profilKartlari = document.querySelectorAll(".cards .profile-card");
+
+    // Bölmələrdəki məlumatların açarları
+    const melumatXeritesi = {
+        "E-poçt ünvanı": "email",
+        "Şifrə": "parol",
+
+        "Ad": "ad",
+        "Soyad": "soyad",
+        "Küçə": "kuce",
+        "Poçt indeksi": "indeks",
+        "Şəhər": "seher",
+        "Ölkə": "olke",
+
+        "Cins": "cins",
+        "Doğum tarixi": "dogum",
+        "Telefon nömrəsi": "nomre",
+        "Peşə": "pese",
+        "Dillər": "diller",
+        "Haqqımda": "haqqimda"
+    };
+
+    
+    function melumatlariGoster() {
+
+        profilKartlari.forEach(kart => {
+
+            kart.querySelectorAll(".card-row").forEach(row => {
+
+                const label = row.querySelector("span")?.textContent.trim();
+                const key = melumatXeritesi[label];
+
+                if (!key) return;
+
+                const strong = row.querySelector("strong");
+
+                if (!strong) return;
+
+                if (key === "parol") {
+                    strong.textContent = user[key] || user.password
+                        ? "••••••••••"
+                        : "-";
+                } else {
+                    strong.textContent = user[key] || "-";
+                }
+
+            });
+
+        });
+
+        document.querySelectorAll(".google-login strong").forEach(item => {
+            item.textContent = user.email || "-";
+        });
+
+        const profileName = document.querySelector("#profileName");
+
+        if (profileName) {
+            profileName.textContent =
+                `${user.ad || ""} ${user.soyad || ""}`.trim() || "İstifadəçi";
+        }
+
+    }
+
+    melumatlariGoster();
+
+    // Hər kart üçün redaktə
+    profilKartlari.forEach(kart => {
+
+        const editButton = kart.querySelector(".card-title button");
+
+        if (!editButton) return;
+
+        let redakte = false;
+
+        let kohneMelumatlar = {};
+
+        editButton.addEventListener("click", function () {
+
+            // YADDA SAXLA
+            if (redakte) {
+
+                const inputs = kart.querySelectorAll(".edit-input");
+
+                const yeniMelumatlar = {};
+
+                inputs.forEach(input => {
+                    yeniMelumatlar[input.dataset.key] = input.value.trim();
+                });
+
+                if (!yeniMelumatlar.email && kart === profilKartlari[0]) {
+                    alert("E-poçt ünvanı boş qala bilməz!");
+                    return;
+                }
+
+                if (yeniMelumatlar.parol !== undefined &&
+                    yeniMelumatlar.parol.length < 7) {
+                    alert("Şifrə ən azı 7 simvol olmalıdır!");
+                    return;
+                }
+
+                const kohneEmail = user.email;
+
+                Object.keys(yeniMelumatlar).forEach(key => {
+
+                    if (key === "parol") {
+                        const property = user.parol !== undefined ||
+                            user.password === undefined
+                            ? "parol"
+                            : "password";
+
+                        user[property] = yeniMelumatlar[key];
+
+                    } else {
+                        user[key] = yeniMelumatlar[key];
+                    }
+
+                });
+
+                // İstifadəçilər siyahısını yenilə
+                let users = JSON.parse(localStorage.getItem("users")) || [];
+
+                users = users.map(item => {
+
+                    if (item.email === kohneEmail) {
+                        return { ...item, ...user };
+                    }
+
+                    return item;
+                });
+
+                localStorage.setItem("users", JSON.stringify(users));
+                localStorage.setItem("activeUser", JSON.stringify(user));
+
+                // E-poçt dəyişibsə, istifadəçiyə aid məlumatları köçür
+                if (kohneEmail !== user.email) {
+
+                    const kohneSekil = `profileImage_${kohneEmail}`;
+                    const yeniSekil = `profileImage_${user.email}`;
+
+                    const sekil = localStorage.getItem(kohneSekil);
+
+                    if (sekil) {
+                        localStorage.setItem(yeniSekil, sekil);
+                        localStorage.removeItem(kohneSekil);
+                    }
+
+                    const kohneWishlist = `wishlist_${kohneEmail}`;
+                    const yeniWishlist = `wishlist_${user.email}`;
+
+                    const wishlist = localStorage.getItem(kohneWishlist);
+
+                    if (wishlist) {
+                        localStorage.setItem(yeniWishlist, wishlist);
+                        localStorage.removeItem(kohneWishlist);
+                    }
+                }
+
+                redakte = false;
+
+                editButton.innerHTML = '<i class="fas fa-pen"></i>';
+
+                melumatlariGoster();
+
+                alert("Məlumatlar uğurla yadda saxlanıldı!");
+
+                return;
+            }
+
+            // REDAKTƏ REJİMİNƏ KEÇ
+            redakte = true;
+
+            editButton.innerHTML = '<i class="fas fa-check"></i>';
+
+            kohneMelumatlar = {};
+
+            kart.querySelectorAll(".card-row").forEach(row => {
+
+                const label = row.querySelector("span")?.textContent.trim();
+                const key = melumatXeritesi[label];
+
+                if (!key) return;
+
+                const strong = row.querySelector("strong");
+
+                if (!strong) return;
+
+                const property = key === "parol"
+                    ? (user.parol !== undefined || user.password === undefined
+                        ? "parol"
+                        : "password")
+                    : key;
+
+                kohneMelumatlar[key] = user[property] || "";
+
+                const input = document.createElement("input");
+
+                input.className = "edit-input";
+                input.dataset.key = key;
+                input.type = key === "parol" ? "password" : "text";
+                input.value = user[property] || "";
+
+                if (key === "parol") {
+                    input.placeholder = "Yeni şifrə";
+                    input.autocomplete = "new-password";
+                }
+
+                if (key === "email") {
+                    input.type = "email";
+                }
+
+                if (key === "dogum") {
+                    input.type = "date";
+                }
+
+                if (key === "nomre") {
+                    input.type = "tel";
+                }
+
+                strong.replaceWith(input);
+
+            });
+
+            // LƏĞV ET düyməsi
+            const cancelButton = document.createElement("button");
+
+            cancelButton.type = "button";
+            cancelButton.className = "edit-cancel";
+            cancelButton.textContent = "Ləğv et";
+
+            editButton.after(cancelButton);
+
+            cancelButton.addEventListener("click", function () {
+
+                redakte = false;
+
+                cancelButton.remove();
+
+                editButton.innerHTML = '<i class="fas fa-pen"></i>';
+
+                melumatlariGoster();
+
+            });
+
+        });
+
+    });
+
+});
+
+
+document.addEventListener("DOMContentLoaded", function () {
+    let aktivUser = JSON.parse(localStorage.getItem("activeUser"));
+
+    if (!aktivUser) return;
+
+    let img = document.querySelector(".profil_icon");
+
+    let profilSekli = localStorage.getItem(`profileImage_${aktivUser.email}`);
+
+    if (profilSekli && img) {
+        img.src = profilSekli;
+    }
+});

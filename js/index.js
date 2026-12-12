@@ -266,3 +266,16 @@ window.addEventListener("pageshow", () => {
     axtaris.value = "";
     netice.innerHTML = "";
 });
+function saatSat(event) {
+    event.preventDefault();
+
+    const activeUser = localStorage.getItem("activeUser");
+
+    if (!activeUser) {
+        alert("Saat satmaq üçün əvvəlcə login olmalısınız!");
+        window.location.href = "login.html";
+        return;
+    }
+
+    window.location.href = "sat.html";
+}

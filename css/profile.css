@@ -743,3 +743,128 @@ body {
     opacity: 1;
     visibility: visible;
 }
+
+/* PROFİL REDAKTƏ INPUTLARI */
+
+.edit-input {
+    width: 100%;
+    max-width: 260px;
+    min-width: 0;
+    padding: 10px 12px;
+    border: 1px solid #29ACFF;
+    border-radius: 6px;
+    outline: none;
+    font-size: 14px;
+    font-family: inherit;
+    color: #1A253C;
+    background: #fff;
+    transition: 0.2s;
+}
+
+.edit-input:focus {
+    border-color: #168bd1;
+    box-shadow: 0 0 0 3px rgba(41, 172, 255, 0.12);
+}
+
+.edit-cancel {
+    padding: 9px 16px;
+    margin-left: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background: #fff;
+    color: #333;
+    cursor: pointer;
+    font-size: 13px;
+    transition: 0.2s;
+}
+
+.edit-cancel:hover {
+    background: #f2f2f2;
+}
+
+.card-title button {
+    cursor: pointer;
+}
+.edit-cancel {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    margin: 8px 0 8px 8px;
+    padding: 9px 16px;
+    max-width: 100%;
+    white-space: nowrap;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background: #fff;
+    color: #333;
+    cursor: pointer;
+}
+.edit-cancel {
+    width: auto;
+    min-width: max-content;
+    padding: 9px 18px;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+@media (max-width: 550px) {
+
+    html,
+    body {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: clip;
+    }
+
+    .container,
+    .row,
+    .main-row,
+    .profile-content,
+    .cards,
+    .profile-card {
+        max-width: 100%;
+        min-width: 0;
+    }
+
+    .sidebar {
+        max-width: 100%;
+    }
+
+    .card-row {
+        min-width: 0;
+    }
+
+    .card-row strong {
+        min-width: 0;
+        overflow-wrap: anywhere;
+    }
+
+    .edit-input {
+        min-width: 0;
+        max-width: 100%;
+    }
+
+    .google-login {
+        min-width: 0;
+    }
+
+    .google-login strong {
+        min-width: 0;
+        overflow-wrap: anywhere;
+    }
+
+    .wishlist-item,
+    .wishlist-image {
+        min-width: 0;
+        max-width: 100%;
+    }
+
+    .nav-row {
+        max-width: 100%;
+    }
+
+    .user {
+        right: 0;
+        max-width: calc(100vw - 24px);
+    }
+}
