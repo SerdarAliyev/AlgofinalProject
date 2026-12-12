@@ -792,3 +792,37 @@
 #profilHisse .user1 .userr:hover {
     background: #f2f2f2;
 }
+
+
+.sekil {
+    position: relative;
+}
+
+.sekil > img {
+    cursor: crosshair;
+}
+
+.zoom-lens {
+    display: none;
+    position: absolute;
+    width: 55%;
+    aspect-ratio: 1 / 1;
+    max-width: 510px;
+    border: 1px solid #aaa;
+    border-radius: 25px;
+    background-repeat: no-repeat;
+    background-color: white;
+    pointer-events: none;
+    z-index: 4;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.15);
+}
+
+.iconlar {
+    z-index: 10;
+}
+
+@media (max-width: 768px) {
+    .zoom-lens {
+        display: none !important;
+    }
+}
