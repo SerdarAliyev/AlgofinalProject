@@ -2953,12 +2953,15 @@
         display: flex !important;
         align-items: center !important;
     }
-
-    #qeydiyyat {
-        display: flex !important;
+   #qeydiyyat {
+        display: flex;
+        flex-direction: row !important;
         align-items: center !important;
         flex-wrap: nowrap !important;
-        gap: 4px !important;
+        gap: 4px;
+        width: auto !important;
+        min-width: 0;
+        margin: 0 !important;
         white-space: nowrap !important;
     }
 

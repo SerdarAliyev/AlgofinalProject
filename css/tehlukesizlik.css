@@ -2197,8 +2197,8 @@ body {
         margin: 0 0 0 auto !important;
     }
 
-    #qeydiyyat {
-        display: flex !important;
+       #qeydiyyat {
+        display: flex;
         flex-direction: row !important;
         align-items: center !important;
         flex-wrap: nowrap !important;
