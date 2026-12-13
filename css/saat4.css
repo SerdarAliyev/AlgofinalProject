@@ -3059,3 +3059,24 @@
         white-space: nowrap !important;
     }
 }
+#snow-container {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 99999;
+}
+
+.snowflake {
+    position: absolute;
+    top: -20px;
+    color: #b9e6ff;
+    opacity: 0.8;
+    animation: snow-fall linear forwards;
+}
+
+@keyframes snow-fall {
+    to {
+        transform: translateY(110vh) rotate(360deg);
+    }
+}

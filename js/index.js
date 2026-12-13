@@ -1,9 +1,18 @@
+// ==========================================
+// 1. HTML ELEMENTLƏRİNİN SEÇİLMƏSİ
+// ==========================================
+
 const banner = document.querySelector(".banner")
 const markalar = document.querySelector(".markalar")
 const satis = document.querySelector(".satis")
 const watclar = document.querySelector(".watclar")
 const rolex = document.querySelector(".rolex")
 const adamlarr = document.querySelector(".adamlarr")
+
+
+// ==========================================
+// 2. BANNER MƏLUMATLARININ JSON-DAN GƏTİRİLMƏSİ
+// ==========================================
 
 try {
     fetch("../data/banner.json")
@@ -15,8 +24,8 @@ try {
                     <h4>${ban.badge}</h4>
                     <h1>${ban.title}</h1>
                     <a href="etrafli.html">
-    <button>${ban.button_text}</button>
-</a>
+                        <button>${ban.button_text}</button>
+                    </a>
                 </div>
             `;
         });
@@ -24,6 +33,11 @@ try {
     console.error("Banner xətası:", error);
 }
 
+
+// ==========================================
+// 3. SAAT MARKALARININ JSON-DAN GƏTİRİLMƏSİ
+// MAP İLƏ MARKALARIN SƏHİFƏDƏ GÖSTƏRİLMƏSİ
+// ==========================================
 
 try {
     fetch("../data/markalar.json")
@@ -42,6 +56,10 @@ try {
 }
 
 
+// ==========================================
+// 4. SATIŞ BÖLMƏSİNDƏ DİNAMİK KARTLARIN YARADILMASI
+// ==========================================
+
 try {
     fetch("../data/satislar.json")
         .then(response => response.json())
@@ -59,22 +77,33 @@ try {
 }
 
 
+// ==========================================
+// 5. SAAT KARTLARININ YARADILMASI
+// ŞƏKİL, AD VƏ SƏHİFƏ KEÇİDİ
+// ==========================================
+
 fetch("../data/saatlar.json")
     .then(response => response.json())
     .then((data) => {
         watclar.innerHTML = data.map((item) => `
-    <div class="watch">
-      <a href="${item.link}">
-        <img 
-            src="${item.foto}" 
-            style="cursor: pointer;"
-        >
-        <p>${item.soz}</p>
-        </a>
-    </div>
-`).join("");
+            <div class="watch">
+                <a href="${item.link}">
+                    <img 
+                        src="${item.foto}" 
+                        style="cursor: pointer;"
+                    >
+                    <p>${item.soz}</p>
+                </a>
+            </div>
+        `).join("");
     })
     .catch(error => console.log(error));
+
+
+// ==========================================
+// 6. POPULYAR SAATLARIN GÖSTƏRİLMƏSİ
+// FOREACH İLƏ KARTLARIN YARADILMASI
+// ==========================================
 
 try {
     fetch("../data/popular.json")
@@ -84,13 +113,13 @@ try {
 
             popular.forEach((saatm) => {
                 rolex.innerHTML += `
-             <div class="popularcard">
-    <a href="${saatm.link}">
-        <img src="${saatm.foto}">
-        <p>${saatm.soz}</p>
-        <h4>${saatm.sozz}</h4>
-    </a>
-</div>
+                    <div class="popularcard">
+                        <a href="${saatm.link}">
+                            <img src="${saatm.foto}">
+                            <p>${saatm.soz}</p>
+                            <h4>${saatm.sozz}</h4>
+                        </a>
+                    </div>
                 `;
             });
         });
@@ -99,6 +128,11 @@ try {
 }
 
 
+// ==========================================
+// 7. ŞƏKİLLƏRİN VƏ ADLARININ GÖSTƏRİLMƏSİ
+// HOVER EFFEKTİ ÜÇÜN HTML STRUKTURUNUN YARADILMASI
+// ==========================================
+
 try {
     fetch("../data/watclar.json")
         .then(response => response.json())
@@ -106,7 +140,6 @@ try {
             adamlarr.innerHTML = data.map((item) => `
                 <div class="adamcard">
                     <img src="${item.foto}">
-
                     <div class="hovertext">
                         ${item.ad || ""}
                     </div>
@@ -118,6 +151,9 @@ try {
 }
 
 
+// ==========================================
+// 8. MENYU ELEMENTLƏRİNİN SEÇİLMƏSİ
+// ==========================================
 
 let buy = document.querySelector(".buy");
 let bolmee = document.querySelector(".bolmee");
@@ -125,6 +161,11 @@ let navbar = document.querySelector(".navbar");
 
 let watch = document.querySelector(".watch");
 let metnler = document.querySelector(".metnler");
+
+
+// ==========================================
+// 9. ALIŞ MENYUSUNUN AÇILMASI VƏ BAĞLANMASI
+// ==========================================
 
 buy.addEventListener("click", function (e) {
     e.stopPropagation();
@@ -135,6 +176,11 @@ buy.addEventListener("click", function (e) {
     bolmee.classList.toggle("active");
 });
 
+
+// ==========================================
+// 10. SAAT MENYUSUNUN AÇILMASI VƏ BAĞLANMASI
+// ==========================================
+
 watch.addEventListener("click", function (e) {
     e.stopPropagation();
 
@@ -144,6 +190,11 @@ watch.addEventListener("click", function (e) {
     metnler.classList.toggle("active");
 });
 
+
+// ==========================================
+// 11. MENYUNUN DAXİLİNƏ KLİK EDİLDİKDƏ BAĞLANMASININ QARŞISININ ALINMASI
+// ==========================================
+
 bolmee.addEventListener("click", function (e) {
     e.stopPropagation();
 });
@@ -152,10 +203,20 @@ metnler.addEventListener("click", function (e) {
     e.stopPropagation();
 });
 
+
+// ==========================================
+// 12. BOŞ SAHƏYƏ KLİK EDİLDİKDƏ MENYULARIN BAĞLANMASI
+// ==========================================
+
 document.addEventListener("click", function () {
     bolmee.classList.remove("active");
     metnler.classList.remove("active");
 });
+
+
+// ==========================================
+// 13. EKRAN ÖLÇÜSÜ DƏYİŞDİKDƏ MENYU MÖVQEYİNİN YENİLƏNMƏSİ
+// ==========================================
 
 window.addEventListener("resize", function () {
     let top = navbar.getBoundingClientRect().bottom + "px";
@@ -164,16 +225,32 @@ window.addEventListener("resize", function () {
     metnler.style.top = top;
 });
 
+
+// ==========================================
+// 14. AXTARIŞ ELEMENTLƏRİNİN SEÇİLMƏSİ
+// ==========================================
+
 const axtaris = document.querySelector(".header_search input");
 const netice = document.querySelector(".axtaris_netice");
 
 let markaData = [];
+
+
+// ==========================================
+// 15. MARKA MƏLUMATLARININ AXTARIŞ ÜÇÜN YÜKLƏNMƏSİ
+// ==========================================
 
 fetch("../data/markalar.json")
     .then(response => response.json())
     .then(data => {
         markaData = data;
     });
+
+
+// ==========================================
+// 16. REAL VAXTLI MARKA AXTARIŞ SİSTEMİ
+// FILTER VƏ INCLUDES METODLARI
+// ==========================================
 
 axtaris.addEventListener("input", () => {
 
@@ -197,6 +274,12 @@ axtaris.addEventListener("input", () => {
 
     });
 
+
+// ==========================================
+// 17. AXTARIŞ NƏTİCƏSİNƏ KLİK EDİLDİKDƏ
+// MÜVAFİQ MARKA SƏHİFƏSİNƏ KEÇİD
+// ==========================================
+
     document.querySelectorAll(".axtaris_card").forEach((card, index) => {
 
         card.addEventListener("click", () => {
@@ -208,7 +291,12 @@ axtaris.addEventListener("input", () => {
 
 });
 
-// Enter düyməsi ilə axtarış
+
+// ==========================================
+// 18. ENTER DÜYMƏSİ İLƏ MARKA AXTARIŞI
+// FIND METODU İLƏ İLK UYĞUN MARKANIN TAPILMASI
+// ==========================================
+
 axtaris.addEventListener("keydown", (e) => {
 
     if (e.key === "Enter") {
@@ -231,7 +319,16 @@ axtaris.addEventListener("keydown", (e) => {
 });
 
 
+// ==========================================
+// 19. SAYĞAC ELEMENTLƏRİNİN SEÇİLMƏSİ
+// ==========================================
+
 const counters = document.querySelectorAll(".counter");
+
+
+// ==========================================
+// 20. INTERSECTIONOBSERVER İLƏ SAYĞAC ANİMASİYASININ İDARƏ EDİLMƏSİ
+// ==========================================
 
 const observer = new IntersectionObserver((entries) => {
     entries.forEach(entry => {
@@ -240,6 +337,12 @@ const observer = new IntersectionObserver((entries) => {
             const target = Number(counter.dataset.target);
             const duration = 3000;
             let startTime = null;
+
+
+// ==========================================
+// 21. SAYĞAC RƏQƏMLƏRİNİN ANİMASİYA İLƏ ARTIRILMASI
+// REQUESTANIMATIONFRAME İSTİFADƏSİ
+// ==========================================
 
             function animate(time) {
                 if (!startTime) startTime = time;
@@ -262,14 +365,10 @@ const observer = new IntersectionObserver((entries) => {
 counters.forEach(counter => observer.observe(counter));
 
 
+// ==========================================
+// 22. LOGIN YOXLAMASI İLƏ SAAT SATIŞ SƏHİFƏSİNƏ KEÇİD
+// ==========================================
 
-
-
-
-window.addEventListener("pageshow", () => {
-    axtaris.value = "";
-    netice.innerHTML = "";
-});
 function saatSat(event) {
     event.preventDefault();
 
@@ -285,8 +384,10 @@ function saatSat(event) {
 }
 
 
-
-
+// ==========================================
+// 23. MOBİL MARKA MENYUSUNUN AÇILMASI VƏ BAĞLANMASI
+// DOMCONTENTLOADED HADİSƏSİ
+// ==========================================
 
 document.addEventListener("DOMContentLoaded", function () {
 
@@ -312,6 +413,12 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 
 });
+
+
+// ==========================================
+// 24. MOBİL MARKA MENYUSU ÜÇÜN ƏLAVƏ AÇILMA VƏ BAĞLANMA HADİSƏLƏRİ
+// ==========================================
+
 document.addEventListener("DOMContentLoaded", () => {
     const open = document.querySelector(".brand-search-open");
     const page = document.querySelector(".brand-mobile-page");
@@ -327,7 +434,17 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 
 
+// ==========================================
+// 25. QAR YAĞIŞI ANİMASİYASI ÜÇÜN KONTEYNERİN SEÇİLMƏSİ
+// ==========================================
+
 const snowContainer = document.getElementById("snow-container");
+
+
+// ==========================================
+// 26. DİNAMİK QAR DƏNƏLƏRİNİN YARADILMASI
+// TƏSADÜFİ ÖLÇÜ, MÖVQE VƏ ANİMASİYA MÜDDƏTİ
+// ==========================================
 
 if (snowContainer) {
     function qarYagdir() {
@@ -340,12 +457,23 @@ if (snowContainer) {
         qar.style.fontSize = Math.random() * 20 + 15 + "px";
         qar.style.animationDuration = Math.random() * 5 + 5 + "s";
 
+
+// ==========================================
+// 27. QAR DƏNƏLƏRİNİN SƏHİFƏYƏ ƏLAVƏ EDİLMƏSİ
+// 10 SANİYƏDƏN SONRA SİLİNMƏSİ
+// ==========================================
+
         snowContainer.appendChild(qar);
 
         setTimeout(() => {
             qar.remove();
         }, 10000);
     }
+
+
+// ==========================================
+// 28. HƏR 150 MİLLİSANİYƏDƏN BİR YENİ QAR DƏNƏSİNİN YARADILMASI
+// ==========================================
 
     setInterval(qarYagdir, 150);
 }

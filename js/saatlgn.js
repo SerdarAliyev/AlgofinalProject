@@ -10,3 +10,4 @@ goz.addEventListener("click", () => {
         goz.innerHTML = '<i class="fas fa-eye"></i>'
     }
 })
+
