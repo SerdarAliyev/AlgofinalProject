@@ -1,4 +1,4 @@
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -10,7 +10,7 @@
     align-items: center;
     justify-content: center;
     margin: 0 auto;
-   
+
 }
 
 .row {
@@ -99,7 +99,8 @@
     color: #29ACFF;
     cursor: pointer;
 }
-.menu{
+
+.menu {
     display: flex;
     align-items: center;
     position: relative;
@@ -134,18 +135,21 @@
     border-radius: 5px;
     transition: all 0.3s ease;
 }
-.watchcard img:hover{
+
+.watchcard img:hover {
     transform: scale(1.07);
 }
-.Rolex{
+
+.Rolex {
     display: flex;
     flex-direction: column;
     margin-top: 30px;
 }
+
 .secimm {
     display: flex;
     align-items: center;
-    justify-content: center ;
+    justify-content: center;
     gap: 23px;
     margin-top: 70px;
     text-align: center;
@@ -161,11 +165,13 @@
     border-radius: 10px;
     border-color: rgb(168, 168, 169);
     cursor: pointer;
-    
+
 }
-.secimlerr:hover{
+
+.secimlerr:hover {
     border-color: blue;
 }
+
 .filter {
     padding: 10px;
     background-color: #182a53;
@@ -175,10 +181,12 @@
     cursor: pointer;
     flex-shrink: 0;
 }
-.filter:hover{
+
+.filter:hover {
     background-color: #354876;
 }
-.rolexx{
+
+.rolexx {
     display: flex;
     align-items: center;
     border: 2px solid;
@@ -190,64 +198,76 @@
     background-color: #dfdfdf;
     cursor: pointer;
 }
-.rolexx:hover{
+
+.rolexx:hover {
     border-color: blue;
 }
-.satis{
+
+.satis {
     display: flex;
     align-items: center;
     justify-content: space-between;
     margin-top: 40px;
 }
-.satis1{
+
+.satis1 {
     display: flex;
     align-items: center;
     gap: 5px;
     color: #4c4c4c;
 }
-.satis2{
+
+.satis2 {
     display: flex;
     align-items: center;
     gap: 5px;
 }
-.satis3{
+
+.satis3 {
     display: flex;
     align-items: center;
     gap: 5px;
 }
-.satis3 select{
+
+.satis3 select {
     padding: 10px;
     border-radius: 10px;
     cursor: pointer;
 }
-.satis i:hover{
+
+.satis i:hover {
     color: #29ACFF;
     cursor: pointer;
 }
-.rolexler{
+
+.rolexler {
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 30px;
     margin-top: 20px;
 }
-.rolexdi img{
+
+.rolexdi img {
     width: 278px;
     height: 278px;
     border-radius: 10px;
     cursor: pointer;
 }
-.rolexdi{
+
+.rolexdi {
     display: flex;
     flex-direction: column;
     position: relative;
     gap: 5px;
 }
-.soz p{
+
+.soz p {
     width: 1000px;
     color: #5E5E5E;
 }
-.sozler{
+
+.sozler {
     display: flex;
     align-items: center;
     gap: 20px;
@@ -257,14 +277,16 @@
     left: 10px;
     right: 10px;
 }
-.sozler h4{
+
+.sozler h4 {
     padding: 5px;
     background-color: #fff;
     cursor: pointer;
 }
-.sozler i{
+
+.sozler i {
     padding: 5px;
-    width: 34px ;
+    width: 34px;
     height: 34px;
     border-radius: 50%;
     background-color: #fff;
@@ -274,10 +296,12 @@
     cursor: pointer;
     transition: all 0.2s ease;
 }
-.sozler i:hover{
+
+.sozler i:hover {
     color: #29ACFF;
 }
-.sag_sol{
+
+.sag_sol {
     display: flex;
     align-items: center;
     gap: 20px;
@@ -287,7 +311,8 @@
     left: 10px;
     right: 10px;
 }
-.sag_sol i{
+
+.sag_sol i {
     font-size: 20px;
     padding: 10px;
     width: 50px;
@@ -297,27 +322,31 @@
     display: none;
     transition: all 0.2s ease;
 }
-.sag_sol i:hover{
+
+.sag_sol i:hover {
     color: #29ACFF;
 }
-.rolexdi:hover .sag_sol i{
+
+.rolexdi:hover .sag_sol i {
     display: block;
 }
 
-.promotedd{
+.promotedd {
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 30px;
     margin-top: 40px;
 }
-.pro img{
+
+.pro img {
     width: 278px;
     height: 278px;
     border-radius: 10px;
     cursor: pointer;
 }
-.sag_sol{
+
+.sag_sol {
     display: flex;
     align-items: center;
     gap: 20px;
@@ -327,7 +356,8 @@
     left: 10px;
     right: 10px;
 }
-.sag_sol i{
+
+.sag_sol i {
     font-size: 20px;
     padding: 10px;
     width: 50px;
@@ -337,18 +367,22 @@
     display: none;
     transition: all 0.2s ease;
 }
-.sag_sol i:hover{
+
+.sag_sol i:hover {
     color: #29ACFF;
 }
-.pro:hover .sag_sol i{
+
+.pro:hover .sag_sol i {
     display: block;
 }
-.pro{
+
+.pro {
     display: flex;
     flex-direction: column;
     position: relative;
     gap: 5px;
 }
+
 .btn button {
     position: absolute;
     left: 310px;
@@ -358,30 +392,34 @@
     background-color: #E6E6E6;
     cursor: pointer;
 }
+
 .btn {
     position: relative;
 }
-.ikinci{
+
+.ikinci {
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 30px;
     margin-top: 80px;
 }
-.yoxladi img{
+
+.yoxladi img {
     width: 278px;
     height: 278px;
     border-radius: 10px;
     cursor: pointer;
 }
-.yoxladi{
+
+.yoxladi {
     display: flex;
     flex-direction: column;
     position: relative;
     gap: 5px;
 }
 
-.sag_sol{
+.sag_sol {
     display: flex;
     align-items: center;
     gap: 20px;
@@ -391,7 +429,8 @@
     left: 10px;
     right: 10px;
 }
-.sag_sol i{
+
+.sag_sol i {
     font-size: 20px;
     padding: 10px;
     width: 50px;
@@ -401,22 +440,27 @@
     display: none;
     transition: all 0.2s ease;
 }
-.sag_sol i:hover{
+
+.sag_sol i:hover {
     color: #29ACFF;
 }
-.yoxladi:hover .sag_sol i{
+
+.yoxladi:hover .sag_sol i {
     display: block;
 }
-.yoxladii{
+
+.yoxladii {
     position: relative;
     top: -23px;
 }
-.yoxladii img{
+
+.yoxladii img {
     width: 600px;
     height: 320px;
     border-radius: 10px;
 }
-.yoxladii p{
+
+.yoxladii p {
     position: absolute;
     top: 70px;
     left: 30px;
@@ -424,7 +468,8 @@
     color: #fff;
     font-size: 20px;
 }
-.yoxladii h2{
+
+.yoxladii h2 {
     position: absolute;
     top: 100px;
     left: 20px;
@@ -433,7 +478,8 @@
     width: 300px;
     font-size: 45px;
 }
-.yoxladii button{
+
+.yoxladii button {
     position: absolute;
     width: 150px;
     padding: 13px;
@@ -444,20 +490,23 @@
     left: 420px;
     cursor: pointer;
 }
-.watchh{
+
+.watchh {
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 30px;
     margin-top: 40px;
 }
-.wat img{
+
+.wat img {
     width: 278px;
     height: 278px;
     border-radius: 10px;
     cursor: pointer;
 }
-.sag_sol{
+
+.sag_sol {
     display: flex;
     align-items: center;
     gap: 20px;
@@ -467,7 +516,8 @@
     left: 10px;
     right: 10px;
 }
-.sag_sol i{
+
+.sag_sol i {
     font-size: 20px;
     padding: 10px;
     width: 50px;
@@ -477,18 +527,22 @@
     display: none;
     transition: all 0.2s ease;
 }
-.sag_sol i:hover{
+
+.sag_sol i:hover {
     color: #29ACFF;
 }
-.wat:hover .sag_sol i{
+
+.wat:hover .sag_sol i {
     display: block;
 }
-.wat{
+
+.wat {
     display: flex;
     flex-direction: column;
     position: relative;
     gap: 5px;
 }
+
 .btnlar button {
     position: absolute;
     left: 310px;
@@ -498,9 +552,11 @@
     background-color: #E6E6E6;
     cursor: pointer;
 }
+
 .btnlar {
     position: relative;
 }
+
 .btn2 button {
     position: absolute;
     left: 925px;
@@ -510,23 +566,27 @@
     background-color: #E6E6E6;
     cursor: pointer;
 }
+
 .btn2 {
     position: relative;
 }
-.satm{
+
+.satm {
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 30px;
     margin-top: 70px;
 }
-.sath img{
+
+.sath img {
     width: 278px;
     height: 278px;
     border-radius: 10px;
     cursor: pointer;
 }
-.sag_sol{
+
+.sag_sol {
     display: flex;
     align-items: center;
     gap: 20px;
@@ -536,7 +596,8 @@
     left: 10px;
     right: 10px;
 }
-.sag_sol i{
+
+.sag_sol i {
     font-size: 20px;
     padding: 10px;
     width: 50px;
@@ -546,18 +607,22 @@
     display: none;
     transition: all 0.2s ease;
 }
-.sag_sol i:hover{
+
+.sag_sol i:hover {
     color: #29ACFF;
 }
-.sath:hover .sag_sol i{
+
+.sath:hover .sag_sol i {
     display: block;
 }
-.sath{
+
+.sath {
     display: flex;
     flex-direction: column;
     position: relative;
     gap: 5px;
 }
+
 .buton button {
     position: absolute;
     left: 925px;
@@ -567,23 +632,27 @@
     background-color: #E6E6E6;
     cursor: pointer;
 }
+
 .buton {
     position: relative;
 }
-.deta{
+
+.deta {
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 30px;
     margin-top: 70px;
 }
-.sathh img{
+
+.sathh img {
     width: 278px;
     height: 278px;
     border-radius: 10px;
     cursor: pointer;
 }
-.sag_sol{
+
+.sag_sol {
     display: flex;
     align-items: center;
     gap: 20px;
@@ -593,7 +662,8 @@
     left: 10px;
     right: 10px;
 }
-.sag_sol i{
+
+.sag_sol i {
     font-size: 20px;
     padding: 10px;
     width: 50px;
@@ -603,33 +673,38 @@
     display: none;
     transition: all 0.2s ease;
 }
-.sag_sol i:hover{
+
+.sag_sol i:hover {
     color: #29ACFF;
 }
-.sathh:hover .sag_sol i{
+
+.sathh:hover .sag_sol i {
     display: block;
 }
-.sathh{
+
+.sathh {
     display: flex;
     flex-direction: column;
     position: relative;
     gap: 5px;
 }
 
-.data{
+.data {
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 30px;
     margin-top: 70px;
 }
-.sathhh img{
+
+.sathhh img {
     width: 278px;
     height: 278px;
     border-radius: 10px;
     cursor: pointer;
 }
-.sag_sol{
+
+.sag_sol {
     display: flex;
     align-items: center;
     gap: 20px;
@@ -639,7 +714,8 @@
     left: 10px;
     right: 10px;
 }
-.sag_sol i{
+
+.sag_sol i {
     font-size: 20px;
     padding: 10px;
     width: 50px;
@@ -649,18 +725,22 @@
     display: none;
     transition: all 0.2s ease;
 }
-.sag_sol i:hover{
+
+.sag_sol i:hover {
     color: #29ACFF;
 }
-.sathhh:hover .sag_sol i{
+
+.sathhh:hover .sag_sol i {
     display: block;
 }
-.sathhh{
+
+.sathhh {
     display: flex;
     flex-direction: column;
     position: relative;
     gap: 5px;
 }
+
 .butonn button {
     position: absolute;
     left: 310px;
@@ -670,23 +750,27 @@
     background-color: #E6E6E6;
     cursor: pointer;
 }
+
 .butonn {
     position: relative;
 }
-.saathlar{
+
+.saathlar {
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 30px;
     margin-top: 70px;
 }
-.satmm img{
+
+.satmm img {
     width: 278px;
     height: 278px;
     border-radius: 10px;
     cursor: pointer;
 }
-.sag_sol{
+
+.sag_sol {
     display: flex;
     align-items: center;
     gap: 20px;
@@ -696,7 +780,8 @@
     left: 10px;
     right: 10px;
 }
-.sag_sol i{
+
+.sag_sol i {
     font-size: 20px;
     padding: 10px;
     width: 50px;
@@ -706,18 +791,22 @@
     display: none;
     transition: all 0.2s ease;
 }
-.sag_sol i:hover{
+
+.sag_sol i:hover {
     color: #29ACFF;
 }
-.satmm:hover .sag_sol i{
+
+.satmm:hover .sag_sol i {
     display: block;
 }
-.satmm{
+
+.satmm {
     display: flex;
     flex-direction: column;
     position: relative;
     gap: 5px;
 }
+
 .butonnn button {
     position: absolute;
     left: 925px;
@@ -727,22 +816,26 @@
     background-color: #E6E6E6;
     cursor: pointer;
 }
+
 .butonnn {
     position: relative;
 }
-.sozlerrr{
+
+.sozlerrr {
     display: flex;
     align-items: center;
     gap: 30px;
     margin-top: 60px;
 }
-.sozlerdi img{
+
+.sozlerdi img {
     width: 278px;
     height: 278px;
     border-radius: 10px;
     cursor: pointer;
 }
-.sag_sol{
+
+.sag_sol {
     display: flex;
     align-items: center;
     gap: 20px;
@@ -752,7 +845,8 @@
     left: 10px;
     right: 10px;
 }
-.sag_sol i{
+
+.sag_sol i {
     font-size: 20px;
     padding: 10px;
     width: 50px;
@@ -762,18 +856,22 @@
     display: none;
     transition: all 0.2s ease;
 }
-.sag_sol i:hover{
+
+.sag_sol i:hover {
     color: #29ACFF;
 }
-.sozlerdi:hover .sag_sol i{
+
+.sozlerdi:hover .sag_sol i {
     display: block;
 }
-.sozlerdi{
+
+.sozlerdi {
     display: flex;
     flex-direction: column;
     position: relative;
     gap: 5px;
 }
+
 .birinci {
     display: flex;
     flex-direction: column;
@@ -787,14 +885,16 @@
     padding: 35px;
     border-color: #cecece;
 }
-.birinci img{
+
+.birinci img {
     width: 90px;
 }
-.birinci p{
+
+.birinci p {
     text-align: center;
 }
 
-.wotlar{
+.wotlar {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -802,13 +902,15 @@
     margin-top: 70px;
     position: relative;
 }
-.wot img{
+
+.wot img {
     width: 278px;
     height: 278px;
     border-radius: 10px;
     cursor: pointer;
 }
-.sag_sol{
+
+.sag_sol {
     display: flex;
     align-items: center;
     gap: 20px;
@@ -818,7 +920,8 @@
     left: 10px;
     right: 10px;
 }
-.sag_sol i{
+
+.sag_sol i {
     font-size: 20px;
     padding: 10px;
     width: 50px;
@@ -828,13 +931,16 @@
     display: none;
     transition: all 0.2s ease;
 }
-.sag_sol i:hover{
+
+.sag_sol i:hover {
     color: #29ACFF;
 }
-.wot:hover .sag_sol i{
+
+.wot:hover .sag_sol i {
     display: block;
 }
-.wot{
+
+.wot {
     display: flex;
     flex-direction: column;
     position: relative;
@@ -864,7 +970,8 @@
     cursor: pointer;
     object-fit: cover;
 }
-.sag_sol{
+
+.sag_sol {
     display: flex;
     align-items: center;
     gap: 20px;
@@ -874,7 +981,8 @@
     left: 10px;
     right: 10px;
 }
-.sag_sol i{
+
+.sag_sol i {
     font-size: 20px;
     padding: 10px;
     width: 50px;
@@ -884,12 +992,15 @@
     display: none;
     transition: all 0.2s ease;
 }
-.sag_sol i:hover{
+
+.sag_sol i:hover {
     color: #29ACFF;
 }
-.sonn:hover .sag_sol i{
+
+.sonn:hover .sag_sol i {
     display: block;
 }
+
 .axir {
     display: flex;
     align-items: center;
@@ -906,44 +1017,53 @@
     cursor: pointer;
     transition: all 0.2s ease;
 }
-.axir:hover{
+
+.axir:hover {
     color: #29ACFF;
 }
-.reqemler{
+
+.reqemler {
     display: flex;
     align-items: center;
     justify-content: space-between;
     margin-top: 60px;
 }
-.reqem1{
+
+.reqem1 {
     display: flex;
     align-items: center;
     gap: 15px;
 }
-.reqem2{
+
+.reqem2 {
     display: flex;
     align-items: center;
     gap: 15px;
 }
-.reqemler p{
+
+.reqemler p {
     padding: 7px;
     cursor: pointer;
     transition: all 0.3s ease;
     border-radius: 5px;
 }
-.reqemler p:hover{
+
+.reqemler p:hover {
     background: #E6E6E6;
 }
-.reqemler i{
+
+.reqemler i {
     padding: 7px;
     cursor: pointer;
     transition: all 0.3s ease;
     border-radius: 5px;
 }
-.reqemler i:hover{
+
+.reqemler i:hover {
     background: #E6E6E6;
 }
-.savee{
+
+.savee {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -959,10 +1079,12 @@
     transition: all 0.3s ease;
     margin: 50px auto 0;
 }
-.savee:hover{
+
+.savee:hover {
     background-color: #E8E8E8;
 }
-.asagi{
+
+.asagi {
     margin-top: 100px;
     display: flex;
     flex-direction: column;
@@ -971,66 +1093,80 @@
     width: 1521px;
     align-items: center;
 }
-.magazinn{
+
+.magazinn {
     position: relative;
 }
-.magazinn h1{
+
+.magazinn h1 {
     position: absolute;
     left: -600px;
     width: 1000px;
     top: -30px;
 }
-.esass{
+
+.esass {
     display: flex;
     gap: 50px;
 }
-.profil img{
+
+.profil img {
     width: 578px;
     height: 289px;
     border-radius: 10px;
 }
-.profil2 img{
+
+.profil2 img {
     width: 578px;
     height: 289px;
     border-radius: 10px;
 }
-.hesab img{
+
+.hesab img {
     width: 40px;
     height: 40px;
     border-radius: 50%;
 }
-.profil{
+
+.profil {
     display: flex;
     flex-direction: column;
     gap: 20px;
     cursor: pointer;
 }
-.profil h3{
+
+.profil h3 {
     width: 550px;
 }
-.profil2 h3{
+
+.profil2 h3 {
     width: 570px;
 }
-.hesab2 img{
+
+.hesab2 img {
     width: 40px;
     height: 40px;
     border-radius: 50%;
 }
-.profil2{
+
+.profil2 {
     display: flex;
     flex-direction: column;
     gap: 20px;
     cursor: pointer;
 }
-.hesab{
+
+.hesab {
     display: flex;
     gap: 10px;
 }
-.hesab2{
+
+.hesab2 {
     display: flex;
     gap: 10px;
 }
-.btnn button{
+
+.btnn button {
     padding: 10px;
     width: 200px;
     background: none;
@@ -1039,6 +1175,7 @@
     border-radius: 5px;
     margin-top: 50px;
 }
+
 .profil {
     overflow: hidden;
     border-radius: 10px;
@@ -1052,6 +1189,7 @@
 .profil:hover img {
     transform: scale(1.05);
 }
+
 .profil2 {
     overflow: hidden;
     border-radius: 10px;
@@ -1065,6 +1203,7 @@
 .profil2:hover img {
     transform: scale(1.05);
 }
+
 .nextcard {
     display: flex;
     flex-direction: row;
@@ -1087,6 +1226,7 @@
 .nextcard p {
     margin: 0;
 }
+
 .buyer-card {
     display: flex;
     flex-direction: column;
@@ -1114,10 +1254,12 @@
     color: #666;
     line-height: 1.5;
 }
+
 .buyer-card .sozler,
 .buyer-card .sag_sol {
     display: none;
 }
+
 .news-card {
     display: flex;
     flex-direction: column;
@@ -1170,40 +1312,48 @@
     top: 250px;
     z-index: 2;
 }
-.soz{
+
+.soz {
     display: flex;
     flex-direction: column;
     gap: 50px;
 }
+
 .recommen {
     display: flex;
     flex-wrap: wrap;
     gap: 29px;
 }
-.qol_saati{
+
+.qol_saati {
     display: flex;
     flex-direction: column;
     gap: 30px;
     margin-top: 30px;
 }
-.footer1{
+
+.footer1 {
     display: flex;
     gap: 60px;
 }
-.secimlerr{
+
+.secimlerr {
     display: flex;
     align-items: center;
 }
-.secimlerr img{
+
+.secimlerr img {
     width: 24px;
     height: 18px;
 }
-.secim{
+
+.secim {
     display: flex;
     flex-direction: column;
     gap: 10px;
 }
-.secim button{
+
+.secim button {
     width: 350px;
     padding: 10px;
     background: none;
@@ -1211,164 +1361,198 @@
     border: 1px solid;
     color: #fff;
 }
-.secim2{
+
+.secim2 {
     display: flex;
     flex-direction: column;
     gap: 10px;
 }
-.secimlerr{
+
+.secimlerr {
     border: 1px solid;
     width: 350px;
     padding: 10px;
     cursor: pointer;
 }
-.secim3{
+
+.secim3 {
     display: flex;
     flex-direction: column;
     gap: 10px;
 }
-.secim3 p{
+
+.secim3 p {
     border: 1px solid;
     width: 350px;
     padding: 10px;
 }
-    .footer{
-        margin-top: 200px;
-    }
-    .footer2{
-        display: flex;
-        align-items: center;
-        gap: 300px;
-        margin-top: 50px;
-    }
-    .footer2 li{
-        list-style: none;
-    }
-    .footer2 a{
-        text-decoration: none;
-        color: black;
-    }
-    .foto1 img{
-        width: 90px;
-        height: 90px;
-        cursor: pointer;
-    }
-    .foto{
-        display: flex;
-    }
-    .foto2{
-        display: flex;
-        flex-direction: column;
-        gap: 5px;
-        cursor: pointer;
-    }
-    .footer3{
-        display: flex;
-        gap: 310px;
-        margin-top: 70px;
-    }
-    .ull4 li{
-        list-style: none;
-    }
-    .ull4 a{
-        text-decoration: none;
-        color: black;
-    }
-    .bayraqlar img{
-        width: 24px;
-        height: 18px;
-    }
-    .bayraq2{
-        display: flex;
-        align-items: center;
-        gap: 5px;
-    }
-    .bayraq{
-        display: flex;
-        align-items: center;
-        gap: 5px;
-    }
-    .bayraq1{
-        display: flex;
-        align-items: center;
-        gap: 5px;
-    }
-    .bayraqlar{
-        display: flex;
-        align-items: center;
-        gap: 100px;
-        margin-top: 80px;
-        border-bottom: 1px solid #36415B;
-        padding-bottom: 100px;
-    }
-    .langu{
-        display: flex;
-        flex-direction: column;
-        gap: 10px;
-    }
-    .dil{
-        display: flex;
-        flex-direction: column;
-        gap: 10px;
-    }
-    .dil2{
-        display: flex;
-        flex-direction: column;
-        gap: 10px;
-    }
-    .dil3   {
-        display: flex;
-        flex-direction: column;
-        gap: 10px;
-    }
-    .dil4{
-        display: flex;
-        flex-direction: column;
-        gap: 10px;
-    }
-    .dil5{
-        display: flex;
-        flex-direction: column;
-        gap: 10px;
-    }
-    .footer{
-        width: 1521px;
-        align-items: center;
-        display: flex;
-        flex-direction: column;
-        background-color: #1A253C;
-        color: #fff;
-        padding: 30px;
-    }
-    .footer a{
-        color: #fff;
-    }
-    .liler ul{
-        display: flex;
-        list-style: none;
-        gap: 20px;
-    }
-    .liler a{
-        text-decoration: none;
-    }
-    .secimlerim{
-        display: flex;
-        align-content: center;
-        gap: 350px;
-        margin-top: 20px;
-    }
-    .iconlar{
-        cursor: pointer;
-    }
-    .xet {
-        border-bottom: 1px solid #36415B ;
-        width: 1200px;
-        padding-bottom: 40px;
-    }
-    .profil_icon{
+
+.footer {
+    margin-top: 200px;
+}
+
+.footer2 {
+    display: flex;
+    align-items: center;
+    gap: 300px;
+    margin-top: 50px;
+}
+
+.footer2 li {
+    list-style: none;
+}
+
+.footer2 a {
+    text-decoration: none;
+    color: black;
+}
+
+.foto1 img {
+    width: 90px;
+    height: 90px;
+    cursor: pointer;
+}
+
+.foto {
+    display: flex;
+}
+
+.foto2 {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+}
+
+.footer3 {
+    display: flex;
+    gap: 310px;
+    margin-top: 70px;
+}
+
+.ull4 li {
+    list-style: none;
+}
+
+.ull4 a {
+    text-decoration: none;
+    color: black;
+}
+
+.bayraqlar img {
+    width: 24px;
+    height: 18px;
+}
+
+.bayraq2 {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.bayraq {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.bayraq1 {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.bayraqlar {
+    display: flex;
+    align-items: center;
+    gap: 100px;
+    margin-top: 80px;
+    border-bottom: 1px solid #36415B;
+    padding-bottom: 100px;
+}
+
+.langu {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.dil {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.dil2 {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.dil3 {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.dil4 {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.dil5 {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer {
+    width: 1521px;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    background-color: #1A253C;
+    color: #fff;
+    padding: 30px;
+}
+
+.footer a {
+    color: #fff;
+}
+
+.liler ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.liler a {
+    text-decoration: none;
+}
+
+.secimlerim {
+    display: flex;
+    align-content: center;
+    gap: 350px;
+    margin-top: 20px;
+}
+
+.iconlar {
+    cursor: pointer;
+}
+
+.xet {
+    border-bottom: 1px solid #36415B;
+    width: 1200px;
+    padding-bottom: 40px;
+}
+
+.profil_icon {
     width: 38px;
     height: 38px;
 }
+
 .login {
     display: flex;
     align-items: center;
@@ -1387,7 +1571,7 @@
     cursor: pointer;
 }
 
-#profilHisse > i {
+#profilHisse>i {
     font-size: 23px;
 }
 
@@ -1430,6 +1614,7 @@
 #profilHisse .userr p {
     margin: 0;
 }
+
 #profilHisse {
     position: relative;
     align-items: center;
@@ -1452,7 +1637,7 @@
     width: 300px;
     background: white;
     border-radius: 10px;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
     z-index: 9999;
 }
 
@@ -1478,10 +1663,12 @@
     background: #f2f2f2;
     border-radius: 7px;
 }
-.login h4 a{
+
+.login h4 a {
     color: black;
     text-decoration: none;
 }
+
 #qeydiyyat a {
     color: inherit;
     text-decoration: none;
@@ -1490,13 +1677,15 @@
 #qeydiyyat a:hover {
     color: inherit;
 }
+
 /* ================================
    TABLET — 601px - 1024px
 ================================ */
 
 @media (min-width: 601px) and (max-width: 1024px) {
 
-    html, body {
+    html,
+    body {
         width: 100%;
         overflow-x: hidden;
     }
@@ -1822,7 +2011,8 @@
 
 @media (max-width: 600px) {
 
-    html, body {
+    html,
+    body {
         width: 100%;
         overflow-x: hidden;
     }
@@ -2519,6 +2709,7 @@
         max-width: 145px;
     }
 }
+
 @media (min-width: 601px) and (max-width: 1024px) {
 
     .hesab img,
@@ -2532,6 +2723,7 @@
     }
 
 }
+
 @media (min-width: 601px) and (max-width: 1024px) {
 
     .Rolex {
@@ -2564,13 +2756,15 @@
     }
 
 }
+
 @media (max-width: 600px) {
     .secimler {
         display: none !important;
     }
 }
+
 /* MENU */
-.header > .menu {
+.header>.menu {
     display: none;
 }
 
@@ -2598,7 +2792,7 @@
 
 /* PLANŞET */
 @media (min-width: 601px) and (max-width: 1024px) {
-    .header > .menu {
+    .header>.menu {
         display: none !important;
     }
 
@@ -2613,7 +2807,7 @@
 
 /* TELEFON */
 @media (max-width: 600px) {
-    .header > .menu {
+    .header>.menu {
         display: flex !important;
         align-items: center;
         margin: 0;
@@ -2625,6 +2819,7 @@
         display: none !important;
     }
 }
+
 .menuu {
     display: flex;
     flex-direction: column;
@@ -2638,6 +2833,7 @@
     gap: 12px;
     width: 100%;
 }
+
 @media (max-width: 600px) {
 
     .header {
@@ -2661,7 +2857,7 @@
         height: auto;
     }
 
-    .header > .menu {
+    .header>.menu {
         display: flex !important;
         flex-shrink: 0;
         margin: 0;
@@ -2698,6 +2894,7 @@
         gap: 8px;
     }
 }
+
 @media screen and (max-width: 600px) {
 
     .header {
@@ -2713,40 +2910,41 @@
         padding: 15px 0;
     }
 
-    .header > .menu {
+    .header>.menu {
         grid-area: menu;
         display: flex !important;
         margin: 0;
         padding: 5px;
     }
 
-    .header > .logo {
+    .header>.logo {
         grid-area: logo;
         text-align: center;
         max-width: 100%;
     }
 
-    .header > .logo img {
+    .header>.logo img {
         width: 130px;
     }
 
-    .header > .login {
+    .header>.login {
         grid-area: login;
         font-size: 12px;
         white-space: nowrap;
     }
 
-    .header > .input {
+    .header>.input {
         grid-area: input;
         width: 100%;
         min-width: 0;
     }
 
-    .header > .input input {
+    .header>.input input {
         width: 100%;
         height: 42px;
     }
 }
+
 .header {
     display: flex;
     align-items: center;
@@ -2756,15 +2954,16 @@
     width: 100%;
 }
 
-.header > .input {
+.header>.input {
     flex: 1;
     max-width: 600px;
     min-width: 0;
 }
 
-.header > .input input {
+.header>.input input {
     width: 100%;
 }
+
 .secimler {
     display: flex;
     flex-direction: row;
@@ -2775,7 +2974,7 @@
     flex-wrap: nowrap;
 }
 
-.secimler > div {
+.secimler>div {
     display: flex;
     flex-direction: row;
     align-items: center;
@@ -2783,6 +2982,7 @@
     white-space: nowrap;
     flex-shrink: 0;
 }
+
 @media (max-width: 600px) {
 
     .header {
@@ -2796,22 +2996,22 @@
         padding: 15px;
     }
 
-    .header > .menu {
+    .header>.menu {
         display: flex !important;
         align-items: center;
         order: 1;
     }
 
-    .header > .logo {
+    .header>.logo {
         order: 2;
         margin: 0;
     }
 
-    .header > .logo img {
+    .header>.logo img {
         width: 120px;
     }
 
-    .header > .login {
+    .header>.login {
         order: 3;
         display: flex;
         align-items: center;
@@ -2820,18 +3020,19 @@
         white-space: nowrap;
     }
 
-    .header > .input {
+    .header>.input {
         order: 4;
         width: 100%;
         flex: 0 0 100%;
         margin: 0;
     }
 
-    .header > .input input {
+    .header>.input input {
         width: 100%;
         height: 42px;
     }
 }
+
 @media (max-width: 600px) {
     .header {
         display: grid !important;
@@ -2845,7 +3046,7 @@
         padding: 10px 0;
     }
 
-    .header > .menu {
+    .header>.menu {
         display: flex !important;
         grid-column: 1;
         grid-row: 1;
@@ -2853,7 +3054,7 @@
         padding: 0;
     }
 
-    .header > .logo {
+    .header>.logo {
         grid-column: 2;
         grid-row: 1;
         display: flex;
@@ -2861,12 +3062,12 @@
         min-width: 0;
     }
 
-    .header > .logo img {
+    .header>.logo img {
         width: 120px;
         max-width: 100%;
     }
 
-    .header > .login {
+    .header>.login {
         grid-column: 3;
         grid-row: 1;
         display: flex !important;
@@ -2876,7 +3077,7 @@
         font-size: 11px;
     }
 
-    .header > .input {
+    .header>.input {
         grid-column: 1 / 4;
         grid-row: 2;
         width: 100%;
@@ -2884,12 +3085,12 @@
         min-width: 0;
     }
 
-    .header > .input input {
+    .header>.input input {
         width: 100%;
         height: 42px;
     }
 
-    .header > .input i {
+    .header>.input i {
         top: 11px;
     }
 
@@ -2897,6 +3098,7 @@
         display: none !important;
     }
 }
+
 @media (max-width: 600px) {
     .header {
         display: grid !important;
@@ -2910,7 +3112,7 @@
         padding: 10px 0;
     }
 
-    .header > .menu {
+    .header>.menu {
         display: flex !important;
         grid-column: 1;
         grid-row: 1;
@@ -2918,7 +3120,7 @@
         padding: 0;
     }
 
-    .header > .logo {
+    .header>.logo {
         grid-column: 2;
         grid-row: 1;
         display: flex;
@@ -2926,12 +3128,12 @@
         min-width: 0;
     }
 
-    .header > .logo img {
+    .header>.logo img {
         width: 120px;
         max-width: 100%;
     }
 
-    .header > .login {
+    .header>.login {
         grid-column: 3;
         grid-row: 1;
         display: flex !important;
@@ -2941,7 +3143,7 @@
         font-size: 11px;
     }
 
-    .header > .input {
+    .header>.input {
         grid-column: 1 / 4;
         grid-row: 2;
         width: 100%;
@@ -2949,12 +3151,12 @@
         min-width: 0;
     }
 
-    .header > .input input {
+    .header>.input input {
         width: 100%;
         height: 42px;
     }
 
-    .header > .input i {
+    .header>.input i {
         top: 11px;
     }
 
@@ -2962,6 +3164,7 @@
         display: none !important;
     }
 }
+
 .recommen {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -2969,9 +3172,10 @@
     width: 100%;
 }
 
-.recommen > * {
+.recommen>* {
     min-width: 0;
 }
+
 /* PLANŞET */
 @media (min-width: 601px) and (max-width: 1024px) {
     .qol_saati {
@@ -2985,7 +3189,7 @@
         gap: 15px;
     }
 
-    .recommen > * {
+    .recommen>* {
         width: 100%;
         min-width: 0;
     }
@@ -3004,7 +3208,7 @@
         gap: 10px;
     }
 
-    .recommen > * {
+    .recommen>* {
         width: 100%;
         min-width: 0;
     }
@@ -3015,6 +3219,7 @@
         object-fit: cover;
     }
 }
+
 /* PLANŞET */
 @media (min-width: 601px) and (max-width: 1024px) {
 
@@ -3123,8 +3328,8 @@
         width: 100%;
     }
 
-    .footer2 > div,
-    .footer3 > div {
+    .footer2>div,
+    .footer3>div {
         width: 100%;
     }
 
@@ -3184,6 +3389,7 @@
         gap: 20px;
     }
 }
+
 .footer {
     width: 100%;
     margin-top: 80px;
@@ -3191,6 +3397,7 @@
     color: white;
     padding: 25px 15px;
 }
+
 @media (max-width: 600px) {
     .news-card {
         width: 100% !important;
@@ -3203,6 +3410,7 @@
         height: 200px;
     }
 }
+
 @media (min-width: 601px) and (max-width: 1024px) {
     .news-card {
         width: 100% !important;
@@ -3215,15 +3423,18 @@
         height: 300px;
     }
 }
-@media (min-width: 300px) and (max-width: 700px){
-    .soz p{
+
+@media (min-width: 300px) and (max-width: 700px) {
+    .soz p {
         width: 330px;
     }
-    .menu{
+
+    .menu {
         position: relative;
         left: 3px;
     }
 }
+
 .secimler {
     display: none !important;
     margin: 0 !important;
@@ -3240,7 +3451,8 @@
         margin-top: 0 !important;
     }
 }
-.menu{
+
+.menu {
     display: flex;
     align-items: center;
     padding: 5px;
@@ -3250,6 +3462,7 @@
     left: -5px;
     top: -10px;
 }
+
 @media (max-width: 600px) {
     .header {
         display: grid !important;
@@ -3261,7 +3474,7 @@
         padding: 10px 0 !important;
     }
 
-    .header > .menu {
+    .header>.menu {
         grid-column: 1;
         grid-row: 1;
         display: flex !important;
@@ -3275,7 +3488,7 @@
         height: 45px;
     }
 
-    .header > .logo {
+    .header>.logo {
         grid-column: 2;
         grid-row: 1;
         display: flex;
@@ -3283,7 +3496,7 @@
         justify-content: center;
     }
 
-    .header > .login {
+    .header>.login {
         grid-column: 3;
         grid-row: 1;
         display: flex;
@@ -3292,11 +3505,12 @@
         height: 45px;
     }
 
-    .header > .input {
+    .header>.input {
         grid-column: 1 / 4;
         grid-row: 2;
     }
 }
+
 #profilHisse {
     position: relative;
     display: flex;
@@ -3350,7 +3564,9 @@
 #profilHisse .user1 .userr:hover {
     background: #f2f2f2;
 }
+
 @media (min-width: 1025px) {
+
     .rolexler,
     .promotedd,
     .ikinci,
@@ -3365,18 +3581,168 @@
         align-items: start !important;
     }
 
-    .rolexler > *,
-    .promotedd > *,
-    .ikinci > *,
-    .watchh > *,
-    .satm > *,
-    .deta > *,
-    .data > *,
-    .saathlar > *,
-    .sozlerrr > *,
-    .wotlar > *,
-    .son > * {
+    .rolexler>*,
+    .promotedd>*,
+    .ikinci>*,
+    .watchh>*,
+    .satm>*,
+    .deta>*,
+    .data>*,
+    .saathlar>*,
+    .sozlerrr>*,
+    .wotlar>*,
+    .son>* {
         align-self: start !important;
         margin-top: 0 !important;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .header {
+        width: 100% !important;
+        height: 30px !important;
+        min-height: 50px !important;
+        padding: 1px 10px !important;
+        box-sizing: border-box;
+
+        display: flex !important;
+        flex-direction: row !important;
+        align-items: center !important;
+        justify-content: flex-start !important;
+        flex-wrap: nowrap !important;
+        gap: 0 !important;
+    }
+
+    /* MENU SOLDAN */
+    .header>.menu {
+        display: flex !important;
+        flex: 0 0 35px !important;
+        justify-content: flex-start !important;
+        align-items: center !important;
+        position: static !important;
+        margin: 0 18px 0 0 !important;
+        padding: 0 !important;
+        left: auto !important;
+        top: auto !important;
+    }
+
+    /* LOGO */
+    .header>.logo {
+        flex: 0 0 auto !important;
+        margin: 0 auto 0 0 !important;
+        display: flex !important;
+        align-items: center !important;
+    }
+
+    .header>.logo img {
+        width: 105px !important;
+        max-width: 100% !important;
+        display: block;
+    }
+
+    /* AXTARIŞ */
+    .header>.input {
+        display: none !important;
+    }
+
+    /* LOGIN */
+    .header>.login {
+        flex: 0 0 auto !important;
+        width: auto !important;
+        margin: 0 0 0 auto !important;
+        display: flex !important;
+        align-items: center !important;
+    }
+
+    #qeydiyyat {
+        display: flex !important;
+        align-items: center !important;
+        flex-wrap: nowrap !important;
+        gap: 4px !important;
+        white-space: nowrap !important;
+    }
+
+    #qeydiyyat i {
+        font-size: 13px !important;
+        flex-shrink: 0;
+    }
+
+    #qeydiyyat h4 {
+        display: flex !important;
+        align-items: center !important;
+        flex-wrap: nowrap !important;
+        gap: 3px !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        font-size: 9px !important;
+        white-space: nowrap !important;
+    }
+
+    #qeydiyyat h4 a {
+        font-size: 9px !important;
+        white-space: nowrap !important;
+    }
+
+    .container,
+    .row {
+        width: 100% !important;
+        max-width: 100% !important;
+        box-sizing: border-box;
+    }
+
+    body {
+        overflow-x: hidden;
+    }
+}
+
+@media (max-width: 768px) {
+    .header {
+        display: grid !important;
+        grid-template-columns: 35px 1fr auto !important;
+        align-items: center !important;
+        column-gap: 50px !important;
+        width: 100% !important;
+        padding: 0 12px !important;
+        box-sizing: border-box !important;
+        justify-content: initial !important;
+    }
+
+    .header>.menu {
+        grid-column: 1 !important;
+        margin: 0 !important;
+        position: static !important;
+        left: auto !important;
+        top: auto !important;
+        justify-self: start !important;
+    }
+
+    .header>.logo {
+        grid-column: 2 !important;
+        margin: 0 !important;
+        justify-self: start !important;
+    }
+
+    .header>.logo img {
+        width: 80px !important;
+        max-width: none !important;
+        height: auto !important;
+        display: block !important;
+    }
+
+    .header>.login {
+        grid-column: 3 !important;
+        margin: 0 !important;
+        justify-self: end !important;
+    }
+
+    .header>.input {
+        display: none !important;
+    }
+
+    #qeydiyyat h4 {
+        font-size: 9px !important;
+        margin: 0 !important;
+        white-space: nowrap !important;
     }
 }

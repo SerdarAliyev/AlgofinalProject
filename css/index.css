@@ -3427,3 +3427,229 @@ img {
     margin-bottom: 12px;
     list-style: none;
 }
+.brand-mobile-page {
+    display: none;
+}
+
+@media(max-width: 768px) {
+
+    .brand-mobile-page {
+        position: fixed;
+        inset: 0;
+        background: white;
+        z-index: 100000;
+        display: none;
+    }
+
+    .brand-mobile-page.active {
+        display: block;
+    }
+
+    .brand-mobile-header {
+        height: 45px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 14px;
+        font-weight: 600;
+        position: relative;
+    }
+
+    .brand-back {
+        position: absolute;
+        left: 20px;
+        font-size: 27px;
+        cursor: pointer;
+    }
+
+    .brand-mobile-content {
+        height: calc(100dvh - 45px);
+        overflow-y: auto;
+        padding: 12px 25px;
+    }
+
+    .brand-back-link {
+        font-size: 14px;
+        color: #34445a;
+        margin-bottom: 22px;
+        cursor: pointer;
+    }
+
+    .brand-mobile-content h3 {
+        font-size: 15px;
+        font-weight: 500;
+        margin-bottom: 10px;
+    }
+
+    .brand-mobile-list {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .brand-mobile-list a {
+        text-decoration: none;
+        color: #172b45;
+        font-size: 14px;
+        padding: 13px 0;
+    }
+}
+@media (max-width: 768px) {
+    .brand-search-open {
+        display: flex !important;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+        color: #000 !important;
+        font-size: 18px !important;
+        font-weight: 700 !important;
+        text-decoration: none !important;
+    }
+
+    .brand-search-open span:first-child {
+        font-weight: 700;
+    }
+
+    .brand-search-open span:last-child {
+        font-size: 30px;
+        font-weight: 400;
+    }
+}
+.brand-search-open {
+    cursor: pointer;
+}
+
+.brand-mobile-page {
+    display: none;
+}
+
+.brand-mobile-page.active {
+    display: block;
+}
+.shop{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.brand-mobile-page.active {
+    display: block !important;
+    position: fixed;
+    inset: 0;
+    z-index: 999999;
+    background: white;
+    overflow-y: auto;
+}
+.brand-mobile-content {
+    width: 100%;
+    padding: 24px 20px;
+    background: #fff;
+    box-sizing: border-box;
+}
+
+.brand-back-link {
+    font-size: 14px;
+    color: #697386;
+    margin: 0 0 25px;
+    cursor: pointer;
+}
+
+.brand-mobile-content h3 {
+    font-size: 21px;
+    font-weight: 700;
+    color: #1A253C;
+    margin: 0 0 18px;
+}
+
+.brand-mobile-list {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 0;
+}
+
+.brand-mobile-list a {
+    width: 100%;
+    min-height: 54px;
+    padding: 0 5px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-sizing: border-box;
+
+    border-bottom: 1px solid #eeeeee;
+
+    color: #1A253C;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.brand-mobile-list a::after {
+    content: "›";
+    font-size: 23px;
+    color: #9299a5;
+}
+
+.brand-mobile-list a:active {
+    color: #29ACFF;
+}
+.brand-mobile-list {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    align-items: stretch;
+}
+
+.brand-mobile-list a {
+    width: 100%;
+    height: 56px;
+    min-height: 56px;
+    box-sizing: border-box;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 12px 0 5px;
+    margin: 0;
+
+    border-bottom: 1px solid #eeeeee;
+
+    color: #1A253C;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.brand-mobile-list a::after {
+    content: "›";
+    display: block;
+    width: 20px;
+    min-width: 20px;
+    text-align: center;
+    font-size: 24px;
+    line-height: 1;
+    color: #9299a5;
+    margin-left: auto;
+}
+
+#snow-container {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 99999;
+}
+
+.snowflake {
+    position: absolute;
+    top: -20px;
+    color: #b9e6ff;
+    opacity: 0.8;
+    animation: snow-fall linear forwards;
+}
+
+@keyframes snow-fall {
+    to {
+        transform: translateY(110vh) rotate(360deg);
+    }
+}

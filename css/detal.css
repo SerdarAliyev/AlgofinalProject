@@ -805,7 +805,7 @@
 .zoom-lens {
     display: none;
     position: absolute;
-    width: 55%;
+    width: 45%;
     aspect-ratio: 1 / 1;
     max-width: 510px;
     border: 1px solid #aaa;
@@ -825,4 +825,87 @@
     .zoom-lens {
         display: none !important;
     }
+}
+
+@media (max-width: 768px) {
+
+    .header {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        padding: 0 10px;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: space-between !important;
+        gap: 5px;
+        overflow: hidden;
+    }
+
+    .logo {
+        flex: 0 1 auto !important;
+        min-width: 0;
+    }
+
+    .logo img {
+        width: 105px;
+        max-width: 100%;
+    }
+
+    .input {
+        display: none !important;
+    }
+
+    .login {
+        flex: 0 1 auto !important;
+        min-width: 0;
+        width: auto !important;
+        margin: 0 !important;
+    }
+
+    #qeydiyyat {
+        display: flex !important;
+        align-items: center !important;
+        gap: 4px;
+        width: auto !important;
+        min-width: 0;
+        white-space: nowrap;
+    }
+
+    #qeydiyyat h4 {
+        display: flex !important;
+        align-items: center !important;
+        gap: 3px;
+        margin: 0 !important;
+        font-size: 9px !important;
+        white-space: nowrap !important;
+    }
+
+    #qeydiyyat h4 a {
+        font-size: 9px !important;
+    }
+
+    #qeydiyyat i {
+        font-size: 13px;
+    }
+
+    .container,
+    .row {
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    body {
+        overflow-x: hidden;
+    }
+}
+@media (max-width: 768px) {
+    .header {
+        min-height: 50px !important;
+        height: 30px !important;
+        padding-top: 1px !important;
+        padding-bottom: 1px !important;
+        align-items: center !important;
+        box-sizing: border-box;
+    }
+
 }

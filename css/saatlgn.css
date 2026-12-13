@@ -41,7 +41,7 @@
     gap: 30px;
     border: 1px solid;
     width: 578px;
-    height: 664px;
+    height: 524px;
     border-radius: 10px;
     padding: 50px;
     border-color: #bfbfbf;
@@ -304,4 +304,34 @@
 }
 .or p{
     white-space: nowrap;
+}
+@media (max-width: 650px) {
+    .qebul {
+        display: flex;
+        justify-content: space-between;
+        gap: 5px;
+        flex-wrap: nowrap;
+        min-width: 0;
+    }
+
+    .cehck {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        min-width: 0;
+    }
+
+    .cehck label,
+    .pasword,
+    .or p {
+        white-space: nowrap;
+        font-size: 12px;
+    }
+
+    .sozler {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
 }

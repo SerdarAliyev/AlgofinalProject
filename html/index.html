@@ -13,8 +13,8 @@
         integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
         crossorigin="anonymous" referrerpolicy="no-referrer">
 </head>
-
 <body>
+    <div id="snow-container"></div>
     <div class="container">
         <div class="row">
 
@@ -46,7 +46,7 @@
                     </div>
 
                     <div id="profilHisse" style="display: none;">
-                        
+
 
                         <img class="profil_icon"
                             src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCCxb5AeUN89cT4_xC1EmoIkGtT9d-2MxydNUaLRvv77ErFVTtMS3BQP4&s"
@@ -58,7 +58,9 @@
                                     <p>Profil</p>
                                 </a>
                                 <div class="userr">
-                                    <a href="profile.html"><p>İstək siyahısı</p></a>
+                                    <a href="profile.html">
+                                        <p>İstək siyahısı</p>
+                                    </a>
                                 </div>
 
                                 <div class="userr" id="logout">
@@ -85,28 +87,111 @@
                 <div class="shop">
                     <p>Saat al</p>
 
-                    <div class="categori">
-                        <h3>Markalar üzrə axtarış</h3>
-                        <i class="fas fa-chevron-right"></i>
+                    <a href="#" class="brand-search-open">
+                        <span>Markalar üzrə axtarış</span>
+                        <span>›</span>
+                    </a>
+
+                    <div class="brand-mobile-page">
+
+                        <div class="brand-mobile-header">
+                            <span class="brand-back">‹</span>
+                            <span>Menu</span>
+                        </div>
+
+                        <div class="brand-mobile-content">
+
+                            <p class="brand-back-link">‹ Shop for brands</p>
+
+                            <h3>Popular brands</h3>
+
+                            <div class="brand-mobile-list">
+                                <a href="saat2.html">Rolex</a>
+                                <a href="saat8.html">Omega</a>
+                                <a href="saat4.html">Patek Philippe</a>
+                                <a href="saat9.html">Audemars Piguet</a>
+                                <a href="saat5.html">Breitling</a>
+                                <a href="saat10.html">Tudor</a>
+                                <a href="saat6.html">Cartier</a>
+                                <a href="saat11.html">Panerai</a>
+                                <a href="saat7.html">IWC</a>
+                                <a href="saat12.html">Seiko</a>
+                                <a href="#">Jaeger-LeCoultre</a>
+                                <a href="#">TAG Heuer</a>
+                                <a href="#">Hublot</a>
+                                <a href="#">Zenith</a>
+                                <a href="#">Vacheron Constantin</a>
+                                <a href="#">Longines</a>
+                                <a href="#">A. Lange &amp; Söhne</a>
+                                <a href="#">Richard Mille</a>
+                                <a href="#">Breguet</a>
+                            </div>
+
+                        </div>
                     </div>
 
-                    <div class="categori">
-                        <h3>Kateqoriyaları araşdır</h3>
-                        <i class="fas fa-chevron-right"></i>
-                    </div>
+                    <a href="#" class="brand-search-open">
+                        <span>Kateqoriyalar üzrə axtarış</span>
+                        <span>›</span>
+                        <div class="brand-mobile-page">
 
-                    <div class="cat">
-                        <a href="saat3.html">
-                            <h3>Ən yaxşı təkliflər</h3>
-                        </a>
-                    </div>
+                            <div class="brand-mobile-header">
+                                <span class="brand-back">‹</span>
+                                <span>Menu</span>
+                            </div>
 
-                    <div class="categori">
-                        <a href="tehlukesizlik.html">
-                            <h3>Təhlükəsizlik</h3>
-                        </a>
-                        <i class="fas fa-chevron-right"></i>
-                    </div>
+                            <div class="brand-mobile-content">
+
+                                <p class="brand-back-link">‹ Shop</p>
+
+                                <h3>Kateqoriyalar</h3>
+
+                                <div class="brand-mobile-list">
+
+                                    <a href="ikinciel.html">İkinci əl saatlar</a>
+
+                                    <a href="sat.html">Saat sat</a>
+
+                                    <a href="#">Kişi saatları</a>
+
+                                    <a href="#">Qadın saatları</a>
+
+                                    <a href="#">Uniseks saatlar</a>
+
+                                    <a href="#">Yeni saatlar</a>
+
+                                    <a href="#">Lüks saatlar</a>
+
+                                    <a href="#">Klassik saatlar</a>
+
+                                    <a href="#">İdman saatları</a>
+
+                                    <a href="#">Avtomatik saatlar</a>
+
+                                    <a href="#">Mexaniki saatlar</a>
+
+                                    <a href="#">Kvars saatlar</a>
+
+                                    <a href="#">Vintage saatlar</a>
+
+                                    <a href="#">Kolleksiya saatları</a>
+
+                                </div>
+
+                            </div>
+                        </div>
+                        <div class="cat">
+                            <a href="saat3.html">
+                                <h3>Ən yaxşı təkliflər</h3>
+                            </a>
+                        </div>
+
+                        <div class="categori">
+                            <a href="tehlukesizlik.html">
+                                <h3>Təhlükəsizlik</h3>
+                            </a>
+                            <i class="fas fa-chevron-right"></i>
+                        </div>
                 </div>
 
                 <div class="sela">
@@ -120,7 +205,9 @@
 
                 <div class="servis">
                     <p>Xidmətlər</p>
-                    <a href="ikinciel.html"><h3>Saat kolleksiyası</h3></a>
+                    <a href="ikinciel.html">
+                        <h3>Saat kolleksiyası</h3>
+                    </a>
                     <h3>ChronoPulse</h3>
                     <a href="magazin.html">
                         <h3>Jurnal</h3>
@@ -142,7 +229,9 @@
 
                     <div class="abot1">
                         <i class="fa-solid fa-envelope"></i>
-                        <a href="contact.html"><p>Əlaqə</p></a>
+                        <a href="contact.html">
+                            <p>Əlaqə</p>
+                        </a>
                     </div>
                 </div>
             </div>
@@ -269,7 +358,7 @@
                 <div class="faq">
                     <a href="tehlukesizlik.html">Suallar</a>
                 </div>
-                 <div class="faq">
+                <div class="faq">
                     <a href="contact.html">Contact</a>
                 </div>
             </div>

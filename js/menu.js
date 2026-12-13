@@ -9,3 +9,21 @@ menuIcon.addEventListener("click", function () {
 cix.addEventListener("click", function () {
     menuu.classList.remove("active");
 });
+
+
+
+document.querySelectorAll('.brand-search-open').forEach((button, index) => {
+    button.addEventListener('click', function (e) {
+        e.preventDefault();
+
+        const pages = document.querySelectorAll('.brand-mobile-page');
+
+        pages[index]?.classList.add('active');
+    });
+});
+
+document.querySelectorAll('.brand-mobile-page .brand-back').forEach(back => {
+    back.addEventListener('click', function () {
+        this.closest('.brand-mobile-page').classList.remove('active');
+    });
+});

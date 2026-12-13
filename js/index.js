@@ -262,6 +262,10 @@ const observer = new IntersectionObserver((entries) => {
 counters.forEach(counter => observer.observe(counter));
 
 
+
+
+
+
 window.addEventListener("pageshow", () => {
     axtaris.value = "";
     netice.innerHTML = "";
@@ -278,4 +282,70 @@ function saatSat(event) {
     }
 
     window.location.href = "sat.html";
+}
+
+
+
+
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const brandOpen = document.querySelector(".brand-search-open");
+    const brandPage = document.querySelector(".brand-mobile-page");
+
+    if (!brandOpen || !brandPage) {
+        console.log("Element tapılmadı!");
+        return;
+    }
+
+    brandOpen.addEventListener("click", function (e) {
+        e.preventDefault();
+        brandPage.classList.add("active");
+    });
+
+    document.querySelector(".brand-back").addEventListener("click", function () {
+        brandPage.classList.remove("active");
+    });
+
+    document.querySelector(".brand-back-link").addEventListener("click", function () {
+        brandPage.classList.remove("active");
+    });
+
+});
+document.addEventListener("DOMContentLoaded", () => {
+    const open = document.querySelector(".brand-search-open");
+    const page = document.querySelector(".brand-mobile-page");
+    const back = document.querySelector(".brand-back");
+
+    open?.addEventListener("click", () => {
+        page.classList.add("active");
+    });
+
+    back?.addEventListener("click", () => {
+        page.classList.remove("active");
+    });
+});
+
+
+const snowContainer = document.getElementById("snow-container");
+
+if (snowContainer) {
+    function qarYagdir() {
+        const qar = document.createElement("span");
+
+        qar.className = "snowflake";
+        qar.innerHTML = "❄";
+
+        qar.style.left = Math.random() * 100 + "vw";
+        qar.style.fontSize = Math.random() * 20 + 15 + "px";
+        qar.style.animationDuration = Math.random() * 5 + 5 + "s";
+
+        snowContainer.appendChild(qar);
+
+        setTimeout(() => {
+            qar.remove();
+        }, 10000);
+    }
+
+    setInterval(qarYagdir, 150);
 }
