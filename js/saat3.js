@@ -528,7 +528,7 @@ function send_Data(data, send_div, klass = "") {
                 ${card.model !== "Worry-Free Watch Purchases" ? `
                     <div class="sozler">
                         <h4>Popular</h4>
-                        <i class="far fa-heart"></i>
+                        <i class="far fa-heart wishlist-heart"></i>
                     </div>
 
                     <div class="sag_sol">
@@ -546,6 +546,55 @@ function send_Data(data, send_div, klass = "") {
         let sag = rolex.querySelector(".sag");
         let sol = rolex.querySelector(".sol");
 
+        const urek = rolex.querySelector(".wishlist-heart");
+
+        if (urek) {
+            const activeUser = JSON.parse(localStorage.getItem("activeUser"));
+
+            if (activeUser) {
+                const key = `wishlist_${activeUser.email}`;
+                let wishlist = JSON.parse(localStorage.getItem(key)) || [];
+
+                const varmi = wishlist.some(item =>
+                    item.model === card.model &&
+                    item.product_key === card.product_key
+                );
+
+                if (varmi) {
+                    urek.style.color = "red";
+                }
+            }
+
+            urek.addEventListener("click", (e) => {
+                e.preventDefault();
+                e.stopPropagation();
+
+                const user = JSON.parse(localStorage.getItem("activeUser"));
+
+                if (!user) {
+                    alert("Saatı bəyənmək üçün əvvəlcə hesaba daxil olun!");
+                    return;
+                }
+
+                const key = `wishlist_${user.email}`;
+                let wishlist = JSON.parse(localStorage.getItem(key)) || [];
+
+                const index = wishlist.findIndex(item =>
+                    item.model === card.model &&
+                    item.product_key === card.product_key
+                );
+
+                if (index === -1) {
+                    wishlist.push(card);
+                    urek.style.color = "red";
+                } else {
+                    wishlist.splice(index, 1);
+                    urek.style.color = "";
+                }
+
+                localStorage.setItem(key, JSON.stringify(wishlist));
+            });
+        }
         let sekiller = [
             card.product_img,
             card.product_img1,
@@ -649,10 +698,10 @@ if (snowContainer) {
         qar.style.animationDuration = Math.random() * 5 + 5 + "s";
 
 
-// ==========================================
-// 27. QAR DƏNƏLƏRİNİN SƏHİFƏYƏ ƏLAVƏ EDİLMƏSİ
-// 10 SANİYƏDƏN SONRA SİLİNMƏSİ
-// ==========================================
+        // ==========================================
+        // 27. QAR DƏNƏLƏRİNİN SƏHİFƏYƏ ƏLAVƏ EDİLMƏSİ
+        // 10 SANİYƏDƏN SONRA SİLİNMƏSİ
+        // ==========================================
 
         snowContainer.appendChild(qar);
 
@@ -662,9 +711,9 @@ if (snowContainer) {
     }
 
 
-// ==========================================
-// 28. HƏR 150 MİLLİSANİYƏDƏN BİR YENİ QAR DƏNƏSİNİN YARADILMASI
-// ==========================================
+    // ==========================================
+    // 28. HƏR 150 MİLLİSANİYƏDƏN BİR YENİ QAR DƏNƏSİNİN YARADILMASI
+    // ==========================================
 
     setInterval(qarYagdir, 150);
 }

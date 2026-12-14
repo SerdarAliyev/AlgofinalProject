@@ -1,3 +1,4 @@
+
 *{
     margin: 0;
     padding: 0;
@@ -3224,4 +3225,11 @@
     to {
         transform: translateY(110vh) rotate(360deg);
     }
+}
+
+.logo a {
+    font-size: 27px;
+    font-weight: 800;
+    color: #1A253C;
+    text-decoration: none;
 }

@@ -78,6 +78,62 @@ if (!data) {
     document.querySelector(".product-key2").textContent = data.product_key_2 || "";
     document.querySelector(".melumat").textContent = data.melumat || "";
 
+
+    // WISHLIST ÜRƏK SİSTEMİ
+
+    const urek = document.querySelector(".icon1 i");
+
+    const activeUser = JSON.parse(localStorage.getItem("activeUser"));
+
+    if (activeUser) {
+
+        const key = `wishlist_${activeUser.email}`;
+
+        let wishlist = JSON.parse(localStorage.getItem(key)) || [];
+
+        const varmi = wishlist.some(item =>
+            item.model === data.model &&
+            item.product_key === data.product_key
+        );
+
+        if (varmi) {
+            urek.style.color = "red";
+        }
+    }
+
+    urek.addEventListener("click", function (e) {
+
+        e.preventDefault();
+        e.stopPropagation();
+
+        const user = JSON.parse(localStorage.getItem("activeUser"));
+
+        if (!user) {
+            alert("Saatı bəyənmək üçün əvvəlcə hesaba daxil olun!");
+            return;
+        }
+
+        const wishlistKey = `wishlist_${user.email}`;
+
+        let wishlist = JSON.parse(localStorage.getItem(wishlistKey)) || [];
+
+        const index = wishlist.findIndex(item =>
+            item.model === data.model &&
+            item.product_key === data.product_key
+        );
+
+        if (index === -1) {
+            wishlist.push(data);
+            urek.style.color = "red";
+        } else {
+            wishlist.splice(index, 1);
+            urek.style.color = "";
+        }
+
+        localStorage.setItem(wishlistKey, JSON.stringify(wishlist));
+
+    });
+
     // İNDİ AL DÜYMƏSİ
 
     const indiAl = document.querySelector("#indiAl");
@@ -120,10 +176,10 @@ if (snowContainer) {
         qar.style.animationDuration = Math.random() * 5 + 5 + "s";
 
 
-// ==========================================
-// 27. QAR DƏNƏLƏRİNİN SƏHİFƏYƏ ƏLAVƏ EDİLMƏSİ
-// 10 SANİYƏDƏN SONRA SİLİNMƏSİ
-// ==========================================
+        // ==========================================
+        // 27. QAR DƏNƏLƏRİNİN SƏHİFƏYƏ ƏLAVƏ EDİLMƏSİ
+        // 10 SANİYƏDƏN SONRA SİLİNMƏSİ
+        // ==========================================
 
         snowContainer.appendChild(qar);
 
@@ -133,9 +189,9 @@ if (snowContainer) {
     }
 
 
-// ==========================================
-// 28. HƏR 150 MİLLİSANİYƏDƏN BİR YENİ QAR DƏNƏSİNİN YARADILMASI
-// ==========================================
+    // ==========================================
+    // 28. HƏR 150 MİLLİSANİYƏDƏN BİR YENİ QAR DƏNƏSİNİN YARADILMASI
+    // ==========================================
 
     setInterval(qarYagdir, 150);
 }

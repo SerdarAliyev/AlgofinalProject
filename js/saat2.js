@@ -235,6 +235,21 @@ function send_Data(data, send_div, klass = "") {
         let sol = rolex.querySelector(".sol");
 
         let index = 0;
+        let deyisme = false;
+
+        function sekilDeyisdir() {
+            if (deyisme) return;
+
+            deyisme = true;
+
+            const yeniSekil = new Image();
+            yeniSekil.src = sekiller[index];
+
+            yeniSekil.onload = () => {
+                sekil.src = yeniSekil.src;
+                deyisme = false;
+            };
+        }
 
         if (sag && sol && sekil) {
 
@@ -247,7 +262,7 @@ function send_Data(data, send_div, klass = "") {
                     index = sekiller.length - 1;
                 }
 
-                sekil.src = sekiller[index];
+                sekilDeyisdir();
             });
 
             sol.addEventListener("click", (e) => {
@@ -259,10 +274,9 @@ function send_Data(data, send_div, klass = "") {
                     index = 0;
                 }
 
-                sekil.src = sekiller[index];
+                sekilDeyisdir();
             });
         }
-
 
         const urek = rolex.querySelector(".wishlist-heart");
 
@@ -375,10 +389,10 @@ if (snowContainer) {
         qar.style.animationDuration = Math.random() * 5 + 5 + "s";
 
 
-// ==========================================
-// 27. QAR DƏNƏLƏRİNİN SƏHİFƏYƏ ƏLAVƏ EDİLMƏSİ
-// 10 SANİYƏDƏN SONRA SİLİNMƏSİ
-// ==========================================
+        // ==========================================
+        // 27. QAR DƏNƏLƏRİNİN SƏHİFƏYƏ ƏLAVƏ EDİLMƏSİ
+        // 10 SANİYƏDƏN SONRA SİLİNMƏSİ
+        // ==========================================
 
         snowContainer.appendChild(qar);
 
@@ -388,9 +402,9 @@ if (snowContainer) {
     }
 
 
-// ==========================================
-// 28. HƏR 150 MİLLİSANİYƏDƏN BİR YENİ QAR DƏNƏSİNİN YARADILMASI
-// ==========================================
+    // ==========================================
+    // 28. HƏR 150 MİLLİSANİYƏDƏN BİR YENİ QAR DƏNƏSİNİN YARADILMASI
+    // ==========================================
 
     setInterval(qarYagdir, 150);
 }

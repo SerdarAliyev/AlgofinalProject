@@ -933,3 +933,42 @@
         transform: translateY(110vh) rotate(360deg);
     }
 }
+
+.soz a {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    color: #555;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.soz a p {
+    margin: 0;
+}
+
+.soz a i {
+    font-size: 11px;
+    color: #888;
+}
+
+.soz a:hover {
+    color: #29ACFF;
+}
+
+.secimler {
+    flex-wrap: nowrap !important;
+    gap: 60px;
+    white-space: nowrap;
+}
+
+.securt {
+    flex-shrink: 0;
+}
+.logo a {
+    font-size: 27px;
+    font-weight: 800;
+    color: #1A253C;
+    text-decoration: none;
+}
