@@ -227,8 +227,8 @@ if (urek) {
 
         const user = JSON.parse(localStorage.getItem("activeUser"));
 
-        if (!user) {
-            alert("Saatı bəyənmək üçün əvvəlcə hesaba daxil olun!");
+       if (!user) {
+            window.location.href = "login.html";
             return;
         }
 

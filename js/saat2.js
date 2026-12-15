@@ -307,7 +307,7 @@ function send_Data(data, send_div, klass = "") {
                     const user = JSON.parse(localStorage.getItem("activeUser"));
 
                     if (!user) {
-                        alert("Saatı bəyənmək üçün əvvəlcə hesaba daxil olun!");
+                        window.location.href = "login.html";
                         return;
                     }
 

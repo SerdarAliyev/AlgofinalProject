@@ -47,7 +47,7 @@ document.addEventListener("DOMContentLoaded", function () {
                             <span class="popular">Popular</span>
 
                             <button class="urek-btn" type="button">
-                                <i class="fa-regular fa-heart"></i>
+                                <i class="far fa-heart wishlist-heart"></i>
                             </button>
 
                             <button class="sekil-sol" type="button">
@@ -86,6 +86,8 @@ document.addEventListener("DOMContentLoaded", function () {
     saatlariGoster();
 
 
+
+
     rolexler.addEventListener("click", async function (e) {
 
         const kart = e.target.closest(".satilan-kart");
@@ -113,15 +115,59 @@ document.addEventListener("DOMContentLoaded", function () {
 
 
         // ÜRƏK İKONU
+        // ÜRƏK İKONU
         if (e.target.closest(".urek-btn")) {
 
             const btn = e.target.closest(".urek-btn");
             const icon = btn.querySelector("i");
 
-            icon.classList.toggle("fa-regular");
-            icon.classList.toggle("fa-solid");
+            const user = JSON.parse(localStorage.getItem("activeUser"));
 
-            btn.classList.toggle("aktiv");
+            if (!user) {
+                alert("Saatı bəyənmək üçün əvvəlcə hesaba daxil olun!");
+                return;
+            }
+
+            const key = `wishlist_${user.email}`;
+
+            let wishlist = JSON.parse(localStorage.getItem(key)) || [];
+
+            const saat = {
+                model: `${kart.querySelector("h3").textContent}`,
+                seria: kart.querySelector("p").textContent,
+                product_key: kart.querySelector("h4").textContent,
+                product_key_2: kart.querySelectorAll("p")[1].textContent,
+                product_img: kart.querySelector(".elan-img").src,
+                product_img2: kart._sekiller[1] || "",
+                product_img3: kart._sekiller[2] || "",
+                product_img4: kart._sekiller[3] || "",
+                product_img5: kart._sekiller[4] || "",
+                product_img6: kart._sekiller[5] || ""
+            };
+
+            const index = wishlist.findIndex(item =>
+                item.model === saat.model &&
+                item.product_key === saat.product_key
+            );
+
+            if (index === -1) {
+
+                wishlist.push(saat);
+
+                icon.classList.remove("fa-regular");
+                icon.classList.add("fa-solid");
+                btn.classList.add("aktiv");
+
+            } else {
+
+                wishlist.splice(index, 1);
+
+                icon.classList.remove("fa-solid");
+                icon.classList.add("fa-regular");
+                btn.classList.remove("aktiv");
+            }
+
+            localStorage.setItem(key, JSON.stringify(wishlist));
 
             return;
         }
@@ -223,10 +269,10 @@ if (snowContainer) {
         qar.style.animationDuration = Math.random() * 5 + 5 + "s";
 
 
-// ==========================================
-// 27. QAR DƏNƏLƏRİNİN SƏHİFƏYƏ ƏLAVƏ EDİLMƏSİ
-// 10 SANİYƏDƏN SONRA SİLİNMƏSİ
-// ==========================================
+        // ==========================================
+        // 27. QAR DƏNƏLƏRİNİN SƏHİFƏYƏ ƏLAVƏ EDİLMƏSİ
+        // 10 SANİYƏDƏN SONRA SİLİNMƏSİ
+        // ==========================================
 
         snowContainer.appendChild(qar);
 
@@ -236,9 +282,13 @@ if (snowContainer) {
     }
 
 
-// ==========================================
-// 28. HƏR 150 MİLLİSANİYƏDƏN BİR YENİ QAR DƏNƏSİNİN YARADILMASI
-// ==========================================
+    // ==========================================
+    // 28. HƏR 150 MİLLİSANİYƏDƏN BİR YENİ QAR DƏNƏSİNİN YARADILMASI
+    // ==========================================
 
     setInterval(qarYagdir, 150);
 }
+
+
+
+
