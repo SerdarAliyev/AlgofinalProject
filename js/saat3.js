@@ -12,49 +12,7 @@ const sozlerrr = document.querySelector(".sozlerrr")
 const wotlar = document.querySelector(".wotlar")
 const son = document.querySelector(".son")
 const recommen = document.querySelector(".recommen")
-
-let secim = [
-    {
-        soz: "Used"
-    },
-    {
-        soz: "New/Unworn"
-    },
-    {
-        soz: "Item is in stock"
-    },
-    {
-        soz: "Datejust"
-    },
-    {
-        soz: "Datejust 36"
-    },
-    {
-        soz: "Daytona"
-    },
-    {
-        soz: "European Union"
-    },
-    {
-        soz: "Asia-Pacific"
-    },
-    {
-        soz: "to RM21,200"
-    }
-]
-secimm.innerHTML = `
-    <div class="filter">
-        <p>Filter(1)</p>
-    </div>
-`;
-
-secim.forEach((secim) => {
-    secimm.innerHTML += `
-         <div class="secimlerrr">
-         <p>${secim.soz}</p>
-        </div>
-    `
-})
+const sortSelect = document.querySelector(".sortSelect");
 
 let rolexx = [
     {
@@ -716,4 +674,31 @@ if (snowContainer) {
     // ==========================================
 
     setInterval(qarYagdir, 150);
+}
+
+
+sortSelect.addEventListener("change", () => {
+
+    let secilmis = [...prom];
+    let rolexSecilmis = [...rolexx];
+
+    if (sortSelect.value === "2") {
+        secilmis.sort((a, b) => qiymet(a.product_key) - qiymet(b.product_key));
+        rolexSecilmis.sort((a, b) => qiymet(a.product_key) - qiymet(b.product_key));
+    }
+
+    if (sortSelect.value === "3") {
+        secilmis.sort((a, b) => qiymet(b.product_key) - qiymet(a.product_key));
+        rolexSecilmis.sort((a, b) => qiymet(b.product_key) - qiymet(a.product_key));
+    }
+
+    promotedd.innerHTML = "";
+    rolexler.innerHTML = "";
+
+    send_Data(secilmis, promotedd);
+    send_Data(rolexSecilmis, rolexler);
+});
+
+function qiymet(deyer) {
+    return Number(deyer.replace(/[^\d]/g, ""));
 }
