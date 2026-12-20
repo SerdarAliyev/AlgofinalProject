@@ -32,7 +32,7 @@ yaddaSaxla.addEventListener("click", function () {
     const kuce = document.querySelector(".stret input").value.trim();
     const elave = document.querySelector(".line input").value.trim();
     const indeks = document.querySelector(".input1 input").value.trim();
-    const seher = document.querySelector(".input2 input").value.trim();
+    const seher = document.querySelector("#seherSelect").value.trim();
     const olke = document.querySelector(".contry select").selectedOptions[0].textContent;
 
     if (!ad || !soyad || !nomre || !kuce || !indeks || !seher) {
@@ -46,6 +46,7 @@ yaddaSaxla.addEventListener("click", function () {
     }
 
     const sifaris = {
+        id: Date.now(),
         ad,
         soyad,
         nomre,
@@ -118,7 +119,7 @@ document.addEventListener("DOMContentLoaded", function () {
         ".nomre input": user.nomre,
         ".stret input": user.kuce,
         ".input1 input": user.indeks,
-        ".input2 input": user.seher
+        "#seherSelect": user.seher
     };
 
     Object.entries(inputlar).forEach(([selector, value]) => {
@@ -138,9 +139,14 @@ document.addEventListener("DOMContentLoaded", function () {
             item => item.textContent.trim() === user.olke
         );
 
-        if (!option) {
-            option = new Option(user.olke, user.olke);
-            olkeSelect.add(option);
+        const olkeSelect = document.querySelector(".contry select");
+
+        if (olkeSelect && user.olke) {
+            const olke = user.olke === "Azerbaycan"
+                ? "Azərbaycan"
+                : user.olke;
+
+            olkeSelect.value = olke;
         }
 
         olkeSelect.value = option.value;
@@ -168,10 +174,10 @@ if (snowContainer) {
         qar.style.animationDuration = Math.random() * 5 + 5 + "s";
 
 
-// ==========================================
-// 27. QAR DƏNƏLƏRİNİN SƏHİFƏYƏ ƏLAVƏ EDİLMƏSİ
-// 10 SANİYƏDƏN SONRA SİLİNMƏSİ
-// ==========================================
+        // ==========================================
+        // 27. QAR DƏNƏLƏRİNİN SƏHİFƏYƏ ƏLAVƏ EDİLMƏSİ
+        // 10 SANİYƏDƏN SONRA SİLİNMƏSİ
+        // ==========================================
 
         snowContainer.appendChild(qar);
 
@@ -181,9 +187,111 @@ if (snowContainer) {
     }
 
 
-// ==========================================
-// 28. HƏR 150 MİLLİSANİYƏDƏN BİR YENİ QAR DƏNƏSİNİN YARADILMASI
-// ==========================================
+    // ==========================================
+    // 28. HƏR 150 MİLLİSANİYƏDƏN BİR YENİ QAR DƏNƏSİNİN YARADILMASI
+    // ==========================================
 
     setInterval(qarYagdir, 150);
 }
+
+const olkeSelect = document.querySelector("#olkeSelect");
+const seherSelect = document.querySelector("#seherSelect");
+
+const seherler = {
+    "Azərbaycan": [
+        "Bakı",
+        "Gəncə",
+        "Sumqayıt",
+        "Mingəçevir",
+        "Şəki",
+        "Lənkəran",
+        "Quba",
+        "Şamaxı",
+        "Qəbələ"
+    ],
+
+    "Böyük Britaniya": [
+        "London",
+        "Manchester",
+        "Birmingham",
+        "Liverpool",
+        "Leeds",
+        "Bristol",
+        "Glasgow",
+        "Edinburgh"
+    ],
+
+    "İsveçrə": [
+        "Zürich",
+        "Geneva",
+        "Bern",
+        "Basel",
+        "Lausanne",
+        "Lucerne"
+    ],
+
+    "İsveç": [
+        "Stockholm",
+        "Gothenburg",
+        "Malmö",
+        "Uppsala"
+    ],
+
+    "İspaniya": [
+        "Madrid",
+        "Barcelona",
+        "Valencia",
+        "Seville",
+        "Malaga",
+        "Bilbao"
+    ],
+
+    "Cənubi Afrika": [
+        "Cape Town",
+        "Johannesburg",
+        "Pretoria",
+        "Durban"
+    ],
+
+    "Rumıniya": [
+        "Bucharest",
+        "Cluj-Napoca",
+        "Timișoara",
+        "Iași"
+    ],
+
+    "Polşa": [
+        "Warsaw",
+        "Krakow",
+        "Gdansk",
+        "Wroclaw",
+        "Poznan"
+    ]
+};
+
+olkeSelect.addEventListener("change", function () {
+
+    const secilenOlke = olkeSelect.value;
+
+    seherSelect.innerHTML = "";
+
+    const secim = document.createElement("option");
+    secim.value = "";
+    secim.textContent = "Şəhər seçin";
+
+    seherSelect.appendChild(secim);
+
+    (seherler[secilenOlke] || []).forEach(function (seher) {
+
+        const option = document.createElement("option");
+
+        option.value = seher;
+        option.textContent = seher;
+
+        seherSelect.appendChild(option);
+
+    });
+
+});
+
+olkeSelect.dispatchEvent(new Event("change"));

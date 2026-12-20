@@ -10,12 +10,12 @@
 </head>
 
 <body>
-    
+
     <header class="header">
         <div class="container">
             <div class="row header-row">
 
-                 <div class="logo">
+                <div class="logo">
                     <a href="index.html">Saatım.az</a>
                 </div>
 
@@ -58,15 +58,13 @@
     <nav class="navbar">
         <div class="container">
             <div class="row nav-row">
-                <a href="#">Saat al <i class="fas fa-chevron-down"></i></a>
-                <a href="#">Saat sat <i class="fas fa-chevron-down"></i></a>
-                <a href="#">Ən yaxşı təkliflər</a>
-                <a href="#">Jurnal</a>
-                <a href="#">Xidmətlər <i class="fas fa-chevron-down"></i></a>
-                <a href="#">Tez-tez verilən suallar</a>
+                <a href="saat3.html">Ən yaxşı təkliflər</a>
+                <a href="magazin.html">Jurnal</a>
+                <a href="tehlukesizlik.html">Tez-tez verilən suallar</a>
             </div>
         </div>
     </nav>
+
 
     <main class="container">
         <div class="row main-row">
@@ -74,26 +72,28 @@
             <aside class="sidebar">
 
                 <div class="menu-links">
-                    <a href="#"><i class="fas fa-border-all"></i> Ümumi baxış</a>
-                    <a href="#"><i class="far fa-envelope"></i> Mesajlar</a>
-                    <a href="#"><i class="fas fa-shopping-bag"></i>Sifarişlərim</a>
-                    <a href="#"><i class="fas fa-tag"></i> Satışlar</a>
+                    <a href="#" id="ordersLink">
+                        <i class="fas fa-shopping-bag"></i> Sifarişlərim
+                    </a>
 
                     <a href="#" id="wishlistLink">
                         <i class="far fa-heart"></i> İstək siyahısı
                     </a>
+                    <div class="profile-card" id="orders" style="display: none;">
 
-                    <a href="#"><i class="far fa-bookmark"></i> Yadda saxlanılan axtarışlar</a>
-                    <a href="#"><i class="far fa-clock"></i> Saat kolleksiyası</a>
-                    <a href="#"><i class="fas fa-history"></i> Baxış tarixçəsi</a>
+                        <div class="card-title">
+                            <h3>Sifarişlərim</h3>
+                        </div>
+
+                        <div id="ordersList"></div>
+
+                    </div>
                 </div>
 
                 <div class="menu-bottom">
                     <a href="#" class="active" id="profileLink">
                         <i class="far fa-user"></i> Profilim
                     </a>
-
-                    <a href="#"><i class="far fa-bell"></i> Bildirişlər</a>
                 </div>
 
                 <div class="help">
@@ -121,7 +121,6 @@
                     <div class="user-info">
                         <h1 id="profileName">İstifadəçi</h1>
                         <p>Müştəri ID-si: 011 990 175</p>
-                        <a href="#">PIN koduna bax <i class="fas fa-info-circle"></i></a>
                     </div>
 
                 </div>
@@ -213,7 +212,11 @@
 
                         <div class="card-row">
                             <span>Cins</span>
-                            <strong>-</strong>
+                            <select id="profileGender">
+                                <option value="">Seçin</option>
+                                <option value="Kişi">Kişi</option>
+                                <option value="Qadın">Qadın</option>
+                            </select>
                         </div>
 
                         <div class="card-row">

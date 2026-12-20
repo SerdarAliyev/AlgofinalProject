@@ -1,5 +1,9 @@
 
 const sifaris = JSON.parse(localStorage.getItem("sifarisMelumatlari"));
+if (sifaris && !sifaris.id) {
+    sifaris.id = Date.now();
+    localStorage.setItem("sifarisMelumatlari", JSON.stringify(sifaris));
+}
 
 const status = localStorage.getItem("odenisStatus");
 
@@ -12,7 +16,7 @@ if (!sifaris || status !== "tesdiqlendi") {
     const melumatlar = document.querySelector("#melumatlar");
 
 
-melumatlar.innerHTML = `
+    melumatlar.innerHTML = `
     <div class="melumat">
         <span>Ad və soyad</span>
         <span>${sifaris.ad} ${sifaris.soyad}</span>
@@ -83,10 +87,10 @@ if (snowContainer) {
         qar.style.animationDuration = Math.random() * 5 + 5 + "s";
 
 
-// ==========================================
-// 27. QAR DƏNƏLƏRİNİN SƏHİFƏYƏ ƏLAVƏ EDİLMƏSİ
-// 10 SANİYƏDƏN SONRA SİLİNMƏSİ
-// ==========================================
+        // ==========================================
+        // 27. QAR DƏNƏLƏRİNİN SƏHİFƏYƏ ƏLAVƏ EDİLMƏSİ
+        // 10 SANİYƏDƏN SONRA SİLİNMƏSİ
+        // ==========================================
 
         snowContainer.appendChild(qar);
 
@@ -96,9 +100,30 @@ if (snowContainer) {
     }
 
 
-// ==========================================
-// 28. HƏR 150 MİLLİSANİYƏDƏN BİR YENİ QAR DƏNƏSİNİN YARADILMASI
-// ==========================================
+    // ==========================================
+    // 28. HƏR 150 MİLLİSANİYƏDƏN BİR YENİ QAR DƏNƏSİNİN YARADILMASI
+    // ==========================================
 
     setInterval(qarYagdir, 150);
+}
+
+
+
+const user = JSON.parse(localStorage.getItem("activeUser"));
+
+if (user && sifaris) {
+    const key = `sifarisler_${user.email}`;
+
+    let sifarisler = JSON.parse(localStorage.getItem(key)) || [];
+
+    const movcuddur = sifarisler.some(item => item.id === sifaris.id);
+
+    if (!movcuddur) {
+        sifarisler.push({
+            ...sifaris,
+            status: "Təsdiqləndi"
+        });
+
+        localStorage.setItem(key, JSON.stringify(sifarisler));
+    }
 }

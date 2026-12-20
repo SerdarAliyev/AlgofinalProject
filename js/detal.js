@@ -18,8 +18,12 @@ if (!data) {
     let index = 0;
 
     let esasSekil = document.querySelector(".sekil > img");
-    let kicikSekilDiv = document.querySelector(".sekill");
+    let audio = document.getElementById("mahnı");
 
+    audio.play().catch(error => {
+        console.log("Mahnı başlamadı:", error);
+    });
+    let kicikSekilDiv = document.querySelector(".sekill");
     kicikSekilDiv.innerHTML = "";
 
     sekiller.forEach((src, i) => {

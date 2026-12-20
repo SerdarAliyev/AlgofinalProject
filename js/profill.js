@@ -362,6 +362,7 @@ if (wishlistLink) {
         e.preventDefault();
 
         if (profileUser) profileUser.style.display = "none";
+        if (ordersSection) ordersSection.style.display = "none";
         if (cards) cards.style.display = "none";
         if (deleteAccountSection) deleteAccountSection.style.display = "none";
 
@@ -455,7 +456,7 @@ document.addEventListener("DOMContentLoaded", function () {
         "Haqqımda": "haqqimda"
     };
 
-    
+
     function melumatlariGoster() {
 
         profilKartlari.forEach(kart => {
@@ -507,6 +508,14 @@ document.addEventListener("DOMContentLoaded", function () {
 
         let redakte = false;
 
+        redakte = false;
+
+        // Köhnə Ləğv et düymələrini sil
+        kart.querySelectorAll(".edit-cancel").forEach(button => {
+            button.remove();
+        });
+
+        editButton.innerHTML = '<i class="fas fa-pen"></i>';
         let kohneMelumatlar = {};
 
         editButton.addEventListener("click", function () {
@@ -598,6 +607,10 @@ document.addEventListener("DOMContentLoaded", function () {
 
                 alert("Məlumatlar uğurla yadda saxlanıldı!");
 
+                document.querySelectorAll(".edit-cancel").forEach(button => {
+                    button.remove();
+                });
+
                 return;
             }
 
@@ -655,6 +668,10 @@ document.addEventListener("DOMContentLoaded", function () {
 
             });
 
+            kart.querySelectorAll(".edit-cancel").forEach(button => {
+                button.remove();
+            });
+
             // LƏĞV ET düyməsi
             const cancelButton = document.createElement("button");
 
@@ -698,3 +715,126 @@ document.addEventListener("DOMContentLoaded", function () {
 });
 
 
+
+
+
+
+// SİFARİŞLƏRİ GÖSTƏRMƏK
+
+const ordersLink = document.querySelector("#ordersLink");
+const ordersSection = document.querySelector("#orders");
+const ordersList = document.querySelector("#ordersList");
+
+function sifarisleriGoster() {
+
+    if (!ordersList) return;
+
+    const user = JSON.parse(localStorage.getItem("activeUser"));
+
+    if (!user) return;
+
+    const key = `sifarisler_${user.email}`;
+
+    const sifarisler = JSON.parse(localStorage.getItem(key)) || [];
+
+    ordersList.innerHTML = "";
+
+    if (sifarisler.length === 0) {
+        ordersList.textContent = "Hələ heç bir sifarişiniz yoxdur.";
+        return;
+    }
+
+    sifarisler.forEach((sifaris) => {
+        const saat = sifaris.saat || {};
+
+        const kart = document.createElement("div");
+        kart.className = "order-item";
+
+        const sekil = document.createElement("img");
+        sekil.src = saat.product_img || "";
+
+        const model = document.createElement("h3");
+        model.textContent = saat.model || "Saat";
+
+        const qiymet = document.createElement("p");
+        qiymet.textContent = saat.product_key || "";
+
+        const status = document.createElement("p");
+        status.textContent = sifaris.status || "Təsdiqləndi";
+        status.style.color = "green";
+        status.style.fontWeight = "bold";
+
+        const sil = document.createElement("button");
+        sil.textContent = "Sifarişi sil";
+
+        sil.addEventListener("click", function () {
+            if (confirm("Bu sifarişi silmək istəyirsən?")) {
+                const yeniSiyahi = sifarisler.filter(
+                    item => item.id !== sifaris.id
+                );
+
+                localStorage.setItem(key, JSON.stringify(yeniSiyahi));
+                sifarisleriGoster();
+            }
+        });
+
+        kart.append(sekil, model, qiymet, status, sil);
+        ordersList.appendChild(kart);
+    });
+}
+
+
+// SİFARİŞLƏRİM BÖLMƏSİNƏ KEÇİD
+
+if (ordersLink) {
+
+    ordersLink.addEventListener("click", function (e) {
+
+        e.preventDefault();
+
+        if (profileUser) profileUser.style.display = "none";
+        if (cards) cards.style.display = "none";
+
+        if (deleteAccountSection) {
+            deleteAccountSection.style.display = "none";
+        }
+
+        if (wishlistSection) {
+            wishlistSection.style.display = "none";
+        }
+
+        if (ordersSection) {
+            ordersSection.style.display = "block";
+        }
+
+        sifarisleriGoster();
+
+    });
+
+}
+
+
+// PROFİLƏ GERİ QAYITMAQ
+
+if (profileLink) {
+
+    profileLink.addEventListener("click", function () {
+
+        if (ordersSection) {
+            ordersSection.style.display = "none";
+        }
+
+    });
+
+}
+
+
+const gender = document.querySelector("#profileGender");
+
+// Yadda saxlanılan cinsi göstər
+gender.value = localStorage.getItem("profileGender") || "";
+
+// Cins dəyişəndə yadda saxla
+gender.addEventListener("change", function () {
+    localStorage.setItem("profileGender", gender.value);
+});

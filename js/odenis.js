@@ -96,3 +96,14 @@ if (snowContainer) {
 
     setInterval(qarYagdir, 150);
 }
+
+
+tarix.addEventListener("input", function () {
+    let reqemler = tarix.value.replace(/\D/g, "").slice(0, 4);
+
+    if (reqemler.length >= 3) {
+        tarix.value = reqemler.slice(0, 2) + "/" + reqemler.slice(2);
+    } else {
+        tarix.value = reqemler;
+    }
+});
