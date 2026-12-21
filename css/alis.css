@@ -373,7 +373,7 @@ body *:not(i):not(.fa):not([class*="fa-"]) {
     align-items: center;
     gap: 10px;
     border: 1px solid;
-    width: 250px;
+    width: 290px;
     padding: 10px;
     cursor: pointer;
     border-radius: 10px;
@@ -1403,5 +1403,16 @@ body *:not(i):not(.fa):not([class*="fa-"]) {
     .input2 select {
         padding: 0 8px;
         font-size: 13px;
+    }
+}
+
+.sec input[type="checkbox"] {
+    width: 22px;
+    height: 22px;
+    cursor: pointer;
+}
+@media (min-width: 1024px) {
+    .melumatlar {
+        left: -30px;
     }
 }

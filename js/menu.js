@@ -27,3 +27,17 @@ document.querySelectorAll('.brand-mobile-page .brand-back').forEach(back => {
         this.closest('.brand-mobile-page').classList.remove('active');
     });
 });
+
+
+const mobileMenu = document.querySelector(".menuu");
+
+document.addEventListener("click", function (e) {
+
+    if (
+        !mobileMenu.contains(e.target) &&
+        !menuIcon.contains(e.target)
+    ) {
+        mobileMenu.classList.remove("active");
+    }
+
+});
