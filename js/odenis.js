@@ -107,3 +107,56 @@ tarix.addEventListener("input", function () {
         tarix.value = reqemler;
     }
 });
+
+// KART MƏLUMATLARINI GÖSTƏRMƏK
+
+
+const adPreview = document.querySelector("#adPreview");
+const kartPreview = document.querySelector("#kartPreview");
+const tarixPreview = document.querySelector("#tarixPreview");
+
+// ADI GÖSTƏRMƏK
+
+kartAd.addEventListener("input", function () {
+    adPreview.textContent = kartAd.value.toUpperCase() || "KART SAHİBİ";
+});
+
+// KART NÖMRƏSİNİ GÖSTƏRMƏK
+
+kartNomre.addEventListener("input", function () {
+    let reqemler = kartNomre.value.replace(/\D/g, "").slice(0, 16);
+
+    kartNomre.value = reqemler.replace(/(.{4})/g, "$1 ").trim();
+
+    kartPreview.textContent =
+        kartNomre.value || "•••• •••• •••• ••••";
+});
+
+// TARİXİ GÖSTƏRMƏK
+tarix.addEventListener("input", function () {
+
+    let reqemler = tarix.value.replace(/\D/g, "").slice(0, 4);
+
+    if (reqemler.length > 2) {
+        reqemler = reqemler.slice(0, 2) + "/" + reqemler.slice(2);
+    }
+
+    tarix.value = reqemler;
+
+    tarixPreview.textContent = reqemler || "MM/YY";
+
+    const ay = Number(reqemler.slice(0, 2));
+    const il = Number(reqemler.slice(2, 4));
+
+    if (
+        reqemler.length === 5 &&
+        (ay < 1 || ay > 12 || il < 26)
+    ) {
+        tarix.setCustomValidity(
+            "Bitmə tarixi 2026-cı ildən əvvəl ola bilməz!"
+        );
+    } else {
+        tarix.setCustomValidity("");
+    }
+
+});

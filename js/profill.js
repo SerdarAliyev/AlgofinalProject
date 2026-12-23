@@ -360,7 +360,7 @@ wishlistGoster();
 if (wishlistLink) {
     wishlistLink.addEventListener("click", function (e) {
         e.preventDefault();
-
+        if (refundsSection) refundsSection.style.display = "none";
         if (profileUser) profileUser.style.display = "none";
         if (ordersSection) ordersSection.style.display = "none";
         if (cards) cards.style.display = "none";
@@ -375,7 +375,7 @@ if (wishlistLink) {
 if (profileLink) {
     profileLink.addEventListener("click", function (e) {
         e.preventDefault();
-
+        if (refundsSection) refundsSection.style.display = "none";
         if (profileUser) profileUser.style.display = "";
         if (cards) cards.style.display = "";
         if (deleteAccountSection) deleteAccountSection.style.display = "";
@@ -719,22 +719,26 @@ document.addEventListener("DOMContentLoaded", function () {
 
 
 
-// SİFARİŞLƏRİ GÖSTƏRMƏK
+
+// SİFARİŞLƏR VƏ GERİ ÖDƏNİŞLƏR
 
 const ordersLink = document.querySelector("#ordersLink");
 const ordersSection = document.querySelector("#orders");
 const ordersList = document.querySelector("#ordersList");
 
-function sifarisleriGoster() {
+const refundsLink = document.querySelector("#refundsLink");
+const refundsSection = document.querySelector("#refunds");
+const refundsList = document.querySelector("#refundsList");
 
+// SİFARİŞLƏRİ GÖSTƏRMƏK
+
+function sifarisleriGoster() {
     if (!ordersList) return;
 
     const user = JSON.parse(localStorage.getItem("activeUser"));
-
     if (!user) return;
 
     const key = `sifarisler_${user.email}`;
-
     const sifarisler = JSON.parse(localStorage.getItem(key)) || [];
 
     ordersList.innerHTML = "";
@@ -744,7 +748,7 @@ function sifarisleriGoster() {
         return;
     }
 
-    sifarisler.forEach((sifaris) => {
+    sifarisler.forEach((sifaris, index) => {
         const saat = sifaris.saat || {};
 
         const kart = document.createElement("div");
@@ -768,14 +772,28 @@ function sifarisleriGoster() {
         sil.textContent = "Sifarişi sil";
 
         sil.addEventListener("click", function () {
-            if (confirm("Bu sifarişi silmək istəyirsən?")) {
-                const yeniSiyahi = sifarisler.filter(
-                    item => item.id !== sifaris.id
-                );
-
-                localStorage.setItem(key, JSON.stringify(yeniSiyahi));
-                sifarisleriGoster();
+            if (!confirm("Sifarişi silmək və geri ödənişə göndərmək istəyirsən?")) {
+                return;
             }
+
+            const refundKey = `geriOdenisler_${user.email}`;
+
+            const geriOdenisler =
+                JSON.parse(localStorage.getItem(refundKey)) || [];
+
+            geriOdenisler.push({
+                ...sifaris,
+                geriOdenisTarixi: new Date().toISOString(),
+                geriOdenisStatusu: "Gözləmədə"
+            });
+
+            localStorage.setItem(refundKey, JSON.stringify(geriOdenisler));
+
+            const yeniSiyahi = sifarisler.filter((item, i) => i !== index);
+
+            localStorage.setItem(key, JSON.stringify(yeniSiyahi));
+
+            sifarisleriGoster();
         });
 
         kart.append(sekil, model, qiymet, status, sil);
@@ -783,50 +801,99 @@ function sifarisleriGoster() {
     });
 }
 
+// GERİ ÖDƏNİŞLƏRİ GÖSTƏRMƏK
+
+function geriOdenisleriGoster() {
+    if (!refundsList) return;
+
+    const user = JSON.parse(localStorage.getItem("activeUser"));
+    if (!user) return;
+
+    const key = `geriOdenisler_${user.email}`;
+    const siyahi = JSON.parse(localStorage.getItem(key)) || [];
+
+    refundsList.innerHTML = "";
+
+    if (siyahi.length === 0) {
+        refundsList.textContent = "Hələ geri ödəniş yoxdur.";
+        return;
+    }
+
+    siyahi.forEach(item => {
+        const saat = item.saat || {};
+
+        const kart = document.createElement("div");
+        kart.className = "order-item";
+
+        const sekil = document.createElement("img");
+        sekil.src = saat.product_img || "";
+
+        const ad = document.createElement("h3");
+        ad.textContent = saat.model || "Saat";
+
+        const qiymet = document.createElement("p");
+        qiymet.textContent = saat.product_key || "";
+
+        const status = document.createElement("p");
+        status.textContent = "Geri ödəniş gözləmədə";
+        status.style.color = "green";
+        status.style.fontWeight = "bold";
+
+        const mesaj = document.createElement("p");
+        mesaj.textContent = "Pulunuz 3 gün ərzində geri qaytarılacaq.";
+
+        kart.append(sekil, ad, qiymet, status, mesaj);
+        refundsList.appendChild(kart);
+    });
+}
 
 // SİFARİŞLƏRİM BÖLMƏSİNƏ KEÇİD
 
 if (ordersLink) {
-
     ordersLink.addEventListener("click", function (e) {
-
         e.preventDefault();
 
         if (profileUser) profileUser.style.display = "none";
         if (cards) cards.style.display = "none";
+        if (deleteAccountSection) deleteAccountSection.style.display = "none";
+        if (wishlistSection) wishlistSection.style.display = "none";
+        if (refundsSection) refundsSection.style.display = "none";
 
-        if (deleteAccountSection) {
-            deleteAccountSection.style.display = "none";
-        }
-
-        if (wishlistSection) {
-            wishlistSection.style.display = "none";
-        }
-
-        if (ordersSection) {
-            ordersSection.style.display = "block";
-        }
+        ordersSection.style.display = "block";
 
         sifarisleriGoster();
-
     });
-
 }
 
+// GERİ ÖDƏNİŞLƏR BÖLMƏSİNƏ KEÇİD
+
+if (refundsLink) {
+    refundsLink.addEventListener("click", function (e) {
+        e.preventDefault();
+
+        if (profileUser) profileUser.style.display = "none";
+        if (cards) cards.style.display = "none";
+        if (deleteAccountSection) deleteAccountSection.style.display = "none";
+        if (wishlistSection) wishlistSection.style.display = "none";
+        if (ordersSection) ordersSection.style.display = "none";
+
+        refundsSection.style.display = "block";
+
+        geriOdenisleriGoster();
+    });
+}
 
 // PROFİLƏ GERİ QAYITMAQ
 
 if (profileLink) {
-
     profileLink.addEventListener("click", function () {
-
-        if (ordersSection) {
-            ordersSection.style.display = "none";
-        }
-
+        if (ordersSection) ordersSection.style.display = "none";
+        if (refundsSection) refundsSection.style.display = "none";
     });
-
 }
+
+sifarisleriGoster();
+
 
 
 const gender = document.querySelector("#profileGender");

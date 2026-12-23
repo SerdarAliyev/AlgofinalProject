@@ -7,6 +7,7 @@ body {
 body *:not(i):not(.fa):not([class*="fa-"]) {
     font-family: 'Montserrat', sans-serif;
 }
+
 :root {
     --primary-color: #29ACFF;
     --dark-color: #1A253C;
@@ -3708,4 +3709,12 @@ img {
         grid-row: 2;
         width: 100%;
     }
+}
+
+/* Mobil menyuda Montserrat şrifti */
+.menuu,
+.menuu *,
+.brand-mobile-page,
+.brand-mobile-page * {
+    font-family: 'Montserrat', sans-serif !important;
 }

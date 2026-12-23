@@ -39,9 +39,7 @@
                                     <p>Profilim</p>
                                 </a>
 
-                                <div class="userr">
-                                    <p>İstək siyahısı</p>
-                                </div>
+
 
                                 <div class="userr" id="logout">
                                     <p>Hesabdan çıxış</p>
@@ -72,6 +70,7 @@
             <aside class="sidebar">
 
                 <div class="menu-links">
+
                     <a href="#" id="ordersLink">
                         <i class="fas fa-shopping-bag"></i> Sifarişlərim
                     </a>
@@ -79,15 +78,25 @@
                     <a href="#" id="wishlistLink">
                         <i class="far fa-heart"></i> İstək siyahısı
                     </a>
-                    <div class="profile-card" id="orders" style="display: none;">
 
+                    <a href="#" id="refundsLink">
+                        <i class="fas fa-arrow-rotate-left"></i> Geri ödənişlər
+                    </a>
+
+                    <div class="profile-card" id="orders" style="display: none;">
                         <div class="card-title">
                             <h3>Sifarişlərim</h3>
                         </div>
-
                         <div id="ordersList"></div>
-
                     </div>
+
+                    <div class="profile-card" id="refunds" style="display: none;">
+                        <div class="card-title">
+                            <h3>Geri ödənişlər</h3>
+                        </div>
+                        <div id="refundsList"></div>
+                    </div>
+
                 </div>
 
                 <div class="menu-bottom">
@@ -130,6 +139,7 @@
                     <div class="card-title">
                         <h3>İstək siyahısı</h3>
                     </div>
+
 
                     <div id="wishlistList"></div>
 

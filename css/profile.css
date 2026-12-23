@@ -986,3 +986,212 @@ body {
     }
 }
 
+
+/* SİFARİŞLƏRİ İSTƏK SİYAHISI KİMİ GÖSTƏR */
+
+.main-row {
+    position: relative;
+}
+
+#orders {
+    position: absolute !important;
+    left: 287px;
+    top: 0;
+    width: calc(100% - 287px) !important;
+    box-sizing: border-box;
+    padding: 24px !important;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    background: white;
+    z-index: 5;
+}
+
+#orders .card-title {
+    margin-bottom: 24px;
+}
+
+#orders .card-title h3 {
+    font-size: 18px;
+}
+
+#ordersList {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 24px !important;
+    width: 100%;
+}
+
+#ordersList .order-item {
+    display: flex !important;
+    flex-direction: column !important;
+    width: 100% !important;
+    max-width: none !important;
+    min-width: 0;
+    padding: 0 !important;
+    gap: 5px;
+}
+
+#ordersList .order-item img {
+    width: 100% !important;
+    height: auto !important;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+#ordersList .order-item h3 {
+    font-size: 22px !important;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+#ordersList .order-item p {
+    font-size: 18px !important;
+    margin: 3px 0;
+}
+
+#ordersList .order-item p:nth-of-type(2) {
+    color: green !important;
+    font-weight: 700;
+}
+
+#ordersList .order-item button {
+    width: 100% !important;
+    min-height: 50px;
+    background: #1A253C !important;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+@media (max-width: 900px) {
+    #orders {
+        left: 220px;
+        width: calc(100% - 220px) !important;
+    }
+
+    #ordersList {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    }
+}
+
+@media (max-width: 650px) {
+    #orders {
+        left: 0;
+        top: 0;
+        width: 100% !important;
+        padding: 15px !important;
+    }
+
+    #ordersList {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 15px !important;
+    }
+
+    #ordersList .order-item h3 {
+        font-size: 17px !important;
+    }
+
+    #ordersList .order-item p {
+        font-size: 14px !important;
+    }
+}
+
+/* GERİ ÖDƏNİŞLƏR - SİFARİŞLƏR İLƏ EYNİ DİZAYN */
+
+#refunds {
+    position: absolute !important;
+    left: 287px;
+    top: 0;
+    width: calc(100% - 287px) !important;
+    box-sizing: border-box;
+    padding: 24px !important;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    background: white;
+    z-index: 5;
+}
+
+#refunds .card-title {
+    margin-bottom: 24px;
+}
+
+#refunds .card-title h3 {
+    font-size: 18px;
+}
+
+#refundsList {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 24px !important;
+    width: 100%;
+}
+
+#refundsList .order-item {
+    display: flex !important;
+    flex-direction: column !important;
+    width: 100% !important;
+    max-width: none !important;
+    min-width: 0;
+    padding: 0 !important;
+    gap: 5px;
+}
+
+#refundsList .order-item img {
+    width: 100% !important;
+    height: auto !important;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+#refundsList .order-item h3 {
+    font-size: 22px !important;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+#refundsList .order-item p {
+    font-size: 18px !important;
+    margin: 3px 0;
+}
+
+#refundsList .order-item p:nth-of-type(2) {
+    color: green !important;
+    font-weight: 700;
+}
+
+@media (max-width: 900px) {
+    #refunds {
+        left: 220px;
+        width: calc(100% - 220px) !important;
+    }
+
+    #refundsList {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    }
+}
+
+@media (max-width: 650px) {
+    #refunds {
+        left: 0;
+        top: 0;
+        width: 100% !important;
+        padding: 15px !important;
+    }
+
+    #refundsList {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 15px !important;
+    }
+
+    #refundsList .order-item h3 {
+        font-size: 17px !important;
+    }
+
+    #refundsList .order-item p {
+        font-size: 14px !important;
+    }
+}

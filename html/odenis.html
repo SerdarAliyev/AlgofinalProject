@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="az">
 
@@ -143,32 +142,33 @@
             margin-top: 12px;
             text-align: center;
         }
+
         #snow-container {
-    position: fixed;
-    inset: 0;
-    pointer-events: none;
-    overflow: hidden;
-    z-index: 99999;
-}
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            overflow: hidden;
+            z-index: 99999;
+        }
 
-.snowflake {
-    position: absolute;
-    top: -20px;
-    color: #b9e6ff;
-    opacity: 0.8;
-    animation: snow-fall linear forwards;
-}
+        .snowflake {
+            position: absolute;
+            top: -20px;
+            color: #b9e6ff;
+            opacity: 0.8;
+            animation: snow-fall linear forwards;
+        }
 
-@keyframes snow-fall {
-    to {
-        transform: translateY(110vh) rotate(360deg);
-    }
-}
+        @keyframes snow-fall {
+            to {
+                transform: translateY(110vh) rotate(360deg);
+            }
+        }
     </style>
 </head>
 
 <body>
-        <div id="snow-container"></div>
+    <div id="snow-container"></div>
     <div class="odenis">
 
         <h1>Ödəniş</h1>
@@ -185,13 +185,13 @@
         <div class="kart">
             <h3>DEMO CARD</h3>
 
-            <div class="kart_nomre">
+            <div class="kart_nomre" id="kartPreview">
                 •••• •••• •••• ••••
             </div>
 
             <div class="kart_alt">
-                <span>KART SAHİBİ</span>
-                <span>MM/YY</span>
+                <span id="adPreview">KART SAHİBİ</span>
+                <span id="tarixPreview">MM/YY</span>
             </div>
         </div>
 
@@ -204,9 +204,7 @@
 
             <div>
                 <h4>Kart nömrəsi</h4>
-                <input type="text" id="kartNomre"
-                    placeholder="1234 5678 9012 3456"
-                    maxlength="19">
+                <input type="text" id="kartNomre" placeholder="1234 5678 9012 3456" maxlength="19">
             </div>
 
             <div class="iki_input">
@@ -236,4 +234,5 @@
     <script src="../js/odenis.js"></script>
 
 </body>
+
 </html>
