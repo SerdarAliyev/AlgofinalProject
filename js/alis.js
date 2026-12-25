@@ -45,6 +45,23 @@ yaddaSaxla.addEventListener("click", function () {
         return;
     }
 
+    const sifarisTarixi = new Date();
+
+    const catdirilmaTarixi = new Date(sifarisTarixi);
+    catdirilmaTarixi.setDate(catdirilmaTarixi.getDate() + 10);
+
+    function tarixiFormatla(tarix) {
+        const gun = String(tarix.getDate()).padStart(2, "0");
+        const ay = String(tarix.getMonth() + 1).padStart(2, "0");
+        const il = tarix.getFullYear();
+
+        return `${gun}.${ay}.${il}`;
+    }
+
+    const catdirilma = `${tarixiFormatla(sifarisTarixi)} - ${tarixiFormatla(catdirilmaTarixi)}`;
+       document.querySelector("#catdirilmaTarixi").textContent =
+    "Çatdırılma: " + catdirilma;
+
     const sifaris = {
         id: Date.now(),
         ad,
@@ -56,8 +73,9 @@ yaddaSaxla.addEventListener("click", function () {
         seher,
         olke,
         saat: JSON.parse(localStorage.getItem("alis_saat")) || {},
-        catdirilma: "19.11.2026 - 27.11.2026"
+        catdirilma: catdirilma
     };
+
     localStorage.setItem("sifarisMelumatlari", JSON.stringify(sifaris));
 
     alert("Ünvan məlumatları yadda saxlanıldı!");
