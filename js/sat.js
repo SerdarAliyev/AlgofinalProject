@@ -12,6 +12,15 @@ sekilInput.addEventListener("change", function () {
 
     const files = Array.from(this.files);
 
+    const sekilOlmayan = files.some(file => !file.type.startsWith("image/"));
+
+    if (sekilOlmayan) {
+        alert("Yalnız şəkil faylları əlavə edə bilərsən!");
+        this.value = "";
+        sekilPreview.style.display = "none";
+        return;
+    }
+
     if (files.length > 6) {
         alert("Maksimum 6 şəkil əlavə edə bilərsən!");
         this.value = "";
@@ -141,7 +150,10 @@ satForm.addEventListener("submit", async function (e) {
         alert("Şəkil əlavə et!");
         return;
     }
-
+    if (Array.from(sekiller).some(file => !file.type.startsWith("image/"))) {
+        alert("Yalnız şəkil faylları əlavə edə bilərsən!");
+        return;
+    }
     if (sekiller.length > 6) {
         alert("Maksimum 6 şəkil əlavə edə bilərsən!");
         return;
@@ -222,10 +234,10 @@ if (snowContainer) {
         qar.style.animationDuration = Math.random() * 5 + 5 + "s";
 
 
-// ==========================================
-// 27. QAR DƏNƏLƏRİNİN SƏHİFƏYƏ ƏLAVƏ EDİLMƏSİ
-// 10 SANİYƏDƏN SONRA SİLİNMƏSİ
-// ==========================================
+        // ==========================================
+        // 27. QAR DƏNƏLƏRİNİN SƏHİFƏYƏ ƏLAVƏ EDİLMƏSİ
+        // 10 SANİYƏDƏN SONRA SİLİNMƏSİ
+        // ==========================================
 
         snowContainer.appendChild(qar);
 
@@ -235,9 +247,9 @@ if (snowContainer) {
     }
 
 
-// ==========================================
-// 28. HƏR 150 MİLLİSANİYƏDƏN BİR YENİ QAR DƏNƏSİNİN YARADILMASI
-// ==========================================
+    // ==========================================
+    // 28. HƏR 150 MİLLİSANİYƏDƏN BİR YENİ QAR DƏNƏSİNİN YARADILMASI
+    // ==========================================
 
     setInterval(qarYagdir, 150);
 }

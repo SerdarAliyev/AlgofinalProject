@@ -4,6 +4,7 @@ const email = document.querySelector(".input input[type='email']");
 const parol = document.querySelector(".parol");
 const btn = document.querySelector(".btnn button");
 const xeta = document.querySelector(".parol-xeta");
+const checkbox = document.querySelector(".cehck input");
 ad.value = "";
 soyad.value = "";
 email.value = "";
@@ -25,7 +26,7 @@ btn.addEventListener("click", (e) => {
 
     xeta.textContent = "";
 
-    if (!adValue || !soyadValue || !emailValue || !parolValue || !email.checkValidity()) {
+    if (!adValue || !soyadValue || !emailValue || !parolValue || !email.checkValidity() || !checkbox.checked) {
         return;
     }
 
